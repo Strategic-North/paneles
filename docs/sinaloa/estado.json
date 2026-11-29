@@ -1,12 +1,12 @@
 {
  "panel": "Sinaloa",
- "actualizado": "2026-11-28T22:41-06:00",
+ "actualizado": "2026-11-29T00:01-06:00",
  "corte": "2026-11-29",
  "ventana": [
   "2026-11-28T18:30-06:00",
   "2026-11-29T18:30-06:00"
  ],
- "total": 138,
+ "total": 165,
  "fuentes": [
   {
    "fuente": "Noroeste",
@@ -16,7 +16,7 @@
   {
    "fuente": "Noroeste",
    "ok": true,
-   "notas": 73
+   "notas": 74
   },
   {
    "fuente": "Noroeste",
@@ -31,7 +31,7 @@
   {
    "fuente": "Luz Noticias",
    "ok": true,
-   "notas": 495
+   "notas": 500
   },
   {
    "fuente": "Los Noticieristas",
@@ -96,7 +96,7 @@
   {
    "fuente": "Lado.mx",
    "ok": true,
-   "notas": 8
+   "notas": 6
   },
   {
    "fuente": "Noticiero Altavoz",
@@ -115,8 +115,8 @@
   },
   {
    "fuente": "Google News: site:debate.com.mx Culiacán",
-   "ok": true,
-   "notas": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "fuente": "Google News: site:debate.com.mx Mazatlán",
