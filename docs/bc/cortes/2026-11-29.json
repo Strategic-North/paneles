@@ -1,5 +1,64 @@
 [
  {
+  "titulo": "PAN Yucatán organiza foros para atender necesidades de ciudadanos",
+  "liga": "https://elcongresista.mx/politica/yucatan/pan-yucatan-foros-necesidades-ciudadanas",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T02:23:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T02:31:29-06:00",
+  "resumen": "PAN Yucatán realiza foros “La Gente Decide” para escuchar necesidades de la ciudadanía antes de las elecciones 2026-2027.",
+  "temas": [
+   "Política y partidos",
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "dd96fa301026c7b7"
+ },
+ {
+  "titulo": "San Luis Potosí logra ingreso laboral histórico de 3,272.11 pesos",
+  "liga": "https://elcongresista.mx/politica/san-luis-potosi/ingreso-laboral-historico-san-luis-potosi",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T01:33:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T02:31:29-06:00",
+  "resumen": "San Luis Potosí registra un ingreso laboral histórico de 3,272.11 pesos y reduce la pobreza laboral a 34.8% en 2026.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "e60661007e578998"
+ },
+ {
+  "titulo": "Regidor de San Luis Potosí califica de fracaso obras de alto impacto",
+  "liga": "https://elcongresista.mx/politica/san-luis-potosi/fracaso-obras-alto-impacto-san-luis-potosi",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T01:33:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T02:31:29-06:00",
+  "resumen": "El regidor Gustavo Mercado critica el fracaso del programa de obras de alto impacto en San Luis Potosí y la redirección de recursos.",
+  "temas": [
+   "Gobierno municipal",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "9012556141787ded"
+ },
+ {
+  "titulo": "Detienen en Mexicali a un sospechoso del robo a Banamex.",
+  "liga": "https://elcongresista.mx/politica/baja-california/detencion-jose-gilberto-n-banco",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T01:17:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T02:31:29-06:00",
+  "resumen": "La Policía detiene en Mexicali a un joven implicado en el robo de un televisor a Banamex, hallando un arma prohibida.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "3ad635e1c0993dfc"
+ },
+ {
   "titulo": "Los Monges: casi 40 años apostando por la cocina extremeña",
   "liga": "https://elcongresista.mx/politica/nacional/los-monges-cocina-extremena",
   "medio": "El Congresista",
@@ -790,6 +849,20 @@
   ],
   "local": false,
   "id": "bdcda64bc05291c9"
+ },
+ {
+  "titulo": "La Espiga / La Revolución Mexicana y sus repercusiones en Baja California",
+  "liga": "https://oem.com.mx/lavozdelafrontera/analisis/la-espiga-la-revolucion-mexicana-y-sus-repercusiones-en-baja-california-33358283",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-11-28T21:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T02:31:29-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "186a0b66b26877a3"
  },
  {
   "titulo": "Firman carta compromiso con grupos 4×4 y voluntarios para prevención de El Niño",
