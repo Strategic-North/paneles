@@ -543,6 +543,20 @@
   "id": "bb8feed6858d4d8b"
  },
  {
+  "titulo": "Noticias sobre beisbol",
+  "liga": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3WTlXNzNhbnpTSFZMVXJtNmtFZGhNYjlSVzJPems3LW95MDZnU0FrVlJfTkhiVWZzZ1lsb0lqVF91Zjh2Q3M5Mm9YamFHbWhnMDJKQktOU0M3b050Tkd6eGg1ZEg?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-11-27T17:41:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T09:48:58-06:00",
+  "resumen": "Noticias sobre beisbol Baja News",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "93c942fa0be19005"
+ },
+ {
   "titulo": "Rusia intensifica ataques a subestaciones eléctricas en Ucrania",
   "liga": "https://elcongresista.mx/politica/nacional/rusia-ataca-subestaciones-electricas-ucrania",
   "medio": "El Congresista",
@@ -4349,6 +4363,20 @@
   ],
   "local": false,
   "id": "2d40011b17f986b1"
+ },
+ {
+  "titulo": "Agencia Fronteriza de Noticias AFN | Noticias de Tijuana, Mexico, y la frontera",
+  "liga": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE91a040YlJYZ2VsclJEQ3FDN0hScTE0WndvdXdYdlZKZUdPZWIwQ3Jhc0F3Wm90NGVZLXJtaA?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-27T12:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T09:48:58-06:00",
+  "resumen": "Agencia Fronteriza de Noticias AFN | Noticias de Tijuana, Mexico, y la frontera AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "27d91c883f230585"
  },
  {
   "titulo": "Detienen a Estadounidense con 400 Cartuchos para Armas en Frontera de Mexicali",
