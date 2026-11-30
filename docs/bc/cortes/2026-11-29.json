@@ -28,6 +28,35 @@
   "id": "b3bb0117ea1db213"
  },
  {
+  "titulo": "Mexicali tendrá un centro de atención al autismo con inversión de 49.7 mdp",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/mexicali-tendra-un-centro-de-atencion-al-autismo-con-inversion-de-49-7-mdp-33376109",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-11-29T18:18:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T23:51:09-06:00",
+  "resumen": "El espacio ofrecerá terapias, valoraciones médicas y orientación familiar para niñas, niños y jóvenes con trastorno del espectro autista.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "5c8cbabb2c4f410c"
+ },
+ {
+  "titulo": "Frente frío 10 golpeará Baja California con lluvias intensas y fuertes vientos a partir de este lunes",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/frente-frio-10-golpeara-baja-california-con-lluvias-intensas-y-fuertes-vientos-a-partir-de-este-lunes-33376127",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-11-29T18:18:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T23:51:09-06:00",
+  "resumen": "Protección Civil advirtió posibles nevadas o aguanieve en las sierras de Tecate, Ensenada y San Quintín, con temperaturas de hasta -5 °C",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "2786a4fef4753969"
+ },
+ {
   "titulo": "Lo robado al pueblo ¿Lo vuelven a robar en la 4t?",
   "liga": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb2RnMHZUYnV6azFhOVpvUXBTVFltRDhDX0o5NkJsSHBxYV9ZeTZ1MUw1VXpjMTBwT1JBXzVhZXlLMTFWdFpJaWEtMnFFTjVVQ3BqZ0xDRlE5b3dRa3Y0LXpodC0zNHN4NVdpMjg1aHdiVHdYTnRTT1pmbEV2Yld3OTZSeTFwWEhiTGFCRjJXazBfYjNsY01Z?oc=5",
   "medio": "AFN",
@@ -471,6 +500,20 @@
   ],
   "local": false,
   "id": "c99b4162a663a8e8"
+ },
+ {
+  "titulo": "Los Padres de San Diego invirtieron, en una sola noche, más de 300 millones de dólares en jugadores libres",
+  "liga": "https://oem.com.mx/elsoldetijuana/deportes/los-padres-de-san-diego-invirtieron-en-una-sola-noche-mas-de-300-millones-de-dolares-en-jugadores-libres-33375872",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-11-29T17:16:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T23:51:09-06:00",
+  "resumen": "Seiya Suzuki, Shane Bieber y Bryan Abreu llegaron, mientras que Ty France y Michael King firmaron su regreso",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "abbfacfeb842feea"
  },
  {
   "titulo": "Rodada ciclista penitenciaria en Morelia reunió a 327 participantes",
@@ -4593,6 +4636,20 @@
   "id": "4989fdaa0b1122ab"
  },
  {
+  "titulo": "Habitantes de la calle Erídano en Sánchez Taboada temen que se agrave deslizamiento de tierra por lluvias de El Niño",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/vecinos-de-la-calle-eridano-temen-que-lluvias-de-el-nino-agraven-deslizamiento-en-sanchez-taboada-33370147",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-11-29T09:47:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T23:51:09-06:00",
+  "resumen": "Actualmente es considerada en zona de riesgo por los deslizamientos de tierra registrados desde noviembre de 2024.",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "5009ff7da8a514b2"
+ },
+ {
   "titulo": "José Ugarte gana elección en Distrito 9 de Los Ángeles por 66 votos",
   "liga": "https://elcongresista.mx/politica/nacional/jose-ugarte-gana-distrito-9-los-angeles",
   "medio": "El Congresista",
@@ -5173,6 +5230,20 @@
   ],
   "local": true,
   "id": "6b67b96a392a89b8"
+ },
+ {
+  "titulo": "Digitalización de pagos será importante para que pequeños negocios no queden fuera del mercado",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/negocios-que-operan-solo-con-efectivo-corren-riesgo-de-quedar-fuera-de-cadenas-de-suministro-y-exportacion-33367501",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-11-29T07:23:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T23:51:09-06:00",
+  "resumen": "Si una venta o compra se realiza en efectivo, el negocio no será seleccionado para proveer insumos a compañías más grandes ni para revender mercancía a nivel internacional",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "fb5720295f401776"
  },
  {
   "titulo": "Gobernador de San Luis Potosí informa que presa El Peaje alcanzó 95% de capacidad",
