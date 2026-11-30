@@ -1,5 +1,569 @@
 [
  {
+  "titulo": "Preocupa a empresarios retraso de mejora regulatoria en Ensenada por agenda electoral 2027",
+  "liga": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmpCM0k4UlMyNUltazg0X1B6OGhvanA5WFFReGlaSTBzVFFuNHZGSE8zU3VYUGVSc3FDd0xoWTg2TTNzaXBWa2I2ZGpGRXN0NlNKWWtfaHBQQW9ITmxXbWFBYXVOTTZlWUFkbjlRRVR4eUkxMHZpcGhxN0RybXo1WFhCN0ptRXQyZi0tLXNTUzBfdG05YTNlZXBJdHMyNHNwdlV2VFd5WVpaTl9hSEpDNGNrekl4dVl2eDdfYWpTVUlkTzVxbkJB?oc=5",
+  "medio": "En Contraste News",
+  "publicada": "2026-11-29T22:10:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Preocupa a empresarios retraso de mejora regulatoria en Ensenada por agenda electoral 2027 En Contraste News",
+  "temas": [
+   "Proceso electoral",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "9701081676efba05"
+ },
+ {
+  "titulo": "Identifican a Salvador, guardia nacional encontrado muerto en canal",
+  "liga": "https://elcongresista.mx/politica/puebla/guardia-nacional-salvador-muerto-canal",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T22:05:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Salvador, un guardia nacional desaparecido desde el 18 de noviembre, fue encontrado muerto en el canal San Lorenzo, Sinaloa.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "17b20eb298657a31"
+ },
+ {
+  "titulo": "Mujer atropellada y muerta en la carretera Transpeninsular",
+  "liga": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wajhDMWFLQnFzT2QydGJfaldWOFhLLUQ3RkR3QXBQVUllMno2blVjZXNFZGhYMVFhX1BCWlJjb3Z5dlpYTkpHUmJJMURyYmNobHJmdGNoT1BzVGYzdS1HZEpsVDY0aWJqbnllakl3?oc=5",
+  "medio": "Ensenada.net",
+  "publicada": "2026-11-29T22:04:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Mujer atropellada y muerta en la carretera Transpeninsular Ensenada.Net",
+  "temas": [
+   "Accidentes",
+   "Movilidad"
+  ],
+  "local": true,
+  "id": "73732affa9847d4e"
+ },
+ {
+  "titulo": "Explota tanque de gas tras choque en Saltillo; seis muertos",
+  "liga": "https://elcongresista.mx/politica/coahuila/accidente-saltillo-seis-muertos-tanque-gas",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T22:04:25-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Un accidente en Saltillo dejó seis muertos y tres heridos tras la explosión de un tanque de gas involucrado en una colisión.",
+  "temas": [
+   "Accidentes",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "96037c5e453410a4"
+ },
+ {
+  "titulo": "Tamaulipas cuenta con 551 mil trabajadores en micronegocios, INEGI",
+  "liga": "https://elcongresista.mx/tamaulipas/tamaulipas-trabajadores-micronegocios",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T22:03:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "En Tamaulipas, 551 mil trabajadores laboran en micronegocios. La informalidad sigue siendo un reto para acceder a derechos laborales.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c42c79c54096f98d"
+ },
+ {
+  "titulo": "Instalan 41 luminarias LED en Pachuca para mejorar la movilidad",
+  "liga": "https://elcongresista.mx/politica/hidalgo/instalacion-luminarias-pachuca",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T22:01:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Pachuca implementa 41 luminarias LED para mejorar la seguridad y reducir el consumo eléctrico en la ciudad.",
+  "temas": [
+   "Movilidad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "a190c2e157d72423"
+ },
+ {
+  "titulo": "¿Habrá clases este lunes en Tijuana por las lluvias? Esto se sabe hasta ahora",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONURTMi1waFdpdHpzOG5Fem11Zkk5U1FBN05yM2d2aWdVcHZPY1E2dFp4Z3V3dVhJQ0JaNWE4OE52d3g2QnRza2MxZG54RWNBNWFyanFzSVlzNG5oRy1RRVprMHA5c3lZV1NpXzhYLWtZcjVhLTRRQU5nbk9XVW5OYkluUlpJeHo3NnpQNExzTXBGLUJmZDY4WnU5aTJ4aUNzUGg4bnlSbkl5S1ZIQlJZMg?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-11-29T21:53:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "¿Habrá clases este lunes en Tijuana por las lluvias? Esto se sabe hasta ahora Baja News",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "d541e82515d109a7"
+ },
+ {
+  "titulo": "Monterrey: encendido del pino da inicio a la Regia Navidad 2026",
+  "liga": "https://elcongresista.mx/politica/nuevo-leon/monterrey-encendido-pino-navidad-2026",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:52:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Monterrey inaugura la Regia Navidad 2026 con el encendido del pino en Plaza Zaragoza, ofreciendo diversas actividades recreativas y culturales.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "625f3b98b4a2dec4"
+ },
+ {
+  "titulo": "Amazon Querétaro busca asociados de almacén para fin de año 2023",
+  "liga": "https://elcongresista.mx/politica/queretaro/amazon-queretaro-vacantes-asociados-almacen",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:50:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Amazon en Querétaro contratará asociados de almacén para la temporada alta, ofreciendo capacitación y un entorno laboral incluyente.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "e331ec16dc9f93a4"
+ },
+ {
+  "titulo": "Buscan a Carlos Raúl Torres Gómez de Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vTkc4SThObVo2NXcyQlIwYWh6cmlXNGVSSWFZSU9NM3dWanhmazRNS0RITW51NnNFX1U3V1dEdDhLbk9HaktIMTM5bUFqTGpyMy1rZzhteU81MXc?oc=5",
+  "medio": "Ensenada.net",
+  "publicada": "2026-11-29T21:48:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Buscan a Carlos Raúl Torres Gómez de Ensenada Ensenada.Net",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "079d164c77103bae"
+ },
+ {
+  "titulo": "Ha faltado voluntad política para concluir el malecón de Playas de Tijuana",
+  "liga": "https://zetatijuana.com/2026/11/ha-faltado-voluntad-politica-para-concluir-el-malecon-de-playas-de-tijuana/?utm_source=rss&utm_medium=rss&utm_campaign=ha-faltado-voluntad-politica-para-concluir-el-malecon-de-playas-de-tijuana",
+  "medio": "Zeta Tijuana",
+  "publicada": "2026-11-29T21:48:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Comerciantes y representantes ciudadanos atribuyen a la falta de coordinación y voluntad política la demora para concluir el malecón de Playas de Tijuana, cuya infraestructura principal estaría terminada, mientras el Ayuntamiento aún no presenta una nueva Manifestación de Impacto",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "9c8084a7720ca43f"
+ },
+ {
+  "titulo": "Hidalgo obtiene más de 2 mil millones de pesos en presupuesto 2027",
+  "liga": "https://elcongresista.mx/politica/hidalgo/hidalgo-presupuesto-2027",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:48:15-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "El presupuesto federal 2027 asigna más de 2 mil millones de pesos a Hidalgo para subsidios, educación y agua potable.",
+  "temas": [
+   "Gobierno del estado",
+   "Agua",
+   "Educación",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "6892a5839e1ac1fd"
+ },
+ {
+  "titulo": "Emiten alerta preventiva por lluvias intensas en Baja California",
+  "liga": "https://www.uniradioinforma.com/sociedad/emiten-alerta-preventiva-lluvias-intensas-baja-california-n916914",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-11-29T21:43:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "- Se esperan lluvias muy fuertes a puntuales intensas en Tijuana, Playas de Rosarito, Tecate, Ensenada y San Quintín, así como lluvias fuertes por la tarde y noche en Mexicali y San Felipe.",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "ff254c575f08f181"
+ },
+ {
+  "titulo": "Quintana Roo resalta en Encuentro Nacional de Pueblos Mágicos 2026",
+  "liga": "https://elcongresista.mx/politica/quintana-roo/quintana-roo-participacion-encuentro-nacional-pueblos-magicos",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:39:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Quintana Roo obtiene resultados positivos en el Encuentro Nacional de Pueblos Mágicos y fortalece su posicionamiento en el mercado turístico.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "63211d4396e4d868"
+ },
+ {
+  "titulo": "Incautan cocaína en autobús con destino a Estados Unidos",
+  "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Z0VNLVoyYVJMTmtFd2NpUkdXeFlHREVEeVBNN0xxZU5ldkdjdEgwMEplRU9uVUhwUGx4NUZOdkNGRXNZVlhIdXJ5bnV3aXNMZEtGWjEyaW5LWUk?oc=5",
+  "medio": "Ensenada.net",
+  "publicada": "2026-11-29T21:37:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Incautan cocaína en autobús con destino a Estados Unidos Ensenada.Net",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a1baf87473fb1b3e"
+ },
+ {
+  "titulo": "Chivas firma una remontada espectacular y elimina al Pachuca",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOenJrQ2FiNnZya0gtdF9SczJYNkdOcFAtN3hfdURadWN4RjY4MnVIeElaZnlsUl9IWmVsLWhSUlBSdURTalNNVEZMLVJKbEJKb1ZramtOZmI4UHBkLUNlUDB4czZBUmUxVlRxb0pEaDJKaUpwWVdCYS1EajNYSENiRGpSMmdSSmdlR2dBSl9LbUl4akNPM0VXN1NNcw?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-11-29T21:37:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Chivas firma una remontada espectacular y elimina al Pachuca Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "1a4df9f5008ce882"
+ },
+ {
+  "titulo": "Asesinan a cinco miembros de célula criminal en Sonora por celos",
+  "liga": "https://elcongresista.mx/politica/sonora/cinco-asesinatos-celula-criminal-sonora",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:33:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Eleodoro “N” mata a cinco compañeros de su célula criminal en Sonora tras descubrir mensajes con su esposa.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "96a9211bfd786e53"
+ },
+ {
+  "titulo": "Pronostican Lluvias Intensas y Fuertes Vientos en Baja California",
+  "liga": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORGNtWnZZZ3dTQ3dndWJiSXJBZGtheTEzckQ2Y1dBeWhOb0t3anpaOVU3MzMyTDRVWGFOT0VsbVdLUE9lREpDVk9VRzJRWS12eVpaQUY3SnJ2OVI5bHdyeFc1bnA5SGRUUGZCWFhTWDFxUDQxa0dPbUxGQWc1SFc4MDdpUktaZEFTenA0X0lBV2E1cG93S1I0a0ZtUE1fV2RtTmRpclVPQ0dVdEdKM3FWOHhaQmNaaW1TX0psb2JwQW9DOUd1MmI5MnlYeFUyVkU?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-11-29T21:32:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Pronostican Lluvias Intensas y Fuertes Vientos en Baja California N+",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "bc3dba0152817e15"
+ },
+ {
+  "titulo": "Riña entre militantes del PT en Ecatepec deja varios heridos",
+  "liga": "https://elcongresista.mx/estado-de-mexico/rina-militantes-pt-ecatepec",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:26:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "En Ecatepec, militantes del PT protagonizan una riña antes del Congreso Municipal Extraordinario, generando tensión en el partido.",
+  "temas": [
+   "Política y partidos",
+   "Gobierno del estado"
+  ],
+  "local": false,
+  "id": "1e6a4e0907c02818"
+ },
+ {
+  "titulo": "Juez condena a ocho años de prisión a hombre por portar arma militar",
+  "liga": "https://elcongresista.mx/justicia/nuevo-leon-sentencia-ocho-anos-arma-ejercito",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:19:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Un juez sentenció a Osvaldo “N” a ocho años de prisión por portar un arma del Ejército en Nuevo León.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "3cddc1ff1e552b86"
+ },
+ {
+  "titulo": "Exconsejeros del INE y juristas piden frenar sobrerrepresentación legislativa",
+  "liga": "https://elcongresista.mx/justicia/exconsejeros-ine-sobrerrepresentacion",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:18:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Exconsejeros del INE y juristas piden frenar la sobrerrepresentación legislativa que vulnera la voluntad popular y la democracia.",
+  "temas": [
+   "Proceso electoral",
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "ef9301625b4c5e00"
+ },
+ {
+  "titulo": "A partir del lunes 30 llegan lluvias de moderadas a intensas a la región",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVMtZzJmSXJqMDlsSXpuWnJZaFgwdzJNRS0yZVZ5bDk0dVpxWWY1N2w3UENteFJjRVN4ajBpR1VNS01lbFc4NlRMX0tIckFTTklKM21PeFhSRDdFUHFGU1BtdENnRUZmMFNKYWxpWTFJRFpiLUxhOS1YQnp3ckVlWWljTUpUSHhrYjUtRDE0OW02UmhsMWVzakRXczFMcXRHSEpKTlZxLWFCMnFORGEtVkpBdnJZTGlrQzZpOWp3YWw?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-29T21:18:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "A partir del lunes 30 llegan lluvias de moderadas a intensas a la región AFN",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "6ef947eb6e1e905a"
+ },
+ {
+  "titulo": "Encuestas en México: 19 mil cargos en disputa y su influencia",
+  "liga": "https://elcongresista.mx/politica/nacional/encuestas-mexico-influencia-elecciones-2026",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:17:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Las encuestas son fundamentales en el proceso electoral de México 2026-2027, con más de 19 mil cargos en disputa.",
+  "temas": [
+   "Proceso electoral",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "bfbf2e2323c26cfb"
+ },
+ {
+  "titulo": "Descartan muertes de mariposas monarca en El Rosario tras nevada",
+  "liga": "https://elcongresista.mx/politica/michoacan/michoacan-mariposas-monarca-nevada",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:16:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Homero Gómez Jr. asegura que no hubo muertes de mariposas monarca en El Rosario, Michoacán, tras la nevada del 29 de noviembre.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "1ca2e775adc7fa3d"
+ },
+ {
+  "titulo": "Alertan por llegada de lluvias a la región a partir del lunes",
+  "liga": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVEI4aUNPak4ydnFLNWdfN2F6cG9Kb3pNRkdoTkhsNlpDaVRsT0JRMEdFTUZ4T2VQTE9hTHEwcVlPVUNvbzJpYWNGYklOQmlieVNfU2VyVUVzQXp6NTIybkcwRV8tRlpOTnZOWGotTEo4SFV1bWpsQlRhRk5henBpY2xETmhTRnNab1BCM3JfSm9RMlBQVnFGaEQ4RWRLUjVIZGxpY3ktNTMzU3BtRjRFX0VR?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-29T21:14:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Alertan por llegada de lluvias a la región a partir del lunes AFN",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "9a391ae4f01463c7"
+ },
+ {
+  "titulo": "La figura de primera dama evoluciona en la política mexicana",
+  "liga": "https://elcongresista.mx/politica/nacional/figura-primera-dama-politica",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:12:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "La figura de primera dama en México se transforma, afectando la política y las relaciones de poder en la actualidad.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "371ec7be599c8e02"
+ },
+ {
+  "titulo": "Ciudad Madero entrega certificaciones a 60 trabajadores en gestión de residuos",
+  "liga": "https://elcongresista.mx/tamaulipas/ciudad-madero-certificaciones-residuos",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:08:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Ciudad Madero entrega certificaciones a 60 trabajadores en tecnología de gestión de residuos, mejorando así sus servicios públicos.",
+  "temas": [
+   "Medio ambiente"
+  ],
+  "local": false,
+  "id": "910f8e0005596761"
+ },
+ {
+  "titulo": "Aumentaron exportaciones mexicanas de aceite de oliva",
+  "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3WGdGX3R5S3ozOUI5Mm9ySFJPY2hCTVE4Nk16Z09kSmhVWmJDVHVmYlhMellZQmE5cGxMUVQ5OEhKcWtDUXJNTGFKdS1KeWFGNTJOWU43emZneTA?oc=5",
+  "medio": "Ensenada.net",
+  "publicada": "2026-11-29T21:07:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Aumentaron exportaciones mexicanas de aceite de oliva Ensenada.Net",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "f8741a8f6557d6e7"
+ },
+ {
+  "titulo": "Hallan muerta a modelo Yessica Hernández Prado en carretera",
+  "liga": "https://elcongresista.mx/tamaulipas/hallan-muerta-yessica-hernandez-prado-carretera",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:06:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Yessica Hernández Prado, modelo mexicana, fue hallada muerta en la carretera México-Toluca el 12 de agosto de 2022.",
+  "temas": [
+   "Movilidad"
+  ],
+  "local": false,
+  "id": "dd0629a853d04dbc"
+ },
+ {
+  "titulo": "INE presenta diagnósticos sobre democracia en Feria del Libro",
+  "liga": "https://elcongresista.mx/justicia/ine-guadalajara-cultura-democratica",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:05:13-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "En la Feria del Libro de Guadalajara, el INE presenta diagnósticos sobre la democracia y la participación ciudadana en México.",
+  "temas": [
+   "Cultura y tradiciones",
+   "Proceso electoral",
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "51ea07ae856e2409"
+ },
+ {
+  "titulo": "Colectivo Madres, hasta encontrarte, Tecate, solicita apoyo para localizar a mujeres desaparecidas",
+  "liga": "https://elportavoznoticias.com.mx/colectivo-madres-hasta-encontrarte-tecate-solicita-apoyo-para-localizar-a-mujeres-desaparecidas/",
+  "medio": "El Portavoz",
+  "publicada": "2026-11-29T21:01:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "El Colectivo Madres, hasta encontrarte, Tecate, solicitó el apoyo de la ciudadanía para difundir fichas de búsqueda de mujeres desaparecidas y contribuir a su localización. A través de una publicación en redes... La entrada Colectivo Madres, hasta encontrarte, Tecate, solicita ap",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "0a34f658bf02c4ae"
+ },
+ {
+  "titulo": "Morelia registra 1,124 unidades en parque vehicular del ayuntamiento",
+  "liga": "https://elcongresista.mx/politica/michoacan/morelia-parque-vehicular-1124-unidades",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T21:01:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Morelia informa que su parque vehicular cuenta con 1,124 unidades, valorizadas en 379 millones de pesos.",
+  "temas": [
+   "Gobierno municipal",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "2707562f0652b57a"
+ },
+ {
+  "titulo": "Encuentro Nacional de Pueblos Mágicos atrae a más de 110 mil visitantes",
+  "liga": "https://elcongresista.mx/tamaulipas/encuentro-nacional-pueblos-magicos-tamaulipas-2026",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T20:53:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "El Encuentro Nacional de Pueblos Mágicos en Tamaulipas reunió más de 110 mil asistentes y generó una derrama económica de 114.9 millones de pesos.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "1d11fced2aa2e26e"
+ },
+ {
+  "titulo": "Arrestan a dos militares tras enfrentamiento mortal en Tecate",
+  "liga": "https://elcongresista.mx/seguridad/enfrentamiento-tecate-muerto-militares-retenidos",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T20:52:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Un enfrentamiento en Tecate resultó en un muerto y la retención de dos militares, durante el operativo Tecate Seguro.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "cdbce2b8fe44becc"
+ },
+ {
+  "titulo": "Salió con ropa robada puesta de un negocio",
+  "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GVHAtS2tydkhHWE45dEtXamVFSHNoU2Z2Q1IzOXZ0S1ItWTFYcVpfakticGY0SlgyWW5iTFJJSlk3dXNZb0JFc3VrU3I3LWdKZENmRWstak9kanM?oc=5",
+  "medio": "Ensenada.net",
+  "publicada": "2026-11-29T20:48:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Salió con ropa robada puesta de un negocio Ensenada.Net",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "bf4a40e7c8b3bc43"
+ },
+ {
+  "titulo": "Morelia enciende más de 2 millones de luces navideñas",
+  "liga": "https://elcongresista.mx/politica/michoacan/morelia-luces-navidenas-2026",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T20:47:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Morelia ilumina su Centro Histórico con más de 2 millones de luces navideñas, destacando la Navidad Mágica 2026.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "da1a82f148446203"
+ },
+ {
+  "titulo": "Michoacán presenta 40 experiencias de turismo comunitario a UNESCO",
+  "liga": "https://elcongresista.mx/politica/michoacan/michoacan-turismo-comunitario-unesco",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T20:47:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Michoacán presenta 40 experiencias de turismo comunitario ante UNESCO, buscando promover el desarrollo local y sostenible.",
+  "temas": [
+   "Economía y empleo",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "52862199476943d0"
+ },
+ {
+  "titulo": "Un muerto y dos militares heridos en Lomatova tras enfrentamiento",
+  "liga": "https://elcongresista.mx/politica/baja-california/enfrentamiento-lomatova-muerto-militares-heridos",
+  "medio": "El Congresista",
+  "publicada": "2026-11-29T20:45:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Un enfrentamiento en Lomatova deja un muerto y dos militares heridos, vinculado a la violencia por huachicol.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "c6b70fdc566fda5d"
+ },
+ {
+  "titulo": "Christian Nodal reaparece en Guadalajara tras anunciar una pausa en sus presentaciones en México",
+  "liga": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOFRnY1g2VnR3OWt2czQtREFiM2ZNZ04xOWVDTXg1cTNrdHROMmdQaEdSWVQ2X2dNUFkwUEN3ajBFRmt5QXprNXNCU3Mwbm9tcENOaFoyYjFRVWRVTzRvU19Ea1VDdnZIbnhySF9TRlI4aE5ZajJDMktGWklqSG9rZHdDMjJUam9wWnU4LVJtLVZGeGV4QkhTMkZ5Q0gybi1kRDV0MVJhaTFyTE1Cd3Zad3htRXJlemJ2MDJFcUM0ZXlONzk3YUFqU1plRzRlSkVkR0lHMw?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-11-29T20:44:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Christian Nodal reaparece en Guadalajara tras anunciar una pausa en sus presentaciones en México Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "23afbe087deb0959"
+ },
+ {
   "titulo": "UIF denuncia a Guadalupe Taddei y 42 más por lavado de dinero",
   "liga": "https://elcongresista.mx/justicia/uif-denuncia-guadalupe-taddei-lavado-dinero",
   "medio": "El Congresista",
@@ -416,6 +980,20 @@
   ],
   "local": false,
   "id": "187b8c43cd521536"
+ },
+ {
+  "titulo": "Noticias sobre kilometro 1",
+  "liga": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90Z0hYMFJNaXE2Z203bVhSem5UeDJ5X3o0eXVuYjFZdjhWbGc0MGs3VEVZakF4YmFzRmJ0dXVkTk5zeXZmakZUc0d6UUh0Mk8tUXVnbFlBMEJrLUNHVFE?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-11-29T19:22:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Noticias sobre kilometro 1 Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "d6f7ca33063e7688"
  },
  {
   "titulo": "Fuerte oleaje transforma la actividad en Playas de Tijuana; comerciantes reportan bajas ventas",

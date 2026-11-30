@@ -1,5 +1,563 @@
 [
  {
+  "titulo": "Acuacultura de camarón en Sinaloa: motor de empleo y producción nacional",
+  "liga": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS0s3bzdzeHl1VXRnSVptRm5kbUhkRHhKTmlaZ3hoX1VOdF9DNjA4TmRFSUcydGNNVnVDVmlpbjFmby10NG53MnIydW9YQTREVzN4V19lM0lEX1pYNlZRVEhMaFQ4RV9xUjNnQVdhRzNjYmpDdXB1bm5PNXR0NVUwX0dZekFPMlZYekQycHhtM25XbE1zcDl4VXJmZ0s2T19KdUY3RjhYQVdBTEMtbGlWRVdGWE5tOUkweUNvUUZGT2NpdXA1TFFMb0IwN3Q1dw?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-11-29T22:15:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Acuacultura de camarón en Sinaloa: motor de empleo y producción nacional Debate",
+  "temas": [
+   "Economía y empleo",
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "8c3b77fe590815cc"
+ },
+ {
+  "titulo": "Sismo de magnitud 7.4 sacude a Alaska; activan alerta de tsunami",
+  "liga": "https://riodoce.mx/2026/11/29/sismo-de-magnitud-7-4-sacude-a-alaska-activan-alerta-de-tsunami/",
+  "medio": "Ríodoce",
+  "publicada": "2026-11-29T22:11:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "03b7ed9630db35dd"
+ },
+ {
+  "titulo": "Identifican a Salvador, guardia nacional encontrado muerto en canal",
+  "liga": "https://lado.mx/noticia/22437158/",
+  "medio": "Lado.mx",
+  "publicada": "2026-11-29T22:10:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Salvador, un guardia nacional desaparecido desde el 18 de noviembre, fue encontrado muerto en el canal San Lorenzo, Sinaloa.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "17b20eb298657a31"
+ },
+ {
+  "titulo": "Ébola deja más de 6 mil muertos en Congo y enciende alertas internacionales",
+  "liga": "https://lineadirectaportal.com/internacional/ebola-deja-mas-de-6-mil-muertos-en-congo-y-enciende-alertas-internacionales-2026-11-29__1746562",
+  "medio": "Línea Directa",
+  "publicada": "2026-11-29T22:07:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "El brote acumula más de 12 mil contagios y se extiende a ocho provincias congoleñas, mientras avanzan los ensayos de vacunas experimentales",
+  "temas": [
+   "Salud"
+  ],
+  "local": false,
+  "id": "b38cd6de79ba6155"
+ },
+ {
+  "titulo": "¿Está limpia el agua de las playas de Mazatlán, Sinaloa? Analizan cinco zonas turísticas y estos fueron los resultados",
+  "liga": "https://losnoticieristas.com/sinaloa/2026/11/esta-limpia-el-agua-de-las-playas-de-mazatlan-sinaloa-analizan-cinco-zonas-turisticas-y-estos-fueron-los-resultados-1175103/",
+  "medio": "Los Noticieristas",
+  "publicada": "2026-11-29T22:02:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "De 16 muestras recolectadas en Cerritos, Luna Bonita, Gaviotas, Del Mar y Olas Altas de Mazatlán, Sinaloa, 14 registraron niveles inferiores al parámetro bacteriológico de referencia; el monitoreo se realizó en coordinación con COEPRISS",
+  "temas": [
+   "Agua"
+  ],
+  "local": true,
+  "id": "a04041204600ef83"
+ },
+ {
+  "titulo": "Vacaciones de invierno: SEP confirma cuándo inician; calendario",
+  "liga": "https://noticieroaltavoz.com/vacaciones-de-invierno-sep-confirma-cuando-inician-calendario/",
+  "medio": "Noticiero Altavoz",
+  "publicada": "2026-11-29T21:58:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Ciudad de México.- Las vacaciones de invierno 2026 están cada vez más cerca y millones de estudiantes de educación básica en México se preparan para disfrutar del descanso por las celebraciones de Navidad y Año Nuevo. Para que las familias puedan organizar sus actividades, la Sec",
+  "temas": [
+   "Educación"
+  ],
+  "local": true,
+  "id": "d10c303708c547ad"
+ },
+ {
+  "titulo": "Chivas golea a Pachuca en el Estadio Akron y enfrentará a Monterrey en semifinales",
+  "liga": "https://www.sinaloahoy.com.mx/portal/chivas-pachuca-semifinales-apertura-2026/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-11-29T21:54:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Chivas golea a Pachuca en el Estadio Akron y enfrentará a Monterrey en semifinales Chivas venció 4-1 a Pachuca en el Estadio Akron y avanzó con un global de 5-3. Su rival en semifinales será Monterrey. Sinaloahoy - Noticias de Sinaloa y el mundo Sinaloahoy",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "57b46a118df412e8"
+ },
+ {
+  "titulo": "¡Otra vez, tinto en sangre! Cañeros con un pisa y corre en fly al short stop, gana y barre a Yaquis",
+  "liga": "https://lineadirectaportal.com/deportes/otra-vez-tinto-en-sangre-caneros-con-un-pisa-y-corre-en-fly-al-short-stop-gana-y-barre-a-yaquis-2026-11-29__1746582",
+  "medio": "Línea Directa",
+  "publicada": "2026-11-29T21:47:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Una carrera anotada de Randy Romero con elevado de sacrificio al campo corto marcó el destino del 4-3 en Chevron Park",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "0cc162e234c78f09"
+ },
+ {
+  "titulo": "Tomateros de Culiacán rescata el juego del honor frente a Algodoneros en el Kuroda Park",
+  "liga": "https://lineadirectaportal.com/deportes/tomateros-de-culiacan-rescata-el-juego-del-honor-frente-a-algodoneros-en-el-kuroda-park-2026-11-29__1746580",
+  "medio": "Línea Directa",
+  "publicada": "2026-11-29T21:41:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Jon Singlenton conectó par de jonrones y produjo cuatro carreras en la victoria de los guindas sobre Guasave",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "f5c88df00aae0ee8"
+ },
+ {
+  "titulo": "Asesinan a balazos a un hombre y una mujer en una vivienda cerca de Valles del Sol, en Culiacán",
+  "liga": "https://cafenegroportal.com/asesinan-a-balazos-a-un-hombre-y-una-mujer-en-una-vivienda-cerca-de-valles-del-sol-en-culiacan/",
+  "medio": "Café Negro",
+  "publicada": "2026-11-29T21:41:15-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Culiacán, Sinaloa (Café Negro Portal).– Un hombre y una mujer fueron asesinados a balazos dentro de una vivienda en un asentamiento irregular cercano al fraccionamiento Valles del Sol, en las inmediaciones del Aeropuerto Internacional de Culiacán. El doble homicidio fue reportado",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "3d730fb9856658e5"
+ },
+ {
+  "titulo": "Hallan sin vida a un hombre y una mujer en vivienda cerca de la feria ganadera de Culiacán",
+  "liga": "https://www.sinaloahoy.com.mx/portal/personas-vida-feria-ganadera-culiacan/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-11-29T21:36:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Hallan sin vida a un hombre y una mujer en vivienda cerca de la feria ganadera de Culiacán Un hombre y una mujer fueron hallados sin vida en una vivienda cerca de la feria ganadera de Culiacán. Sus identidades se mantienen como datos preliminares. Sinaloahoy - Noticias de Sinaloa",
+  "temas": [
+   "Seguridad",
+   "Cultura y tradiciones",
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "f77b3d63ae11bdbb"
+ },
+ {
+  "titulo": "Asesinan a un hombre y una mujer en zona de invasiones cerca de Valles del Sol, en Culiacán",
+  "liga": "https://www.noroeste.com.mx/seguridad/asesinan-a-un-hombre-y-una-mujer-en-zona-de-invasiones-cerca-de-valles-del-sol-en-culiacan-LD27715428",
+  "medio": "Noroeste",
+  "publicada": "2026-11-29T21:35:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Un hombre y una mujer fueron asesinados a balazos en el interior de una vivienda en una zona de invasiones, cerca del fraccionamiento Valles del Sol, al surponiente de Culiacán. Los hechos se reportaron alrededor de las 19:00 horas de este domingo 29 de noviembre, sobre el buleva",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "a38b7823b7e8d818"
+ },
+ {
+  "titulo": "Charros barre doble cartelera y se queda con la serie ante Venados",
+  "liga": "https://punto.mx/2026/11/29/charros-barre-doble-cartelera-y-se-queda-con-la-serie-ante-venados/",
+  "medio": "Punto MX",
+  "publicada": "2026-11-29T21:35:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Charros de Jalisco vence 6-5 y 9-8 a Venados en una doble jornada de emociones, para llevarse la serie 2-1 en el Estadio Panamericano La entrada Charros barre doble cartelera y se queda con la serie ante Venados se publicó primero en Punto MX .",
+  "temas": [
+   "Seguridad",
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "d0cccd3a8ce58428"
+ },
+ {
+  "titulo": "Organizaciones civiles, políticas y jueces federales piden al INE evitar sobrerrepresentación",
+  "liga": "https://riodoce.mx/2026/11/29/organizaciones-civiles-politicas-y-jueces-federales-piden-al-ine-evitar-sobrerrepresentacion/",
+  "medio": "Ríodoce",
+  "publicada": "2026-11-29T21:35:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "8dd7198a9d0dbd02"
+ },
+ {
+  "titulo": "LMP: Tomateros supera 14-7 a Algodoneros y rescata el duelo de honor con una ofensiva de 16 imparables",
+  "liga": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMDRHbXNHWmY0LUNfUWRiN3pTSzY0cG1uWi15NlhDdTAzbTZWSWFheUYxS2twcXFuanNWX3V2ZlM1bjVVanNLTU54Rjc1ZG0yVGFRN1hqekxSTXZKOHVLVGtnSFZ6NDdrM3d6SWxYcGRGaTE2UUVnR18zU09Ud3BIU3RGbS1zallqQ1ZrMzFfTnd6dGg3NWNOXzJabkR6bW5rMktnSERUam1ISFJNRC1wNTBxM1ZGMU8xeHRXSjRDdVFtc0xmbjhvd2FIWTFUZkRXWWlGaGlyS0JwbTNJOUNFdU11VFR3b0xMZ3Iw?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-11-29T21:33:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "LMP: Tomateros supera 14-7 a Algodoneros y rescata el duelo de honor con una ofensiva de 16 imparables Debate",
+  "temas": [
+   "Campo y pesca",
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "254868fbcef92a85"
+ },
+ {
+  "titulo": "El cóctel Sinaloa y la fuerza del Estado",
+  "liga": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82REx6ei1IRTd0Q1RhLWRwMUJ6RHloTmpkZGd1eU9RQ1dOV1ZzTTFlVFR5SnI3dHZTd1JrMlE2YTluR0RyY2hEdmNFTzlmZ3RFaENZTTlYdzVkSkl1XzVuUUFyV05LRkJUN2Z3S20zT013MjhJdkdYZTlVeUt0OVU?oc=5",
+  "medio": "Quinceminutos.MX",
+  "publicada": "2026-11-29T21:31:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "El cóctel Sinaloa y la fuerza del Estado Quinceminutos.MX",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "0c641bc85a2edbae"
+ },
+ {
+  "titulo": "Asesinan a balazos a un hombre y una mujer en Culiacán, Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONkozZnhoOFFlcENTNkV4bXdfSGVvQ0VfbS1KdDFjdDJCTjFac05UWXFjQ0g5VEdQRWNTMVZmUFU2RjhQRm9EMUpoQlBiNUpldUlxNzMyVWtCU1ItZUJveTVJaS1SX2JpTTNRcmRKblloQnJxSTJROFRPWG1Da0stWjRtMF9xbG1CVXI0MTFkZGhndDl2WFkxZ3EweFZfdC1YQWlRcXI5dzZCQ3FNZnlENEVGNmRVdHozcmx2eEtxTmVaM1k?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-11-29T21:30:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Asesinan a balazos a un hombre y una mujer en Culiacán, Sinaloa Debate",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "596c7e4951474a73"
+ },
+ {
+  "titulo": "Ejecutan a balazos a pareja dentro de una zona de invasiones del sector Canal 7 de Culiacán",
+  "liga": "https://losnoticieristas.com/policiaca/2026/11/ejecutan-a-balazos-a-pareja-dentro-de-una-zona-de-invasiones-del-sector-canal-7-de-culiacan-1175092/",
+  "medio": "Los Noticieristas",
+  "publicada": "2026-11-29T21:30:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Las víctimas fueron atacadas a tiros en el interior de una vivienda construida con material vulnerable",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "96d92791c819dfa0"
+ },
+ {
+  "titulo": "Descartan muertes de mariposas monarca en El Rosario tras nevada",
+  "liga": "https://lado.mx/noticia/22437006/",
+  "medio": "Lado.mx",
+  "publicada": "2026-11-29T21:28:35-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Homero Gómez Jr. asegura que no hubo muertes de mariposas monarca en El Rosario, Michoacán, tras la nevada del 29 de noviembre.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "1ca2e775adc7fa3d"
+ },
+ {
+  "titulo": "Asesinan a balazos a una pareja dentro de una vivienda cerca de Valles del Sol, en Culiacán",
+  "liga": "https://www.luznoticias.mx/2026-11-29/policiaca/asesinan-a-balazos-a-una-pareja-dentro-de-una-vivienda-cerca-de-valles-del-sol-en-culiacan-/317232",
+  "medio": "Luz Noticias",
+  "publicada": "2026-11-29T21:26:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "446d6145410f200c"
+ },
+ {
+  "titulo": "LMP: Cañeros de Los Mochis remata la obra ante Yaquis de Obregón y firma una barrida en el Chevron Park",
+  "liga": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNa1FleE1NTWg2RWNfbU1hN2MtQnI3NHItYjVTalVKZUgxSzh5VF9uZW5sbUVkb2J0M1RPNklkMWtla1pjdkpxMUxyaFVDN2FRcmZpQjNMNjM0Y2VvY0xjaVg4alFUWVNDLXl4Q2FwTlRKdmR6dWQzd243OXBHT3JnZVdsM3Fndmh4cmhITktpSkhkUGl5TXpjTTZHVHc4bGw2MFVrQ1p4M1c1WjJxNzFkblFsS2x6WHJwVnJweVVJY1lvMEV0dC0zSUZSQ3FwcFZ0NklkOVl3endqNzF0SXhPaDFsZUkwbFNJY01USQ?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-11-29T21:25:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "LMP: Cañeros de Los Mochis remata la obra ante Yaquis de Obregón y firma una barrida en el Chevron Park Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "76f3619d5594acbe"
+ },
+ {
+  "titulo": "Satisface a autoridades de Mocorito máxima distinción turística como Pueblo Mágico; obtiene cinco rehiletes",
+  "liga": "https://lado.mx/noticia/22436990/",
+  "medio": "Lado.mx",
+  "publicada": "2026-11-29T21:25:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "La directora de Turismo Municipal, Diana Guadalupe López Cervantes, destacó que este resultado es producto del trabajo conjunto entre gobierno y ciudadanía, al lograr el nivel Consolidado dentro de la Estrategia Nacional de Pueblos Mágicos",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "eea425c7c745c7bc"
+ },
+ {
+  "titulo": "Rescatan a dos turistas de Zacatecas atrapados por el oleaje en Playa Norte 2, en Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMXhUVlhsemZiVVJieFJGd0k5Z3BXNmd3U1ZIdkpNZmE5UTNGRmpHWUVSQ0pONFZUMVo4TFkxaVdTRzROOWhWUEF2THNLUGtnX0FNOG51cE4zU2ljdlFLSTJmS0dsVWZibXBlTmxFQjJuOGpFOXczdHdDUkdXUjNFX0F5a2JmVXRPc1pZbDRWcnpoVEVOX0NLdUZhVjhNUUVVVHhkUDdxYlVidHdjN2xGMUQzZ1dVd2g3dXhTZ1VMY3U3ejlQaHFIZGNJcEpBSnhzVnRycFp6ZlhSNEdlNmVReEdQd3hYNXM?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-11-29T21:24:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Rescatan a dos turistas de Zacatecas atrapados por el oleaje en Playa Norte 2, en Mazatlán Debate",
+  "temas": [
+   "Clima",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "ce83b6eed2f3169b"
+ },
+ {
+  "titulo": "Privan de la vida a hombre en vivienda de la colonia CNOP previamente atacada en Culiacán",
+  "liga": "https://www.sinaloahoy.com.mx/portal/hombre-privado-vida-cnop-culiacan/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-11-29T21:23:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Privan de la vida a hombre en vivienda de la colonia CNOP previamente atacada en Culiacán Un hombre fue privado de la vida en una vivienda de la colonia CNOP, en Culiacán. En el inmueble se habían registrado al menos otros dos ataques armados. Sinaloahoy - Noticias de Sinaloa y e",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "79990f87fac8b462"
+ },
+ {
+  "titulo": "Matan a una pareja en Valles del Sol.",
+  "liga": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50VDltWHBWQWtQZ2NlY1hJeEtTWEhMN28zRmNDa0xtblZoVjIyQUdKRkxPalppaHNQNXo1cWdRN0pjeksxYUlYZDZFTGZlNU1QOFBnMEhFdmpCb0cyaUZRQjlUajNlb1BOcXNxWkVwdw?oc=5",
+  "medio": "Viva la Noticia",
+  "publicada": "2026-11-29T21:23:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Matan a una pareja en Valles del Sol. Viva la Noticia",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "ceeff751a3519674"
+ },
+ {
+  "titulo": "Algodoneros es doblegado por tomateros para impedir la barrida .",
+  "liga": "https://vivalanoticia.mx/algodoneros-es-doblegado-por-tomateros-para-impedir-la-barrida/",
+  "medio": "Viva la Noticia",
+  "publicada": "2026-11-29T21:19:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Tomateros de Culiacán marcó nueve carreras en el primer tercio del partido y de esa manera derrotaron al son de 14-7 a Algodoneros de Guasave para impedir ser barridos en el Kuroda Park, pero a pesar de ello los blanquiazules siguen en la cima del standing. Ahora los sinaloenses ",
+  "temas": [
+   "Campo y pesca",
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "b4468efb3a39aca4"
+ },
+ {
+  "titulo": "Rescatan a cinco personas de Chihuahua tras volcadura de velero en Mazatlán",
+  "liga": "https://www.sinaloahoy.com.mx/portal/rescate-velero-generalillo-playa-gaviotas-mazatlan/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-11-29T21:19:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Rescatan a cinco personas de Chihuahua tras volcadura de velero en Mazatlán Las cinco personas, originarias de Chihuahua, fueron rescatadas frente a playa Gaviotas. Personal médico las valoró y no necesitaron traslado hospitalario. Sinaloahoy - Noticias de Sinaloa y el mundo Sina",
+  "temas": [
+   "Accidentes",
+   "Salud"
+  ],
+  "local": true,
+  "id": "c133992008579ca1"
+ },
+ {
+  "titulo": "Asesinan a balazos a una pareja dentro de una vivienda cerca del sector de la Feria Ganadera",
+  "liga": "https://reflectores.mx/asesinan-a-balazos-a-una-pareja-dentro-de-una-vivienda-cerca-del-sector-de-la-feria-ganadera/",
+  "medio": "Reflectores",
+  "publicada": "2026-11-29T21:18:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Un hombre y una mujer fueron asesinados a balazos la noche de este domingo al interior de una vivienda ubicada en el fraccionamiento Valles del So The post Asesinan a balazos a una pareja dentro de una vivienda cerca del sector de la Feria Ganadera appeared first on ReflectoresMX",
+  "temas": [
+   "Seguridad",
+   "Cultura y tradiciones",
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "50a74bdee68c6ca6"
+ },
+ {
+  "titulo": "¿Cuánto dinero gana Mariah Carey cada Navidad con su canción más famosa?",
+  "liga": "https://lineadirectaportal.com/entretenimiento/cuanto-dinero-gana-mariah-carey-cada-navidad-con-su-cancion-mas-famosa-2026-11-29__1746574",
+  "medio": "Línea Directa",
+  "publicada": "2026-11-29T21:18:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Lanzada en 1994, &quot;All I Want for Christmas Is You&quot; sigue siendo un fenómeno musical y comercial que recupera popularidad cada diciembre",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "4d26cba2a1166225"
+ },
+ {
+  "titulo": "Ataque armado dentro de una vivienda deja a un hombre y una mujer sin vida en Culiacán",
+  "liga": "https://lineadirectaportal.com/policiaca/ataque-armado-dentro-de-una-vivienda-deja-a-un-hombre-y-una-mujer-sin-vida-en-culiacan-2026-11-29__1746564",
+  "medio": "Línea Directa",
+  "publicada": "2026-11-29T21:16:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Las víctimas fueron localizadas por policías estatales y municipales en una zona de invasiones frente al residencial El Cardenal en el sector Aeropuerto",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "469ac63f45ab9c68"
+ },
+ {
+  "titulo": "Habitantes reportan presunto enfrentamiento armado entre Marina y civiles en Cajón Verde, Rosario",
+  "liga": "https://www.sinaloahoy.com.mx/portal/presunto-enfrentamiento-cajon-verde-rosario/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-11-29T21:16:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Habitantes reportan presunto enfrentamiento armado entre Marina y civiles en Cajón Verde, Rosario Habitantes de Cajón Verde, Rosario, reportaron detonaciones y un presunto enfrentamiento entre marinos y civiles armados. No hay confirmación oficial. Sinaloahoy - Noticias de Sinalo",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "e916385ab55c02f5"
+ },
+ {
+  "titulo": "Reforma 70: Hermanastras",
+  "liga": "https://riodoce.mx/2026/11/29/reforma-70-hermanastras/",
+  "medio": "Ríodoce",
+  "publicada": "2026-11-29T21:15:15-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "4ad03b1f3fb81ac1"
+ },
+ {
+  "titulo": "En duelos cargados de adrenalina, Venados de Mazatlán finaliza estancia en Zapopan con doble cartelera.",
+  "liga": "https://vivalanoticia.mx/en-duelos-cargados-de-adrenalina-venados-de-mazatlan-finaliza-estancia-en-zapopan-con-doble-cartelera/",
+  "medio": "Viva la Noticia",
+  "publicada": "2026-11-29T21:11:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Venados de Mazatlán cerró con doble cartelera su estancia en el estadio Panamericano ante Charros de Jalisco, que se quedó con ambos encuentros con pizarras de 6-5 y 9-8, respectivamente. En el duelo que cerró la serie, segundo del domingo, fue Venados quien tomó la ventaja con s",
+  "temas": [
+   "Seguridad",
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "5a3984ee06e27108"
+ },
+ {
+  "titulo": "El parque Country IV fortalece la convivencia vecinal en Culiacán",
+  "liga": "https://www.tusbuenasnoticias.com/noticias/sinaloa/2026/11/29/67683-el-parque-country-iv-fortalece-la-convivencia-vecinal-en-culiacan",
+  "medio": "Tus Buenas Noticias",
+  "publicada": "2026-11-29T21:06:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Con una cancha sintética, un sendero y una bibliocasita, este parque reúne a las familias gracias al compromiso de sus vecinos en Culiacán",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "77c9830818ed9006"
+ },
+ {
+  "titulo": "Sinaloa plantea presupuesto de casi 81,000 millones de pesos para el 2027",
+  "liga": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX0EyUGlaTnpmbUVmdFR3aXBzRVdWR282QVZPTERubVVudXlWS3d0aGZOelViSE9saTdkMUpNaTJRb1B3RVV3TV9tdGR0SUVRMk4tSGx3dFRTNHl0SVZIaTAtTFBuRkFZeFdQVUc3Q3hBQnBZNVpvc2hlU25GUkhnZjJ5cG14ZGV0bGc?oc=5",
+  "medio": "Yahoo",
+  "publicada": "2026-11-29T20:59:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Sinaloa plantea presupuesto de casi 81,000 millones de pesos para el 2027 Yahoo",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "1b626694c3d53a69"
+ },
+ {
+  "titulo": "Partido Popular gana en España y podrá gobernar con apoyo de extrema derecha",
+  "liga": "https://noticieroaltavoz.com/partido-popular-gana-en-espana-y-podra-gobernar-con-apoyo-de-extrema-derecha/",
+  "medio": "Noticiero Altavoz",
+  "publicada": "2026-11-29T20:57:11-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "España.- El conservador Partido Popular (PP) ganó este domingo las elecciones legislativas anticipadas en España y quedó en posición de alcanzar una mayoría absoluta con el apoyo de la extrema derecha de Vox, tras ocho años de gobierno del socialista Pedro Sánchez. Con más del 99",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "95144ee4b3725b20"
+ },
+ {
+  "titulo": "A disposición de la FGR, hombre que disparó contra dos mujeres en la colonia Canteras de Los Mochis",
+  "liga": "https://www.luznoticias.mx/2026-11-29/policiaca/a-disposicion-de-la-fgr-hombre-que-disparo-contra-dos-mujeres-en-la-colonia-canteras-de-los-mochis-/317231",
+  "medio": "Luz Noticias",
+  "publicada": "2026-11-29T20:56:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "ad485d25eb29abe7"
+ },
+ {
+  "titulo": "Emergencia por inundaciones golpea a miles de familias en el norte de Perú",
+  "liga": "https://lineadirectaportal.com/internacional/emergencia-por-inundaciones-golpea-a-miles-de-familias-en-el-norte-de-peru-2026-11-29__1746576",
+  "medio": "Línea Directa",
+  "publicada": "2026-11-29T20:46:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "El Gobierno peruano prepara apoyos económicos y ayuda humanitaria, mientras gestiona maquinaria para retirar el agua acumulada y prevenir nuevas afectaciones",
+  "temas": [
+   "Agua",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "c191396138da56e4"
+ },
+ {
+  "titulo": "Charros deja tendidos a Venados con triunfo de 9-8 y se queda con la serie en Zapopan",
+  "liga": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNanRlekJyOFd6c3MzYzRjVk9zLW5aN21BbmVuR2JCTmlhRTZNbEpPbUVhQVlvdlM2MkhxLXA1dTdla1kzd2pDNUpBQ1pBdWZiUGxONEkzSHlwTGdLUzJUYVI3WncyRGxFQnUxbC1WdWtUUk1LaXA5NVBQNlE0TkFTa0lrQ3VNT2UySzVZM2FyR2wyVlNvQTM1ejc4bGhFWTdkU0RJTDU2UGxnYTZxRW8xT2k0ZEpDZEdrSmxJVXhlbGZwNEN1TUdlcG5kdURxaUxkNzFvajFB?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-11-29T20:43:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Charros deja tendidos a Venados con triunfo de 9-8 y se queda con la serie en Zapopan Debate",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "799d86b048cc229b"
+ },
+ {
   "titulo": "Detienen a vecino de Las Canteras con arma de fuego tras reporte de riña familiar en Los Mochis",
   "liga": "https://losnoticieristas.com/policiaca/2026/11/detienen-a-vecino-de-las-canteras-con-arma-de-fuego-tras-reporte-de-rina-familiar-en-los-mochis-1175082/",
   "medio": "Los Noticieristas",
@@ -12,6 +570,50 @@
   ],
   "local": true,
   "id": "42d669b2c87051f4"
+ },
+ {
+  "titulo": "Estos municipios de Sinaloa esperan lluvias fuertes esta semana por posible llegada del frente frío número 10",
+  "liga": "https://www.luznoticias.mx/2026-11-29/sinaloa/estos-municipios-de-sinaloa-esperan-lluvias-fuertes-esta-semana-por-posible-llegada-del-frente-frio-numero-10-/317228",
+  "medio": "Luz Noticias",
+  "publicada": "2026-11-29T20:34:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "",
+  "temas": [
+   "Clima",
+   "Gobierno municipal",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "4fed7a2bfd797e80"
+ },
+ {
+  "titulo": "Productores de Culiacán tienen hasta diciembre para tramitar permisos de siembra ante falta de crédito",
+  "liga": "https://www.sinaloahoy.com.mx/portal/permisos-siembra-culiacan-credito-agricola/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-11-29T20:31:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Productores de Culiacán tienen hasta diciembre para tramitar permisos de siembra ante falta de crédito El plazo para tramitar el permiso de siembra vence el 31 de diciembre. Representantes del sector advierten dificultades de financiamiento en Culiacán y Navolato. Sinaloahoy - No",
+  "temas": [
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "53797f441270a1e2"
+ },
+ {
+  "titulo": "Incendio en hangar de Caimanero deja una persona lesionada y moviliza a emergencias en Guasave",
+  "liga": "https://www.sinaloahoy.com.mx/portal/incendio-hangar-caimanero-guasave/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-11-29T20:26:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Incendio en hangar de Caimanero deja una persona lesionada y moviliza a emergencias en Guasave Una persona resultó lesionada preliminarmente durante el incendio de un hangar en Caimanero. Los cuerpos de emergencia extremaron precauciones por combustible de aviación. Sinaloahoy - ",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "9f6e7bc2a50a14b0"
  },
  {
   "titulo": "Policías de Ahome localizan caja de herramientas con droga y dinero en fraccionamiento de Los Mochis",
@@ -68,6 +670,20 @@
   ],
   "local": false,
   "id": "08833ef8529fe567"
+ },
+ {
+  "titulo": "Agente de la Guardia Nacional originario de Puebla es hallado sin vida en canal de Culiacán",
+  "liga": "https://www.sinaloahoy.com.mx/portal/agente-guardia-nacional-canal-culiacan/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-11-29T20:15:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "Agente de la Guardia Nacional originario de Puebla es hallado sin vida en canal de Culiacán El agente activo de la Guardia Nacional era originario de Puebla y fue localizado sin vida en una compuerta del canal San Lorenzo, en Los Huizaches. Sinaloahoy - Noticias de Sinaloa y el m",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "f51ecad90eaa7b10"
  },
  {
   "titulo": "Don Jaime y doña Meche encienden la magia de la Navidad en la colonia Benito Juárez de Mazatlán",
@@ -308,6 +924,20 @@
   "id": "b67a8d45b409d43a"
  },
  {
+  "titulo": "André Jardine queda fuera del Shabab Al-Ahli y ya suena para regresar al futbol mexicano",
+  "liga": "https://www.luznoticias.mx/2026-11-29/deportes/andre-jardine-queda-fuera-del-shabab-al-ahli-y-ya-suena-para-regresar-al-futbol-mexicano/317226",
+  "medio": "Luz Noticias",
+  "publicada": "2026-11-29T19:37:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "15f4a8b27b321865"
+ },
+ {
   "titulo": "México femenil obtiene pase a la Copa del Mundo 2027 y Juegos Olímpicos 2028",
   "liga": "https://riodoce.mx/2026/11/29/mexico-femenil-obtiene-pase-a-la-copa-del-mundo-2027-y-juegos-olimpicos-2028/",
   "medio": "Ríodoce",
@@ -506,6 +1136,20 @@
   ],
   "local": true,
   "id": "8724ac91361f01e9"
+ },
+ {
+  "titulo": "UIF denuncia a Guadalupe Taddei y exfuncionarios ante FGR por lavado y corrupción: lo que se sabe",
+  "liga": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOXNOUG9JX3RXZWEtNDhDazJtM21BaFAwY29TMEtZUGxFYVNQRE5OalVuVlI0bk1KSng1Q05OLWxwVk5SMUlpblU4N28xYlo3Y2Z6V1R0bVFsSUdjU1h2NTN5T0FOS1JYeEstLUkyX040M3VSTzFtR2N4WFhrZkdhRXM1VkpQZ2tzcURmSWVBZVdxcXdWOXhBUzg4dzJ1ZWo3M3RsdDQwWHg0NHVjVWJua1RPbm82QVY0SkNKVVNIdDJ1Q0swSkxqRjhkeTR3XzlVVWtRQ09PTmZZM05rSGVGYTRpUXI?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-11-29T19:08:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-29T22:18:02-06:00",
+  "resumen": "UIF denuncia a Guadalupe Taddei y exfuncionarios ante FGR por lavado y corrupción: lo que se sabe Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b9ca7faa4188373f"
  },
  {
   "titulo": "Frente frío número 9 impacta México: lluvias intensas y vientos fuertes en varios estados",
