@@ -1,5 +1,801 @@
 [
  {
+  "titulo": "Bomberos de Tulancingo se capacitan en rescate vehicular y colapsos",
+  "liga": "https://elcongresista.mx/politica/hidalgo/bomberos-tulancingo-capacitacion-rescate-vehicular",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:36:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Bomberos de Tulancingo reciben capacitación en rescate vehicular y estructuras colapsadas para mejorar su respuesta ante emergencias.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "92b7ea85661c21e7"
+ },
+ {
+  "titulo": "Máquina de donación en Querétaro recauda apoyo hasta el 23 de dic.",
+  "liga": "https://elcongresista.mx/politica/queretaro/maquina-donacion-queretaro",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:32:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "La máquina de donación en Querétaro recauda apoyo para diversas causas hasta el 23 de diciembre en el Jardín Guerrero.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "ae0667148833e7ba"
+ },
+ {
+  "titulo": "Aumentan tarifas en autopistas de México, Toluca y Puebla hasta $9",
+  "liga": "https://elcongresista.mx/estado-de-mexico/aumento-tarifas-autopistas-noviembre",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:31:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Desde el 30 de noviembre, las tarifas en varias autopistas aumentan, incluyendo un peso en el recorrido de México a Toluca.",
+  "temas": [
+   "Movilidad"
+  ],
+  "local": false,
+  "id": "103d3cb5f40151d4"
+ },
+ {
+  "titulo": "Tienen PRI y MC grandes deudas en bancos, pese a recibir millones del erario",
+  "liga": "https://jornadabc.com.mx/02_secundarias/tienen-pri-y-mc-grandes-deudas-en-bancos-pese-a-recibir-millones-del-erario/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-11-30T11:31:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "El PRI informó que al tercer trimestre del año se acumularon pagos por 4 millones 365 mil 230 pesos para “remuneraciones a dirigentes” La entrada Tienen PRI y MC grandes deudas en bancos, pese a recibir millones del erario se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Política y partidos",
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "2b16f4bcb17d6b87"
+ },
+ {
+  "titulo": "Avisarán en las próximas horas si se suspenden clases hoy y mañana",
+  "liga": "https://puntonorte.info/2026/11/30/avisaran-en-las-proximas-horas-si-se-suspenden-clases-hoy-y-manana/",
+  "medio": "Punto Norte",
+  "publicada": "2026-11-30T11:29:50-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Tijuana.- La gobernadora Marina del Pïlar Ávila Olmeda informó que analizan la posible suspensión de clases a partir de la tarde de hoy, lunes 30 de noviembre y durante mañana 1 de diciembre, por el pronóstico de lluvias intensas para Baja California, lo que se confirmará en las ",
+  "temas": [
+   "Clima",
+   "Gobierno del estado",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "73fd0bd5f21ea162"
+ },
+ {
+  "titulo": "Lluvias intensas, oleaje elevado y posible nieve: así estará el clima en BC",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2x1bG5xbllLd2pSMHdXNVoyalZCakpzakdBSmY0bWhLMmV3dVRsVUVmVUN5Q1Z3T1V4WnZCRGQ3a2ZNYUF4S1hVTlo4REVqb3pIZWEtb0NIOEVCV3ZwRjN1VE4za19EU1E2RS1yTHpYYUdrWmgwVmQtN01jMG1EOV9UTnMwdmpuUlVyaW5SUDZUaTVsR3g5UVJWX3dFSFh5RjVKNjZSNm5RWl9VNGc?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-11-30T11:27:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Lluvias intensas, oleaje elevado y posible nieve: así estará el clima en BC Baja News",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "57ab06e669d24c6a"
+ },
+ {
+  "titulo": "Protección Civil Tamaulipas advierte frío de 9 grados por frente frío",
+  "liga": "https://elcongresista.mx/tamaulipas/proteccion-civil-tamaulipas-frente-frio-diciembre",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:26:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Protección Civil de Tamaulipas anticipa un descenso de temperaturas a 9 grados con el frente frío número 10 entre el 9 y 10 de diciembre.",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "08577b309adcabc0"
+ },
+ {
+  "titulo": "Albanese llama a México y otros países a cortar relaciones con Israel",
+  "liga": "https://jornadabc.com.mx/02_secundarias/albanese-llama-a-mexico-y-otros-paises-a-cortar-relaciones-con-israel/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-11-30T11:26:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "La jurista exhortó a los movimientos de solidaridad con Palestina a superar su fragmentación y concentrar sus esfuerzos en campañas comunes La entrada Albanese llama a México y otros países a cortar relaciones con Israel se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "00b7cf950d1033a0"
+ },
+ {
+  "titulo": "Phoenix Suns se enfrentan a Los Angeles Clippers este 1 de diciembre",
+  "liga": "https://elcongresista.mx/politica/nacional/suns-vs-clippers-1-diciembre-2026",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:25:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Phoenix Suns reciben a Los Angeles Clippers el 1 de diciembre en Arizona para un duelo clave en la NBA. Pronóstico a favor de los Suns.",
+  "temas": [
+   "Clima",
+   "Deportes y espectáculos",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "57b3761616199b74"
+ },
+ {
+  "titulo": "CEESP: rezago en infraestructura limita competitividad de México",
+  "liga": "https://elcongresista.mx/politica/nacional/ceesp-rezago-infraestructura-competitividad",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:24:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "CEESP señala que la falta de infraestructura eléctrica y de agua limita la competitividad y el crecimiento económico en México.",
+  "temas": [
+   "Agua",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "93c9e3dff2fb2c5c"
+ },
+ {
+  "titulo": "Manuel, último ganadero de Cabielles, lamenta abandono del campo",
+  "liga": "https://elcongresista.mx/politica/nacional/ultimo-ganadero-cabielles",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:22:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Manuel, último ganadero de Cabielles, denuncia el deterioro del campo y el abandono de viviendas en su aldea.",
+  "temas": [
+   "Campo y pesca",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "8d175aa91559865c"
+ },
+ {
+  "titulo": "Restauran masía en Empordà para abrir un hotel boutique de 15 hab.",
+  "liga": "https://elcongresista.mx/politica/nacional/restauracion-masia-emporda-hotel-boutique",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:21:29-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Eugenia Huguet transforma una masía en el Empordà en un hotel boutique de 15 habitaciones, combinando sostenibilidad y cultura.",
+  "temas": [
+   "Economía y empleo",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "ddf3c75ea1e84956"
+ },
+ {
+  "titulo": "Rusia traslada y militariza a más de 38 mil niños ucranianos.",
+  "liga": "https://elcongresista.mx/politica/nacional/rusia-ninos-ucranianos-trasladados",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:19:50-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Investigación de Yale revela que Rusia trasladó a más de 38 mil niños ucranianos y los sometió a entrenamiento militar.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "c381b693ef26d076"
+ },
+ {
+  "titulo": "Más de 3 mil 400 personas asisten al encendido del árbol navideño en Parque Esperanto",
+  "liga": "https://elportavoznoticias.com.mx/mas-de-3-mil-400-personas-asisten-al-encendido-del-arbol-navideno-en-parque-esperanto/",
+  "medio": "El Portavoz",
+  "publicada": "2026-11-30T11:13:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Más de 3 mil 400 personas acudieron el viernes 27 de noviembre al encendido del árbol navideño en el Parque Esperanto, donde familias tijuanenses disfrutaron de una velada con ambiente festivo y... La entrada Más de 3 mil 400 personas asisten al encendido del árbol navideño en Pa",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "ec3b1e66246d86df"
+ },
+ {
+  "titulo": "Convocan a manifestarse en contra de reubicación de tres juzgados orales en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUlIxdGlTM05BakRwS050bWhPNl9hTlJiWTZDLU8zeHBYR0lyTHp3UzFDQU05Ni1XQnc2MlV1eWxOUXBaenVvZnRqOVZGY0RJUnpac295cmNUT05sa3BHRy1zTmlsUnJBWHc1SXdMb2lET3A3U2xxd0Y4RTZNRnY1MUVyRmhQcTJRcHdNNHpPcUIzSXU5N3puZ2lvXzVMZmpkSElSSllHMktlM01ad1RzZGxweDRpbkJONGVmQUNVY0JfWTNrVllqYlpIbDVJdU82S0tPSjJlVQ?oc=5",
+  "medio": "En Linea BC",
+  "publicada": "2026-11-30T11:12:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Convocan a manifestarse en contra de reubicación de tres juzgados orales en Ensenada En Linea BC",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "4194d79e7dc70588"
+ },
+ {
+  "titulo": "Incendio en estacionamiento de Zona Río deja daños en tres vehículos",
+  "liga": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTWdEbEhmTzZZenJkWU5sSzRKemVhVGphTkZPV01SbGRRVE13VzlUcXJNQlJ5T2JCZS1QNkROcjVfUVRqWmRiMFZGX0pVUE15VzBuN0otR2xXN3RBZThMRDhNRWpfR2hxNkVGR3ppSmd3NU05RnFobHFXWk9NRzVDZ0JWaHhoajVaWWl5T0V1bzVHUnpLUTdKQUpoTlY2UUtKTFpUaEdrSFhkb0xCNG5rdjlHaDFvZ2NtVXM4?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-30T11:12:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Incendio en estacionamiento de Zona Río deja daños en tres vehículos AFN",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "e551c475d489fffe"
+ },
+ {
+  "titulo": "Conductor de plataforma choca contra taxi de ruta en Tijuana; hay 19 afectados",
+  "liga": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdTNOS1hRSS13QnZ6NTFfS05kVzZwd1dPZDhzZmFKZWhZYkNObXBzcUxGUWc0OVRUODY5UUJoTW5saGFFeU94SnFTNTdiOVV0aDliSHo5LWE4eTNyUXFCR3pZSjZvTm9UckotTkQwbUF2U2lFM0V0MXEtb0xlS1BRZks0VHRac3J0UGp4WHVuLV9NdnA5TktZNmhJUm9TV053ZmhteW5mak5kTzNZVENpNjJJT1l2TzhjMl9uSGxLeTRlQQ?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-11-30T11:10:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Conductor de plataforma choca contra taxi de ruta en Tijuana; hay 19 afectados Baja News",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "b8097f486814fb81"
+ },
+ {
+  "titulo": "Vehículo de transporte privado impactó contra un taxi en Otay",
+  "liga": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2JlQjJQdkRSdkpsSzhXcjRqNkJhaDdfVk5XYjlBZmsyc2U5ZWNtcEJaT2tWWVp3c0ZxN2lRN2kxLWp2aGVSMDZCaWlWYmMzTFFmeTFadGpGQnhkSkRjMDZWUTJNT0U4Ty1lbEx5aHc3bXptS2hyLXFraEVKdmhxcE5STFp0NmRfSVBZYWoybEpEcW5sN0pVZXVDSTNybHpCWUFHQkhYV2l5bF9BclRNN2RB?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-30T11:06:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Vehículo de transporte privado impactó contra un taxi en Otay AFN",
+  "temas": [
+   "Movilidad"
+  ],
+  "local": false,
+  "id": "7db7508487d74160"
+ },
+ {
+  "titulo": "Américo Villarreal busca aumentar el presupuesto forense en Tamaulipas",
+  "liga": "https://elcongresista.mx/tamaulipas/tamaulipas-aumento-presupuesto-forense",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:06:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "El gobernador Américo Villarreal plantea aumentar el presupuesto del Centro Forense en Altamira para mejorar la identificación de cuerpos.",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": false,
+  "id": "456970f71963b1de"
+ },
+ {
+  "titulo": "Vinculan a proceso a presunto agresor de policías en Michoacán",
+  "liga": "https://elcongresista.mx/politica/michoacan/vinculan-proceso-agresor-policias-apatzingan",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:03:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Vinculan a proceso a Alexis Josué “N” por intento de homicidio contra policías en Apatzingán, Michoacán.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "aa985829f64268d2"
+ },
+ {
+  "titulo": "Sismo de 6.8 en Chiapas ocasiona daños menores en infraestructura",
+  "liga": "https://elcongresista.mx/politica/chiapas/sismo-6-8-chiapas-danos-menores",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:02:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Un sismo de 6.8 en Chiapas genera daños menores en infraestructura sin reportar heridos hasta el momento.",
+  "temas": [
+   "Emergencias",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "fb2e07f0f1ea9538"
+ },
+ {
+  "titulo": "Extradición a EU del ‘El Chapo Isidro’ no será moneda de cambio: Sheinbaum",
+  "liga": "https://jornadabc.com.mx/principales/extradicion-a-eu-del-el-chapo-isidro-no-sera-moneda-de-cambio-sheinbaum/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-11-30T11:02:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "\"Ya hemos dado nuestra posición y cuando se pide una extradición tiene que haber las pruebas que determina el estado correspondiente\" La entrada Extradición a EU del ‘El Chapo Isidro’ no será moneda de cambio: Sheinbaum se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "65f1bc8d5fc93166"
+ },
+ {
+  "titulo": "Incendio destruye cinco viviendas de madera en la colonia Primer Ayuntamiento",
+  "liga": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQajd0ZE9FMWpxM2FTX1l6c1YyYzZmV2hTeGNSa2dnb0FoNGxfTlp5NVBMd1JESmQ4MDNpZHdodDlfUW9JR0l5QloyUnh4RDJUNlRCWGhoVmhvTlNIRDVidlNReWpjU0JNSTc5VTVuS2sxY3dCWDVYX243NVhidnk4Zk1pMVdqZkhlM3o1WmQ3ejVSalV5U2diV2dva0lScGppRnc4NGFWeU9QdXFpNXZoMDVLaw?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-11-30T11:02:29-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Incendio destruye cinco viviendas de madera en la colonia Primer Ayuntamiento Baja News",
+  "temas": [
+   "Gobierno municipal",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "0109ce9e77de13f1"
+ },
+ {
+  "titulo": "BUAP obtiene calificación AA-.mx de Moody's tras evaluación financiera",
+  "liga": "https://elcongresista.mx/politica/puebla/buap-calificacion-aamx-moody's",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:01:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Moody's Local México otorga a la BUAP la calificación AA-.mx, destacando su crecimiento y solidez financiera.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "424ef677b49b72fb"
+ },
+ {
+  "titulo": "Octavio Ocampo promueve formación política de jóvenes en Coahuayana",
+  "liga": "https://elcongresista.mx/politica/michoacan/octavio-ocampo-formacion-politica-jovenes-coahuayana",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T11:00:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Octavio Ocampo cierra el Campamento Estatal de Jóvenes del PRD en Coahuayana, promoviendo su formación política como líderes en Michoacán.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "995ff83c6e11795a"
+ },
+ {
+  "titulo": "TIJUANA: Asesinan a mujer a balazos afuera de una tienda en la colonia Libertad",
+  "liga": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOczh5SHJnUEVxaTJaUzRtZjIxMHBlS2RjR3ZhX0F4SVJMaFhUWEJsWHpEM3h3Q2diSWlRVHVzd2k2aF8tcGt0enpUUkhQQmxkQkFQYmNKdlZYMXVTMzB2UXFXQkYyeG1lZlpyZGx2YmZWLS13QTl4OTRWaUU2Z3RnUUc3SHI5SXI3S05SVGEyWC0xRkVBQ0tEeVBpY3RrMTFUamdvMnowVkM5VEthR1F5LWl6ZnI?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-11-30T10:53:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "TIJUANA: Asesinan a mujer a balazos afuera de una tienda en la colonia Libertad Baja News",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "ead135e4d206d1fc"
+ },
+ {
+  "titulo": "Sin información de que Taddei haya salido de México, reitera Sheinbaum",
+  "liga": "https://www.uniradioinforma.com/gobierno/sin-informacion-taddei-haya-salido-mexico-reitera-sheinbaum-n916938",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-11-30T10:50:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Los cateos de la FGR no fueron en propiedades de Taddei, aclara la presidenta.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "d34f1e74181cf5c3"
+ },
+ {
+  "titulo": "Iglesia católica honra a San Andrés, primer discípulo de Jesús",
+  "liga": "https://elcongresista.mx/politica/nacional/san-andres-apostol-santoral-noviembre",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:49:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "La Iglesia católica celebra hoy a San Andrés apóstol, reconocido como el primer discípulo de Jesús y figura clave en el cristianismo.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "4e34ded3b4171f49"
+ },
+ {
+  "titulo": "Sismo de 6.8 en Chiapas activa la alerta sísmica en la CDMX",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORGhNRlFwOUhsb0x5QnJFN2V5dEJxMFlQNHlzWWZieG8yYWdTSWJ0VXBIbkFOSlVRSkplM1M3U2k4eHpHbHlGNS0zb1BvWUFSdXU2TXhOVDVTZUNfNVp6TjVEdXNDVC01RDU4cTFsRFVsM1oyVXBySlhObm5wallSaGtScGJEZVM5aVM2NTJMajFRRjg1Ri1STGdZcEk3WFZTdlp3?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-30T10:48:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Sismo de 6.8 en Chiapas activa la alerta sísmica en la CDMX AFN",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "96c1a16e902624a8"
+ },
+ {
+  "titulo": "Sheinbaum descarta extradición de Rocha Moya y “Chapo Isidro”",
+  "liga": "https://elcongresista.mx/justicia/sheinbaum-descarta-extradicion-rocha-chapo-isidro",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:48:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Claudia Sheinbaum rechaza propuesta de extradición de Rocha Moya y “Chapo Isidro” planteada por exjefe de la DEA.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "2a0a65ee6eea8580"
+ },
+ {
+  "titulo": "Sheinbaum sostiene que Taddei no ha salido de México tras renuncia",
+  "liga": "https://elcongresista.mx/politica/nacional/sheinbaum-taddei-no-salida-mexico",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:47:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Claudia Sheinbaum reafirma que no hay indicios de que Guadalupe Taddei haya salido de México tras su renuncia por corrupción.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "05393d181bb584b2"
+ },
+ {
+  "titulo": "Sheinbaum descarta reunión con el Ejército Zapatista al llegar a CDMX",
+  "liga": "https://elcongresista.mx/politica/nacional/sheinbaum-descarta-reunion-ezln-cdmx",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:46:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "La presidenta Claudia Sheinbaum descarta reunión con el EZLN en su llegada a la Ciudad de México, asegurando que será pacífica.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "5f75011af4e57ff6"
+ },
+ {
+  "titulo": "Sismo de 6.8 en Chiapas y activa la alerta sísmica en la CDMX",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS1RxR0piQmRzZE5nRXQ4VWRBN2dRdW8xWldUSGN3ZHh5NEdNazhmMEhmVExPaF9zRHhGMnpsQzRPcTJOVEdWRFNiSkgtQ1c5bncxM1BmQ0JNamw5amdLNGxESWtLR0RnUmhKeHppRFhnQngyWEk0eE5ESG5iZjRvNFE3OEpveDlGTXpHeFB5ek1tVE1MWnF4UEtZYkRfaEJCVmF0RW5R?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-30T10:46:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Sismo de 6.8 en Chiapas y activa la alerta sísmica en la CDMX AFN",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "40710bba360306c9"
+ },
+ {
+  "titulo": "Sheinbaum niega ruptura de relaciones diplomáticas con Israel",
+  "liga": "https://elcongresista.mx/politica/nacional/sheinbaum-no-rompera-relaciones-israel",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:45:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Sheinbaum descarta romper relaciones diplomáticas con Israel tras llamado de la ONU para actuar ante violaciones de derechos humanos.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "84355013c0efd2a7"
+ },
+ {
+  "titulo": "La Cukis y Bellakath aseguran su lugar en la final de La Mansión VIP 2",
+  "liga": "https://elcongresista.mx/politica/nacional/la-cukis-bellakath-finalistas-mansion-vip-2",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:41:28-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "La Cukis y Bellakath son las primeras finalistas de La Mansión VIP 2 tras una dinámica de sobres que definió el rumbo de la competencia.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "cf00999bbed7bb39"
+ },
+ {
+  "titulo": "Detienen a 4 presuntos traficantes de personas en Tijuana",
+  "liga": "https://elcongresista.mx/politica/baja-california/detienen-4-presuntos-traficantes-tijuana",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:40:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Detienen a cuatro presuntos traficantes de personas en Tijuana, Baja California, durante operativos de seguridad en la frontera.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "80d93c519ce764cc"
+ },
+ {
+  "titulo": "Fuerte sismo de magnitud 6.8 sacude Chiapas; sin reportes de daños",
+  "liga": "https://elcongresista.mx/politica/chiapas/sismo-chiapas-noviembre-2026",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:39:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Un fuerte sismo de magnitud 6.8 se registró en Chiapas sin reportes de daños. Monitoreo de autoridades continúa para evaluar posibles afectaciones.",
+  "temas": [
+   "Emergencias",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "c6041e0ff4a3783e"
+ },
+ {
+  "titulo": "TIJUANA: Incendio consume camión de transporte público y daña departamentos en Miramar",
+  "liga": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcktxUWNRVHpzRXVXM3oxNDJfbXhVLVp1bXpOdmpVbDRvck1kSld3d0VQTkIzMjBGdUl3Yll5bThfbTVBZFhPdW9TVFU3a1BXUDhTNjRheHNkTTBWRk1kanNmMzhWYkZLVGRtTnZvZVozTHpDMk44RTR1OUpFaGl0cWt3Yk5oQXRIRkVpUnpnVUUtbWc4c3V6X0JSd25MM09CU2Q2VnNjTlFTRE1KM0JjNnBFWk05S3FuandqcUF3?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-11-30T10:38:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "TIJUANA: Incendio consume camión de transporte público y daña departamentos en Miramar Baja News",
+  "temas": [
+   "Servicios públicos",
+   "Movilidad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "eb7b92c2c7538ebc"
+ },
+ {
+  "titulo": "Tufesa y otros vehículos dañados por ponchallantas en Guasave",
+  "liga": "https://elcongresista.mx/politica/sinaloa/ponchallantas-guasave-autobus-tufesa",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:38:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "En Guasave, Sinaloa, varios vehículos, incluyendo un autobús Tufesa, sufrieron daños por ponchallantas sin reportar lesionados.",
+  "temas": [
+   "Accidentes",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "b9f554b84c3a4181"
+ },
+ {
+  "titulo": "Obstáculos políticos frena inversión en México, asegura empresario",
+  "liga": "https://elcongresista.mx/politica/nacional/obstaculos-inversion-mexico",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:37:38-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "La falta de certidumbre y seguridad frena la inversión en México, advierte un empresario y propone incentivos para recuperar confianza.",
+  "temas": [
+   "Economía y empleo",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "a26f7eb5d1cb08c7"
+ },
+ {
+  "titulo": "Incendio consume cinco casas de madera en colonia Primer Ayuntamiento",
+  "liga": "https://jornadabc.com.mx/principales/incendio-consume-cinco-casas-de-madera-en-colonia-primer-ayuntamiento/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-11-30T10:36:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "En el sitio trabajaron 15 bomberos de dos estaciones, quienes tardaron cerca de dos horas en controlar el fuego La entrada Incendio consume cinco casas de madera en colonia Primer Ayuntamiento se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Gobierno municipal",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "4e94a68c3b7b0ce4"
+ },
+ {
+  "titulo": "Sean \"Diddy\" Combs sale de prisión el 22 de enero de 2028",
+  "liga": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3ZEb3phYjEtMzVNSlMydVVJNDdrRHhfNk13UG1UaXlzTGVVQUFCdUhfLUlSQTI0bUJDaFNrSjJsamI1NVl2Uy1WR05HVEpRTTRzTldGdWNKcFlkWGZMa3hBekRLeV80TXpxbmp0WEdUQjMtQ1lfNXhPLUQ5Z1RkNXBQWUpFdGxTX3g4eVRrZjdQeDZmVm1VZTE5cnh1VUQt?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-30T10:31:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Sean \"Diddy\" Combs sale de prisión el 22 de enero de 2028 AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "52223b1dbf41f272"
+ },
+ {
+  "titulo": "Rihanna dice que una bala pasó a centímetros de su sien durante el tiroteo en su casa de Los Ángeles",
+  "liga": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUkM2RHBnUVUwMHU4U0dLc0NWMFRvQlN0Wk50eG01YTlGdDB5QTdTYVl6VFlKUjI1VXptdWs2UDB4SlFCNDh6Q2JNVEVBTTRSeFhSckJyZ1BZM1NCb2dOcWZFcTZYRnZOemNLR1BleHBJYld0emxTN0xCdHNTVzIyVEhtWXpKZU1rT3owU0l2aTlCRS1KRzJPWFF5ci1EU2tlRFpXNjFsbWlwT25HZVpfRmRjaklBc0h0U21ZLU5ZUE5TX3d1R0cxckQtRkhHcFBuNlprZTRHMTgyMDBl?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-30T10:26:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Rihanna dice que una bala pasó a centímetros de su sien durante el tiroteo en su casa de Los Ángeles AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "6f3570d08ebf714c"
+ },
+ {
+  "titulo": "Cyber Monday potencia compras tech con descuentos de hasta 350 dólares",
+  "liga": "https://elcongresista.mx/tecnologia/descuentos-cyber-monday-tecnologia",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:23:53-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Durante el Cyber Monday, los consumidores pueden aprovechar descuentos de hasta 350 dólares en tecnología de última generación.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "07987c8126e4fb0c"
+ },
+ {
+  "titulo": "Ejército y Marina se retiran de seguridad pública en 2028",
+  "liga": "https://elcongresista.mx/justicia/ejercito-marina-dejan-seguridad-publica-2028",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:23:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Claudia Sheinbaum anuncia que el Ejército y la Marina dejarán la seguridad pública en México en 2028, asumiendo la Guardia Nacional.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "fbf3d30f20a9aa00"
+ },
+ {
+  "titulo": "Cristian Castro causa revuelo en Los Ángeles",
+  "liga": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQjJCdkdkdGJuUHJybU03alNMdHhtQ2dLMV9vbnRMdzVoUXdLbGUzOXgta3NNY0V5NHM3N2d0blA0YlVrajJWd3M3b1BUazUzZllKN2VUMzRpbjhybS1PSURqd1NOUE1KVE5vcWhsTGVGMHUzNFJZUU80eThoeEZOVkxvMnNwS1dkRHQwdHpua3R5dw?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-30T10:22:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Cristian Castro causa revuelo en Los Ángeles AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "da4ab6a31556ddbe"
+ },
+ {
+  "titulo": "Pemex logra récord de 1.45 millones de barriles diarios procesados",
+  "liga": "https://elcongresista.mx/politica/nacional/pemex-record-barriles-diarios",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:22:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Pemex alcanza procesamiento de 1.45 millones de barriles diarios, un récord histórico en producción de gasolina y diésel.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "ad586dc394b8e96c"
+ },
+ {
+  "titulo": "Solo 3 de cada 10 marcas aparecen de forma consistente en la IA",
+  "liga": "https://elcongresista.mx/tecnologia/marcas-en-ia-estudio-valencia",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:21:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Solo el 30% de las marcas aparece de manera constante en respuestas de IA, según un estudio presentado en Valencia.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c9c8c64d34cab701"
+ },
+ {
+  "titulo": "Anunciarán operativo vial en Querétaro por obras del tren MQ-Querétaro",
+  "liga": "https://elcongresista.mx/vehicular/operativo-vial-queretaro-obras-tren-mexico-queretaro",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:20:16-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Este miércoles se dará a conocer un operativo vial en Querétaro por las obras del tren México-Querétaro y sus afectaciones.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "fac34097cb9b5560"
+ },
+ {
+  "titulo": "\"No respondo a provocaciones\": Sheinbaum ante petición de exdirector de la DEA",
+  "liga": "https://www.uniradioinforma.com/gobierno/no-respondo-provocaciones-sheinbaum-peticion-exdirector-dea-n916935",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-11-30T10:19:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Rechazó entrar en la polémica por las declaraciones de Derek Maltz.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "b830c3a00ff76f12"
+ },
+ {
+  "titulo": "CASTIGAN A ENSENADA",
+  "liga": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RUXBHV2p3cjlqOERyak95YVlMU0xSMGxhNVdhZFZ5ckxoa2dqMVQ0Mjl6bU91blNxLVZ0b3Jfd055TFdpdC1SMVIzT1BGLTZ4ZExBX1JOT1JtVGRaRkh6RHpPSGhHRzdTU01mUUQtZw?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-30T10:17:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "CASTIGAN A ENSENADA AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "25a5e253c0782a90"
+ },
+ {
+  "titulo": "Muere niña de 7 años en choque sobre la carretera Mexicali-Tijuana; conductor queda detenido",
+  "liga": "https://puntonorte.info/2026/11/30/muere-nina-de-7-anos-en-choque-sobre-la-carretera-mexicali-tijuana-conductor-queda-detenido/",
+  "medio": "Punto Norte",
+  "publicada": "2026-11-30T10:13:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Mexicali.- Una niña de siete años murió y otras tres personas resultaron lesionadas, entre ellas una menor de 11 años, como resultado de un choque frontal entre un automóvil Honda Civic y una camioneta tipo pick-up Chevrolet Silverado, ocurrido la mañana de ayer domingo 29 de nov",
+  "temas": [
+   "Seguridad",
+   "Accidentes",
+   "Movilidad"
+  ],
+  "local": true,
+  "id": "3b45020dc4dd8f22"
+ },
+ {
+  "titulo": "Pandemia.",
+  "liga": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JbWRfTmdGUkJLRXFFR0hld29pa2NiYzVwUjdZMlpiZmJKeGliMUtvOENQcF9Ldm9jNmx2YWlORk1lUlFDSEJzWFRUSTdOeTRIbV8tU0wyQm50VEZy?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-11-30T10:11:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Pandemia. AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "65a3d0bad59e38b3"
+ },
+ {
+  "titulo": "Maru Campos aprueba presupuesto 2027 priorizando salud y educación.",
+  "liga": "https://elcongresista.mx/politica/chihuahua/presupuesto-2027-chihuahua",
+  "medio": "El Congresista",
+  "publicada": "2026-11-30T10:08:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "La gobernadora Maru Campos presentó un presupuesto 2027 más austero, priorizando salud, seguridad pública y educación ante la caída en recaudación.",
+  "temas": [
+   "Gobierno del estado",
+   "Salud",
+   "Educación",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "6807307982f629e7"
+ },
+ {
+  "titulo": "México respeta resultados electorales en España: Sheinbaum",
+  "liga": "https://www.uniradioinforma.com/gobierno/mexico-respeta-resultados-electorales-espana-sheinbaum-n916932",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-11-30T10:08:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "\"Nuestra relación con España, independientemente de quién gobierne, pues continúa\", señaló.",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "8b6c4ca5c572def2"
+ },
+ {
   "titulo": "Pedro Sánchez dimite de todos sus cargos en el PSOE",
   "liga": "https://jornadabc.com.mx/02_secundarias/pedro-sanchez-dimite-de-todos-sus-cargos-en-el-psoe/",
   "medio": "La Jornada Baja California",
@@ -12,6 +808,21 @@
   ],
   "local": true,
   "id": "84d08a797f0773af"
+ },
+ {
+  "titulo": "\"Mordida\", cuota y silencio: la extorsión con gafete y uniforme que Tijuana no denuncia",
+  "liga": "https://www.uniradioinforma.com/sociedad/mordida-cuota-silencio-extorsion-gafete-uniforme-tijuana-denuncia-n916736",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-11-30T10:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Comerciantes, conductores y turistas señalan cobros de inspectores, policías y jueces municipales.",
+  "temas": [
+   "Seguridad",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "84adcec0dd400bd4"
  },
  {
   "titulo": "Tecate refuerza seguridad con vigilancia aérea y terrestre tras choque",
@@ -1067,6 +1878,20 @@
   "id": "41f592fa275ef095"
  },
  {
+  "titulo": "Amplían decreto de importación de autos usados hasta 2027",
+  "liga": "https://oem.com.mx/lavozdelafrontera/finanzas/amplian-decreto-de-importacion-de-autos-usados-hasta-2027-33379532",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-11-30T06:01:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "La medida beneficia especialmente a los residentes y comerciantes de la región fronteriza norte, donde la demanda de vehículos usados de origen estadounidense es elevada",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "67ca3b7d85b85412"
+ },
+ {
   "titulo": "AMIS respalda reforma a seguros médicos, pero advierte sobre riesgos",
   "liga": "https://elcongresista.mx/salud/amis-reforma-seguros-medicos-portabilidad",
   "medio": "El Congresista",
@@ -1194,6 +2019,20 @@
   "id": "791181414af4a824"
  },
  {
+  "titulo": "Pronostican cielo cubierto y chubascos para este lunes",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/pronostican-cielo-mayormente-soleado-para-este-domingo-33379572",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-11-30T05:35:53-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Se espera una temperatura máxima de 21° centígrados en la ciudad",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "cb01724e453f14c7"
+ },
+ {
   "titulo": "Aclaración del INE sobre convenio con FLACSO México por 1.5 millones",
   "liga": "https://elcongresista.mx/educacion/ine-flacso-colaboracion-consulta-infantil",
   "medio": "El Congresista",
@@ -1207,6 +2046,21 @@
   ],
   "local": false,
   "id": "15045e4bf2b7e47d"
+ },
+ {
+  "titulo": "Impulsa SADER BC tecnificación y reconversión de cultivos ante reducción de agua",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/impulsa-sader-bc-tecnificacion-y-reconversion-de-cultivos-ante-reduccion-de-agua-33379185",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-11-30T05:15:53-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-11-30T11:37:06-06:00",
+  "resumen": "Van a reordenar la cédula de cultivo recomendando a los productores cambiar a aquellos que sean menos consumidores de agua",
+  "temas": [
+   "Agua",
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "61b3650ef52c1d97"
  },
  {
   "titulo": "IFSE detecta irregularidades de 1,798 mdp en cuentas públicas 2025",
