@@ -1,5 +1,431 @@
 [
  {
+  "titulo": "INE mantiene fórmula para repartir diputaciones plurinominales por partido y no por coalición",
+  "liga": "https://lineadirectaportal.com/mexico/ine-mantiene-formula-para-repartir-diputaciones-plurinominales-por-partido-y-no-por-coalicion-2026-12-01__1747043",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-01T08:04:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "La decisión se tomó durante una sesión que debió reanudarse en formato virtual después de que legisladores de oposición ocuparan la sala del Pleno en protesta por el contenido del proyecto",
+  "temas": [
+   "Política y partidos",
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "dcedd3d5fed4e57e"
+ },
+ {
+  "titulo": "Indicador político",
+  "liga": "https://sinaloa.quadratin.com.mx/indicador-politico-1010/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-01T08:02:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "España: lecciones políticas y electorales sobre polarización",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "7f6faac90e9f990b"
+ },
+ {
+  "titulo": "Asesinan a dos hombres y balean autolavado en Culiacán",
+  "liga": "https://riodoce.mx/2026/12/01/asesinan-a-dos-hombres-y-balean-autolavado-en-culiacan/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-01T07:59:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "68754a5c61212ebf"
+ },
+ {
+  "titulo": "¿Una gasolinera cerca de tu casa o de una escuela? Estas son las nuevas reglas de seguridad en México",
+  "liga": "https://lineadirectaportal.com/mexico/una-gasolinera-cerca-de-tu-casa-o-de-una-escuela-estas-son-las-nuevas-reglas-de-seguridad-en-mexico-2026-12-01__1747039",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-01T07:39:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "La nueva Norma Oficial Mexicana establece distancias mínimas de seguridad y obligaciones para las estaciones de servicio, con el objetivo de prevenir accidentes y proteger a la población",
+  "temas": [
+   "Accidentes",
+   "Educación"
+  ],
+  "local": true,
+  "id": "a61ba86683ba7ce9"
+ },
+ {
+  "titulo": "Centenario de oro: así está el precio de la moneda este martes 1 de diciembre",
+  "liga": "https://lineadirectaportal.com/mexico/centenario-de-oro-asi-esta-el-precio-de-la-moneda-este-martes-1-de-diciembre-2026-12-01__1747041",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-01T07:32:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "El Centenario de oro, una de las monedas más emblemáticas de México, se comercializa en instituciones financieras y distribuidores autorizados",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "86ec28598eb522e7"
+ },
+ {
+  "titulo": "El Sonido de la Música – Julio Preciado",
+  "liga": "https://lado.mx/noticia/22449047/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-01T07:31:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Julio Preciado es un cantante mexicano, considerado una de las voces más representativas de la música regional mexicana. Nacido en Mazatlán, Sinaloa, en 1966, alcanzó gran popularidad durante los años noventa como vocalista de la Banda El Recodo, contribuyendo a la proyección... ",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "05a491cfc82f2756"
+ },
+ {
+  "titulo": "Frente frío 10 se aproxima a Sinaloa; temperaturas de hasta 34 °C",
+  "liga": "https://lado.mx/noticia/22448982/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-01T07:27:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "El clima en Sinaloa presenta hoy temperaturas de hasta 34 °C, mientras se aproxima el frente frío 10, trayendo posibles cambios climáticos.",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "09d52a4e125ec909"
+ },
+ {
+  "titulo": "Madres buscadoras de Sinaloa piden que \"El Chapo Isidro\" no sea enviado a EEUU",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMng2dk9HN2h6R25Xa3Q0NWpwU0taa3ZjdTBNcVQzSmF3RmhTLWNNLXNZV2RFZVhjbl9rcFRUM1A1U2kyVExHQ1hHQTlNT09vM3hCSFdLQ3BVNUM1Y3dIeGoxSmtibHU3Q1ZUVE1tUm4tQ1FVeVByZENMTUZNN0JNRG5lQ3JBM2IzaWlqbXJvRHB6aDZLQnZ3MHRwRXRxUWFFTDNfZzlFTktPZmh2ZTJRRzNua1pPMmxOd2FJbkg5ZGI?oc=5",
+  "medio": "Infobae",
+  "publicada": "2026-12-01T07:27:13-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Madres buscadoras de Sinaloa piden que \"El Chapo Isidro\" no sea enviado a EEUU Infobae",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "04abf3517fd19de1"
+ },
+ {
+  "titulo": "Durango amanece con frío en la Sierra y ambiente estable en gran parte del estado",
+  "liga": "https://lineadirectaportal.com/mexico/durango-amanece-con-frio-en-la-sierra-y-ambiente-estable-en-gran-parte-del-estado-2026-12-01__1747038",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-01T07:26:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "En la mayor parte del territorio duranguense dominarán los cielos despejados a parcialmente nublados, lo que permitirá una tarde con ambiente más agradable en regiones de los Valles",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "c7e6f052034de7b7"
+ },
+ {
+  "titulo": "Asesinan a balazos a un joven que circulaba por la colonia Francisco Villa, en Culiacán",
+  "liga": "https://cafenegroportal.com/asesinan-a-balazos-a-un-joven-que-circulaba-por-la-colonia-francisco-villa-en-culiacan/",
+  "medio": "Café Negro",
+  "publicada": "2026-12-01T07:25:26-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Culiacán, Sinaloa (Café Negro Portal).- Jesús Romario, de 28 años, fue asesinado a balazos mientras circulaba en un Chevrolet Spark por la colonia Francisco Villa, al sur de Culiacán. La víctima tenía su domicilio en la colonia Joel Ramírez. De manera extraoficial, se informó que",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "42579947272eb84c"
+ },
+ {
+  "titulo": "Balean a dos hombres cuando viajaban en una camioneta en el fraccionamiento Hacienda del Valle",
+  "liga": "https://cafenegroportal.com/balean-a-dos-hombres-cuando-viajaban-en-una-camioneta-en-el-fraccionamiento-hacienda-del-valle/",
+  "medio": "Café Negro",
+  "publicada": "2026-12-01T07:22:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Culiacán, Sinaloa.- Dos hombres resultaron heridos de bala luego de ser atacados por sujetos armados cuando se desplazaban en una camioneta de color negro por calles del fraccionamiento Hacienda del Valle, al sur de Culiacán. Los lesionados fueron identificados como Juan Rafael R",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "a434d8530f04e270"
+ },
+ {
+  "titulo": "La quincena que no llega y el diciembre que amenaza a la UAS",
+  "liga": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc2xsWFN1aW80cWNweENlQUxqQ01iQ0Z1ZGNTbFhTa1dqbHlWbVd4SUozc0ZGRF9BNjlXc1Y5R3NtT0lRUVdRUnVmOHFQbEU2aV90VkdXMF9WVlQ4REZ1SVFHeG84aGplcV9YckgtZjlncnhXYThiQkk3bFdwMUV1V3NMNUEweVdvS3FBS3Jnd2ZMVE5MMkt2U1Z2a2xLMWZEeHdFcVYwdVBQaDFQd0lXNmJB?oc=5",
+  "medio": "El Sol de México",
+  "publicada": "2026-12-01T07:19:29-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "La quincena que no llega y el diciembre que amenaza a la UAS El Sol de México",
+  "temas": [
+   "Educación"
+  ],
+  "local": false,
+  "id": "bcf6fee42dd3d954"
+ },
+ {
+  "titulo": "Culiacán alcanzará temperaturas de casi 34° este martes, sin probabilidad de lluvias",
+  "liga": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR3g0cjZ6RHlfY1NkcW42TkhnclZhTE5wY3p0VmtLMGxFVnhHOG8yYS03ZVNFUXgzZm56OHpIeDNFYm8yN3lXS0k3dEVkM2IxbU1IN2l5eHpINjFLcTZ6QWQ0MXc5VjVvX3l6ZkFtU0JURlZMbWlyd0RpbHpLTlBxZWJYV2JieFZqRFgtdmczTDlSNE9OMVFQTm1rZ0ZZcTZMNDFES2QxVWhfSS1na0V3WjJVSXB5TUFtdDUwU3pVV0NJa1hNUFhaM2tscw?oc=5",
+  "medio": "El Sol de México",
+  "publicada": "2026-12-01T07:16:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Culiacán alcanzará temperaturas de casi 34° este martes, sin probabilidad de lluvias El Sol de México",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "4cdc4ffd2f6b5965"
+ },
+ {
+  "titulo": "Precios de la gasolina en Culiacán se mantienen estables este primero de diciembre",
+  "liga": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTWdJSHhUQUlsUjVZYzA2WGh5THROWm1hYUVkVFFILU5RVVdUellwLWxXMHJGcFZDdjBVLTNBMzdoNWRUVjFmX0Z1R0puejFDOE1tQ2poSTlUQmRYZzhXRDk4Y1M4c1hUellBM2dLOW5JcXNQOHlGYTlnZFBJMF9OM1phLVZ4Z0pwX1BDXzdsLVBVbFBqcFR4eUt3SjZhaFdKT2VyZXJvcm9vX2h1cjVHUk5kcTNtZnM0NjVHR2JoRld5Z1o5cTBhRVprT3dxWEVRM2k0b0RiMTVEc3ZU?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-01T07:16:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Precios de la gasolina en Culiacán se mantienen estables este primero de diciembre Debate",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "e052845020962a95"
+ },
+ {
+  "titulo": "Elecciones 2027 en México: precampañas federales arrancarán el 4 de enero; conoce las fechas clave",
+  "liga": "https://lineadirectaportal.com/mexico/elecciones-2027-en-mexico-precampanas-federales-arrancaran-el-4-de-enero-conoce-las-fechas-clave-2026-12-01__1747036",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-01T07:07:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Un acuerdo del Instituto Nacional Electoral publicado este martes en el Diario Oficial de la Federación detalla las etapas del proceso electoral y la magnitud de los comicios del próximo año",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "fe8851df37b86bad"
+ },
+ {
+  "titulo": "Precios de la gasolina en Mazatlán abren diciembre de 2026 en $24.33 pesos por litro",
+  "liga": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObUdKV2dxSmJHdFZJeThQM283bDRtYWhDSnZZRnBUWXFRTFB0eklaQlk2RGVuZ2JLNHBDWFdjMkJEbVpobnJjQjMtdVd1R2xmdGRXRXg4OHJuanUzZjZOU0xNT3k4RlBJSmRfR1BaeVhnRVNlY2J5RG5obk1zQUs2SU5uYTg0eDZCa1JUNmd5Wm5MTzl6azc3YjZKWFI0VnJlOHFCMlFjdmpZbks1eUlrOVJuY2dhVzJ0Q1h1MWRaSkozREpHTmU3NGtKUzZmZl9mZHJRUm9RRmNrd0psRHc?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-01T07:07:04-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Precios de la gasolina en Mazatlán abren diciembre de 2026 en $24.33 pesos por litro Debate",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "99ecd28120ecac82"
+ },
+ {
+  "titulo": "Libros de ayer y hoy",
+  "liga": "https://sinaloa.quadratin.com.mx/libros-de-ayer-y-hoy-1111/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-01T07:02:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "¿A qué vienen en diciembre los zapatistas?",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "b896ac2cee24c998"
+ },
+ {
+  "titulo": "¡El primero del mes! Ofertas del Martes de Frescura Walmart este 1 de diciembre",
+  "liga": "https://lineadirectaportal.com/economia/el-primero-del-mes-ofertas-del-martes-de-frescura-walmart-este-1-de-diciembre-2026-12-01__1746966",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-01T07:00:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Walmart busca ofrecer alimentos frescos y de calidad a precios accesibles, brindando a las familias la oportunidad de administrar mejor su presupuesto.",
+  "temas": [
+   "Gobierno del estado",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "4b9dba2bd3097a1b"
+ },
+ {
+  "titulo": "Ya estamos en invierno y todavía es otoño ¿Por qué este 1 de diciembre ocurre esta peculiaridad?",
+  "liga": "https://lineadirectaportal.com/mexico/ya-estamos-en-invierno-y-todavia-es-otono-por-que-este-1-de-diciembre-ocurre-esta-peculiaridad-2026-12-01__1747034",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-01T06:51:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Existen dos formas de determinar el inicio y el final de las estaciones del año; cada una responde a criterios distintos y tiene una función específica",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "fa5d993ff3319b20"
+ },
+ {
+  "titulo": "Precio de las gasolinas hoy 1 de diciembre: ¿cómo llegan los combustibles al último mes de 2026?",
+  "liga": "https://lineadirectaportal.com/mexico/precio-de-las-gasolinas-hoy-1-de-diciembre-como-llegan-los-combustibles-al-ultimo-mes-de-2026-2026-12-01__1747029",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-01T06:44:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Con variaciones mínimas respecto al cierre de noviembre, los combustibles comienzan el último mes del año con una marcada estabilidad en sus cotizaciones",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "cd04598af004bb53"
+ },
+ {
+  "titulo": "Clima en Sinaloa hoy: Amanecer fresco y calor de ahsta 34 °C; se acerca el frente frío 10",
+  "liga": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdEJiMDdJU2liWGU0Y2J0bXUyUFAyaU5ZREtKMjVrS20tRV9Bb2ZscTR0R21DdWlXU0ppdmMydkZVbk8zRlk0TWJ5TUwwcmFaOU9aY3otMUdFNTJRa0ZLa2s1WExoTWc5VmRpT29wTDhwT3h2SGJTMVpIV1hPRFNCSnNTZTNjcHN4U3JJeFptSlBOdWZ4UlFsTVRfbW5EMzBfYmhGRmtEQlNyaS1RLVdRNTY5ckdzRE5ONE9kcGZNZVF2OXVoYlZZ?oc=5",
+  "medio": "Mercurio Sinaloa",
+  "publicada": "2026-12-01T06:43:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Clima en Sinaloa hoy: Amanecer fresco y calor de ahsta 34 °C; se acerca el frente frío 10 Mercurio Sinaloa",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "8efa731b3905c3f3"
+ },
+ {
+  "titulo": "¡Diciembre arranca con frío, lluvias intensas y posible nieve! El frente frío 10 se aproxima a México",
+  "liga": "https://lineadirectaportal.com/mexico/diciembre-arranca-con-frio-lluvias-intensas-y-posible-nieve-el-frente-frio-10-se-aproxima-a-mexico-2026-12-01__1747027",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-01T06:32:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "El invierno meteorológico comienza con un importante despliegue de sistemas atmosféricos que propiciarán condiciones adversas en distintas regiones del país",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "32ee23d96694ea92"
+ },
+ {
+  "titulo": "Tipo de cambio 1 de diciembre: el dólar lleva al peso mexicano a su peor nivel desde abril de 2025",
+  "liga": "https://lineadirectaportal.com/mexico/tipo-de-cambio-1-de-diciembre-el-dolar-lleva-al-peso-mexicano-a-su-peor-nivel-desde-abril-de-2025-2026-12-01__1747024",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-01T06:27:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Tras cerrar noviembre con una considerable pérdida, la moneda mexicana inicia el último mes de 2026 con un nuevo récord negativo y el dólar cada vez más cerca de los 20 pesos",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "4f045efd861619be"
+ },
+ {
+  "titulo": "Culiacán atrae hasta el 60% de los aspirantes que necesita para su Policía Municipal",
+  "liga": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVVJFNXhxMVV4SkFQZzI5QWdVUHJobllfY0JadHkzTEh4YXRRdmFhRWtwVGFtNUt4RHRWaU91XzRaMlY0Zjg2MDRucG0ybmFveE0tazhQMDhqbjczZktqQmVnUUtDbm1RV0VhNFgzZWNEWnMzWTlfTzVJNVhTdHFRWFhfNWMxYXJVMWpCTnVraXo0dUxYTEduNmZ6VXJEc0RUSGNDUGRDWVlzZ3IxNkU3YnU3NTVsTU9ROVFOM3NNMU5MYW9CUV9yVG0wWDA?oc=5",
+  "medio": "El Sol de México",
+  "publicada": "2026-12-01T06:19:25-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Culiacán atrae hasta el 60% de los aspirantes que necesita para su Policía Municipal El Sol de México",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "6143b9b12f21cbd0"
+ },
+ {
+  "titulo": "Itinerario político",
+  "liga": "https://sinaloa.quadratin.com.mx/itinerario-politico-867/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-01T06:02:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Te lo digo Juan, para que lo entiendas Pedro",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "e0f15cb2b3911440"
+ },
+ {
+  "titulo": "Lo imputan por homicidio de 4 hombres en Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlN1dWRObUdGZWFablNMMG1MdUMtRmh0ZFlCMHc5YThSUTNBQlc5M3RkV3hqb2c0MVlUTDIzMFdfOEVsT1ZjT3NLeEVzbWVGZnNPWFFUWlBBZ3k2VUlVWERCUHEzRm83akxOT0lYRUc3MzFtTHE0YVJWVEd1dXg4cGQ1NVliZVJyVXl6b2c0aTNNeGhqTC1mQmpnY9IBmwFBVV95cUxNdlN1dWRObUdGZWFablNMMG1MdUMtRmh0ZFlCMHc5YThSUTNBQlc5M3RkV3hqb2c0MVlUTDIzMFdfOEVsT1ZjT3NLeEVzbWVGZnNPWFFUWlBBZ3k2VUlVWERCUHEzRm83akxOT0lYRUc3MzFtTHE0YVJWVEd1dXg4cGQ1NVliZVJyVXl6b2c0aTNNeGhqTC1mQmpnYw?oc=5",
+  "medio": "Cuarto Poder Chiapas",
+  "publicada": "2026-12-01T06:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Lo imputan por homicidio de 4 hombres en Sinaloa Cuarto Poder Chiapas",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "adb680d272847365"
+ },
+ {
+  "titulo": "España: lecciones políticas y electorales sobre polarización",
+  "liga": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTJuY0tTWUtBSnpGbWFZemJUTnJVblNPaW5ycEljS0l0SXRDb2VjU0paYUp2YWx0Yno3MlBDZFJMWWZuc2loU0tWNjdkNXR2YmxxNERQUWZJa2thWFVkM2lCeEllTFoybnhqYjFXRVo1RUhLQ2lITmRydUt6Zy1WUXVIbG9nWFhvRXkxV3R5enBKZGpHS2RvYllnNXg1LWh4SGlWWVRDV2JFN0tvUVdqWHNR?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-01T05:51:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "España: lecciones políticas y electorales sobre polarización Debate",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "3e1577bd4ce53742"
+ },
+ {
+  "titulo": "Sinuoso y violento camino rumbo a las elecciones",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa21STV9pSG0xZjMtcEtzU2NHODBfV1F2ZEdWWEpmcmRoZGVrVG1LTE1wckVHaG5aS0VMSFJQZmZhbEpNUGxIUmpsem5YSUFtOUVhWGtaRkxNcTRvMk9nOEdXNEtDcHFGTmtEbUh6b0ZRRFp0QTIxcl9SMERwOWhhT1ktYlA2OG5fQlV3UGFzQXdNOTNqek5nYTdPSk1wU1VUaWRr?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-01T05:33:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Sinuoso y violento camino rumbo a las elecciones Debate",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "c4214153ce16dbc1"
+ },
+ {
+  "titulo": "C4 Carretero operará a partir de diciembre con 720 cámaras en Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjNQMXNPQ3lLTVlWQWFXYkpHcUJuMGY3amwzT1A1clVQa0kyX3RvZVY5REFDVnNKNzhlS19OTllwcG14VzRhclVfaEVpM0FyeU5KY091ZXVhMHNHSkpmeFJSVDVUZ2tVbXZxMGlkRzRwZnpCWDBGcDhCVGtkZ0VBVTNZQ2swQ2VLcDc4REpKTWJraWJkTndCSGZjTk9FQzjSAacBQVVfeXFMTXhOajJYMkt0THBkRHRDYnBRbFhQc3g2SS1BNE81eHltZ1p1QndYR2JZcjUxdEJTZ1JXWHZfNDdJVVlPVzI4bUJoYXppcGlTbF9SLTJiUVVqX0c1WF8ybVlRRklwaERwM0hId3VZZGdyUzZBaXZhaVozaGsxYWtNY1BUakRkSVF5TDF6ODViOU43RHhpT0dqVmJOaUVFOUdXUXI2d2FoLUk?oc=5",
+  "medio": "Punto MX",
+  "publicada": "2026-12-01T05:28:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "C4 Carretero operará a partir de diciembre con 720 cámaras en Sinaloa Punto MX",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "5e08ecf0975cb0ed"
+ },
+ {
+  "titulo": "Diciembre costará 16.5% más",
+  "liga": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkl2ZHFrZXBmYVBZUWx1NjFMSllrRW0tWTFjZ1hWMTU5elgwWmJlTlVaZ0twVnBpcHVyT1Nuckw3VWRoaHhwYi1HaHFRVkpPVGVaaEhseG5CZkY5X2trWi1QN21hc2JUWFdDVlRrRENBVVdjS1lUZXVrQ25YSHFxTlRuR1VWZw?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-01T05:24:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Diciembre costará 16.5% más Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "a36d7cfefc7163ce"
+ },
+ {
   "titulo": "Pronóstico del clima en Culiacán hoy 01 de diciembre de 2026",
   "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkpiLVJZdXRiLTZ4QVFXNVJtYjJDTHFfVklHWVh1YlV4enVmd2o5OUQtLTFRVXU1cnYyRTVGZTNGUV95bl9WQzZOQUh6U0duS0xIU1pzcjg2NGJyeWdYSW1SRnljMzJmM2xCZTZGNG1fWUM2eGF5SE5RbWV6R1BUOEx2emI1VzVnMFB5Z2pJNWQwd0Q1TjhWUlpHd1Q0cTZiVFJjb1dtcEVmMUIwRGVsRA?oc=5",
   "medio": "El Debate",
@@ -82,6 +508,20 @@
   ],
   "local": true,
   "id": "add2d2aa7823dc72"
+ },
+ {
+  "titulo": "Pronóstico del clima en Tepic hoy 1 de diciembre de 2026",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDROYVFld2RQWEZNNWw0M2ViOXBwR3pFbThydGVET2RabG5RMU9jSUFwNHVLRFJMSUdPQXplV2NrSlhycF85cndPNllSdFFJRHdnbjZYUzU2VEtIUkk1VWoxakw2Y2dkSkhGOTQyMFY0eVdFMlYzVmNtLVBNUEc3VUVySGx5ZVpzM0w4RmdlZHBoT0RZRUtjLTBwSVY4ZDdrSGcyV0VLNldsNms?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-01T04:30:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Pronóstico del clima en Tepic hoy 1 de diciembre de 2026 Debate",
+  "temas": [
+   "Clima"
+  ],
+  "local": false,
+  "id": "3563f8d46dcc8f78"
  },
  {
   "titulo": "¿Quién responde por las infancias que deja atrás el feminicidio?",
@@ -270,6 +710,90 @@
   ],
   "local": true,
   "id": "1cdc38963d63938b"
+ },
+ {
+  "titulo": "¿A qué sabe diciembre? Buñuelos, atole, mandarinas y otros clásicos navideños",
+  "liga": "https://oem.com.mx/elsoldesinaloa/tendencias/a-que-sabe-diciembre-bunuelos-atole-mandarinas-y-otros-clasicos-navidenos-33387015",
+  "medio": "El Sol de Sinaloa",
+  "publicada": "2026-12-01T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Entre antojitos dulces, frutas de temporada y platillos para compartir, las tradiciones gastronómicas nos recuerdan que diciembre también se celebra alrededor de la mesa",
+  "temas": [
+   "Cultura y tradiciones"
+  ],
+  "local": true,
+  "id": "92fd36f0af43b080"
+ },
+ {
+  "titulo": "Día Mundial del Sida: artistas que alzaron la voz para desestigmatizar el VIH",
+  "liga": "https://oem.com.mx/elsoldesinaloa/tendencias/dia-mundial-del-sida-artistas-que-alzaron-la-voz-para-visibilizar-el-vih-33385855",
+  "medio": "El Sol de Sinaloa",
+  "publicada": "2026-12-01T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "De Elton John a Freddie Mercury, figuras del espectáculo utilizaron su influencia para visibilizar el impacto del VIH durante los primeros años de la crisis sanitaria. Algunas de estas iniciativas continúan hasta la actualidad, con artistas y organizaciones que impulsan campañas ",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "b9c8a07c37887d5c"
+ },
+ {
+  "titulo": "Tomate llega a los 65 pesos por kilo en el mercado Pino Suárez, en Mazatlán",
+  "liga": "https://oem.com.mx/elsoldemazatlan/local/tomate-llega-a-los-65-pesos-por-kilo-en-el-mercado-pino-suarez-en-mazatlan-33385779",
+  "medio": "El Sol de Mazatlán",
+  "publicada": "2026-12-01T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Consumidores reducen sus compras habituales a medios y cuartos de kilo de la hortaliza, para ajustar el gasto diario",
+  "temas": [
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "a7ee3299e4229454"
+ },
+ {
+  "titulo": "Músicos SOS",
+  "liga": "https://oem.com.mx/elsoldemazatlan/analisis/musicos-sos-33387701",
+  "medio": "El Sol de Mazatlán",
+  "publicada": "2026-12-01T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "583602a917abde13"
+ },
+ {
+  "titulo": "Agarran de basurero un baldío del fraccionamiento San Marcos",
+  "liga": "https://oem.com.mx/elsoldemazatlan/local/agarran-de-basurero-un-baldio-del-fraccionamiento-san-marcos-33388857",
+  "medio": "El Sol de Mazatlán",
+  "publicada": "2026-12-01T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Vecinos denuncian que entre la maleza viven animales peligrosos que ponen en riesgo a la gente del sector",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "6b75c5e52038660e"
+ },
+ {
+  "titulo": "Sol y sin lluvia: Mazatlán alcanzará este martes los 28.5 °C",
+  "liga": "https://oem.com.mx/elsoldemazatlan/local/sol-y-sin-lluvia-mazatlan-alcanzara-este-martes-los-28-5-c-33388358",
+  "medio": "El Sol de Mazatlán",
+  "publicada": "2026-12-01T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "San Ignacio tendrá los mayores contrastes del sur de Sinaloa, con una máxima de 32.3 °C y una mínima de 15.2 °C",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "ca21ab90b5486a38"
  },
  {
   "titulo": "Suprema Corte de EU analiza si migrantes que perdieron el asilo pueden obtener la residencia",
@@ -3262,6 +3786,20 @@
   ],
   "local": true,
   "id": "aaf1ed9da3747516"
+ },
+ {
+  "titulo": "Denuncian a Adrián de la Garza por presunto desvío millonario en Monterrey y revelan nuevos detalles",
+  "liga": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDhvRUk1QkVXTVI3TkFOeURfNDlxazdrcXRQZ3NKelRvbC16c1lOOTEtNlFZQm9lQWhGRVZ2Z3FockNNUmE3QmZKQ1ZVam1CNU01S2tyd1piSjVDODNJbS05NHZtSGhRa3NlNHIweExtanNZQ3RiMTBWODl6elFKeV9NN0lzMXBHUUdWWklxQ3dodi1YdjBJcGI0Wk9HRE9meE5ua1d3MlpUcjZqRHZGWDV5Qm5aNE5WdDlkU0Z5ZVNBWHd0MlB0YjBlc3RYdEpCNTlWYkdHRzVnVGFuWDVRTV92cFhFM0tWeGtJ?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-11-30T19:09:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T08:08:10-06:00",
+  "resumen": "Denuncian a Adrián de la Garza por presunto desvío millonario en Monterrey y revelan nuevos detalles Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "34ec75f08381e06d"
  },
  {
   "titulo": "Este lunes A Detalle: Balean a policías de la Fiscalía en Mazatlán, hieren a dos, y abaten a presunto agresor",
