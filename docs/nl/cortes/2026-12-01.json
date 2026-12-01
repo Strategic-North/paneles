@@ -1,5 +1,487 @@
 [
  {
+  "titulo": "Elevado superávit comercial con EU resulta de diversos desequilibrios",
+  "liga": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeUd5YnlxWTNsV0pEeDVEV0JiZU9IcnZmaHNRb21uNU51M0UzM3hTY2JrTlU2N2xabjBjZ1BvdXBWaTFNWUNzeC1KZUROeS1PMFlHanlrWVpQSVJJazUtR3h5VVB5RkxOWmpPekpoYVYxQ0dVYlhKOU44WTA5QXhfeUJyT09LUXF3WDQyZTJCa0dTeFNpNVRjdFRxaHZpdG9yRjBaQTRDY0o4eTlJRlRXdkk5TXBEenBDazFDUmJuTGdYRlliU08yTlUybTczck0?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-01T02:50:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Elevado superávit comercial con EU resulta de diversos desequilibrios El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "051b493aa48a925a"
+ },
+ {
+  "titulo": "Nuevo León: 648 mil personas viven en pobreza pese al crecimiento económico",
+  "liga": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbmlYeWhlbkZqR3NZcnh5RFZWQ0hCNEVCeHlTUVZWR2V1SXBrZ3dvMmppMENXdHM3ZnB3TTdnRmJlUWJUeVdkMXhOX3VENDNCY21MX2RHRklVNUtoekVrcmhmWGozdEx2RlVDcG44bUlEWkJWdUNEU2NMcFR3RFhkNUxmVExLV285RGIzX2wyWU55Yktzb1ZOaDdwNU9BaDIwemZVNXdxYXRZMkM1QkVPSnJiZG9jbTV0UF9iU01SWnQyaDlvRHRkd2F1UUJ2QQ?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-01T02:32:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Nuevo León: 648 mil personas viven en pobreza pese al crecimiento económico Reporte Indigo",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "79e3431e0cb92d65"
+ },
+ {
+  "titulo": "APEC 2028: ¿Quién será la sede?",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYW5BOGRqRGM3cU94VVJfemxmM2FOZkItS2doSmEzbEJCR0lCdlRmSFFoVzdjeU0ya1hfTkZQX2xCSFFQUVhlOFFUQ0hZamNpb3pCNl9mY29qeGFGQ1VwZ2RESjRhWXBJelQ0R2RiMzRTMmpLSEFXV3lpM3RsQVAzdmdKVHFYelNzenJHUGJoeDBia0s1TDVaRTJBQQ?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-01T02:28:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "APEC 2028: ¿Quién será la sede? El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c2b68fd0b9de4bdb"
+ },
+ {
+  "titulo": "Inversión del sector público crece 31 por ciento y liga 5 meses al alza",
+  "liga": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORTEzb2JvN1Rka0lkYmI0aVJwZWZOb0JnamNyakN2WmpUU0s4Q0lUdTl2VFhtTXJWVHRlREpoOTRyczhEd01hdzlCUmFxbDQ2c25DempuNmR3Nzg0RjQ4YXJCRWUyaUp4bURMV3NDeEpsOW1SWjZ0bEZOZjBTeFJsdE9hc3BBUHVzWW9NUWdnNG5lSDhtQ0hUNTMtN0NraXhaQlhPYXA5NzZwNEt0SG9FTHlLRHNNQ3VLaF96eUNwMVJtUQ?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-01T02:26:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Inversión del sector público crece 31 por ciento y liga 5 meses al alza El Financiero",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "ac2bd5b5430db573"
+ },
+ {
+  "titulo": "El reto del cierre del año para la inversión pública",
+  "liga": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNE9qS2liWUxUV0JRN0Zla1JJbmVTXzZfbDBXV3lCYTB6WWpVTTFPM09UMkFfM3RPT3BoREhvRG9HTU9PbzVBLXpWOVE2R1VfcVBoemZrLUVUak1nVElfLTB0U21Ld0FOWGRQaVFidmw5S3BDX1J4NmdtYXZlbXdrNVFDRlZwb0hQeVVQNFc3VFJCaGtfemFIOWR3RXd5dTU3VkNOenpWclNBY3RUcDU1aEEyV0RtQnEzbjFkVWVn?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-01T02:08:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "El reto del cierre del año para la inversión pública El Financiero",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "a809e963f46d3b12"
+ },
+ {
+  "titulo": "¿Qué dice a Morena la derrota del PSOE?",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV2luR2pGdkloRktnMklhQ1pjOHVmdzd4dWducU52WjMyRmZMT0J1dG1PYVhFV3p5dnNCTXRRUnNJYzF1M1ZGbkFpWFdVUU9JenNjM0hPNXc3dzlXTW5MUEFYOWJTLWhDSXk4NVlZamVyM3h2WGxnMElJTjNzdmpLUkJaNXljM1ltTlJxYTNIaV9uTlRsQVRSSHJKdUhpWFV2Z25RQWNKNTRqX3V60gGsAUFVX3lxTE5za1AxMHM0ajhydkxjMXJTWjJyaVh0VW1FajE1QUh2NUx0aUhHcVNMNlpUeF92S253c2EyWlV2T2R3WlJYS1NFbzlrYVNyVGFFUTRDWjcyZGZQSjhZRjJpMzdNMXVxRkpTalFGbHg4R001MUVLTVhMaFZMR1N3X0VsWjF2Mk0yVGhnb093Uk90c2FxUkluV0ZFcTZMX0QzM1QzQ19ad1B0VWtkdmc?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-01T02:05:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "¿Qué dice a Morena la derrota del PSOE? MILENIO",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "9e1b000301662b3f"
+ },
+ {
+  "titulo": "China amplía dominio en movilidad eléctrica: Concentra más del 80 por ciento de scooters y motos en México",
+  "liga": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbTU0YksxMFRnN2xWUEF4ZTRTOXBOQXF2cm5PMVJDaFR0U2RvekZWeW4yR0Jfbzhwdy16X2FwOHdGMlhmTVpUcVVTMUFsMUFlS0hhQk4yd08xY1A3ZllDWUlMMDJLdG9mZ3doVDYtd0xXVFdPcDRyYVJlaVhzLWxnQkNsV1VweUhrbVItSlRrQl9icDdUam5GU0hVMUNCQkl4YWFEX0UtLVFnbmRhQVgya1gwQ1ZCb2lJb25HWEduMjlOZzRfM1VWRlZkWllNQkVlLXNsOHk5SUpYaGJHQnRrMi1YQ1FzMG50WnNSaERxdw?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-01T01:58:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "China amplía dominio en movilidad eléctrica: Concentra más del 80 por ciento de scooters y motos en México El Financiero",
+  "temas": [
+   "Movilidad"
+  ],
+  "local": false,
+  "id": "8815811dddcc574e"
+ },
+ {
+  "titulo": "Ordena TEENL garantizar candidaturas de mujeres en 16 municipios",
+  "liga": "https://www.elporvenir.mx/local/ordena-teenl-garantizar-candidaturas-de-mujeres-en-16-municipios/1049461",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-01T01:56:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Dicha resolución busca atender la deuda histórica que mantienen estas localidades en materia de participación política femenina",
+  "temas": [
+   "Política y partidos",
+   "Gobierno del estado",
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "8f2ad329c16b2361"
+ },
+ {
+  "titulo": "Califica PAN de indignante resolución del Tribunal Electoral",
+  "liga": "https://www.elporvenir.mx/local/califica-pan-de-indignante-resolucion-del-tribunal-electoral/1049460",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-01T01:52:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Flores Peña dijo estar totalmente en contra de la resolución del órgano electoral y que están preparados para cualquier cosa.",
+  "temas": [
+   "Política y partidos",
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "a78b2d875081bf57"
+ },
+ {
+  "titulo": "Ha dejado Monterrey de recibir 85 mdp del ICV",
+  "liga": "https://www.elporvenir.mx/local/ha-dejado-monterrey-de-recibir-85-mdp-del-icv/1049456",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-01T01:46:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "La cantidad se suma a los más de 300 millones de pesos cuya presunta retención ilegal ya fue denunciada por el Municipio ante la Fiscalía Anticorrupción",
+  "temas": [
+   "Seguridad",
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "e8742e4f011b5fa7"
+ },
+ {
+  "titulo": "Tienen obras del Centro Integral de Atención a la Mujer de SP un 75%",
+  "liga": "https://www.elporvenir.mx/local/tienen-obras-del-centro-integral-de-atencion-a-la-mujer-de-sp-un-75/1049455",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-01T01:44:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "El espacio será operado por el DIF municipal y contará con consultorios de atención psicológica.",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "a981add51af2eda4"
+ },
+ {
+  "titulo": "Inicia David de la Peña repavimentación de calle",
+  "liga": "https://www.elporvenir.mx/local/inicia-david-de-la-pena-repavimentacion-de-calle/1049454",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-01T01:42:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "De la Peña explicó que antes de colocar el nuevo pavimento se atenderán los puntos con daños más profundos y se ajustarán las instalaciones.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "f248a9cffa6e6b04"
+ },
+ {
+  "titulo": "SCJN revisará tragedia del globo en Teotihuacán",
+  "liga": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDZzR01TSWlRak5pS01CakNDOTdvczF0QmxTWFJYclJ5UnNKb2cwYmdRNWhHa0xiZk56YzdpQkQ2aW9yTGZCN2VkcWVZMFVIMXA2UDIzZmJ2VXB3bFJjemxjZmVTamhsajRmdFcxVjdsWWVxbHJIVEI1V3lBNzNPTGllNDJwSEZ6d1JWQTFoVWZvdF9UWHEyTGx3?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-01T01:41:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "SCJN revisará tragedia del globo en Teotihuacán El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "0648402c4c7515ec"
+ },
+ {
+  "titulo": "Cierra Estonia pasos fronterizos con Rusia por presunto sabotaje",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFgwMURpX1hmZGlobW9OMDVaSW1KYWI1M1h6NnVUQUV3MG1PVDNodzVEYnY4eXp0VU5pbGJqOWNnNUdWVkExcXdrZGd4dDRnaVpEcTNvcFhVZEdNN1BDeVdZVWVmXzhmSnNET09Scl9SeDcwOXU3V3pKdnd3NE9hdDUtd0FWdVJweTZmNHNXNlN3aHZ1WHhMVkkxMk1RS0hrU3Y1ZklNMUE3bVdWLVJ5aQ?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-01T01:40:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Cierra Estonia pasos fronterizos con Rusia por presunto sabotaje El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "4ce6a34990d5a867"
+ },
+ {
+  "titulo": "Exige Ernestina Godoy fiscalías especializadas en los estados",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcFBYdlY0RHhxRC05dTFXaDlhRkJubXcwODYxTXpDMTVNYlYwZzBGeVRwU2FMSWV1NlJfeS16aF9qcEUxQ25qaXZqZE9ZUVRwY2RUckNwWFR5aEFVQ2NSdnIxN0RqZUNtRUVrY2VVU251Mi1pTXQxRl9PRHFpeGw5M0F5TGNQSlZfRFZuOFFkMW54b0ZhLXpUR3Rxc3NTRjlDa29fa0NJMGVWLWFU?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-01T01:40:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Exige Ernestina Godoy fiscalías especializadas en los estados El Horizonte",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "37886e12970a2046"
+ },
+ {
+  "titulo": "Lanza NL su Clúster de Inteligencia Artificial",
+  "liga": "https://www.elporvenir.mx/local/lanza-nl-su-cluster-de-inteligencia-artificial/1049453",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-01T01:39:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "La Secretaria de Economía explicó que esta iniciativa nace como un mecanismo de colaboración entre el sector empresarial.",
+  "temas": [
+   "Gobierno del estado",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "e204c649b210b219"
+ },
+ {
+  "titulo": "Aprueban comparecencia de Gerardo Escamilla",
+  "liga": "https://www.elporvenir.mx/local/aprueban-comparecencia-de-gerardo-escamilla/1049452",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-01T01:37:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Congreso local es proporciona por elementos de Fuerza Civil, ya que el Poder Legislativo no cuenta con seguridad privada.",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "4fd7ef346caf9723"
+ },
+ {
+  "titulo": "Amplía Clara denuncia contra Adrián",
+  "liga": "https://www.elporvenir.mx/local/amplia-clara-denuncia-contra-adrian/1049451",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-01T01:35:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Según la documentación referida por Flores Carrales, el 31 de marzo de 2020.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "f34400674586f5b5"
+ },
+ {
+  "titulo": "Asegura Samuel que NL redujo un 81 por ciento los feminicidios",
+  "liga": "https://www.elporvenir.mx/local/asegura-samuel-que-nl-redujo-un-81-por-ciento-los-feminicidios/1049450",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-01T01:31:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "A la fecha, 34 de los 51 municipios ya instalaron su Sistema Municipal.",
+  "temas": [
+   "Seguridad",
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "81c08a1c7c453322"
+ },
+ {
+  "titulo": "Buscan recursos para enfrentar rezago forense",
+  "liga": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelJvanVrRE1fc1Yxc2xhd2hVUEx2UUJpWk04alhRLUpadWF6S1ZDVXlOcUxVUUpsdHA4SWIzeTNzVmd2LXg0MUE2U19mUUlaeTBEQ0tNZmR1ZURXcm5vYmswaGdVdklpVHJkSVBXaW5ORDF2RlhvU3NpWjBOYzdkeE5INktDQi13aUFRMnJzZ0hRSGhaeUNGM2R3?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-01T01:30:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Buscan recursos para enfrentar rezago forense El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "37e3dcc7783ec807"
+ },
+ {
+  "titulo": "Arranca proceso electoral para renovar alcaldías de Coahuila",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWhVak9KQzRvamtmNGlOQlMwaEExUDdpeEZKdno2TUl0UG43T2loeHB6enItVjFQdTB0SldTZWd3VjhwRWVSZnNUMDBvbjRfemdTQTVmdC1wUlR2OFExdWVsLWU2SGpEY0tRS0lybE01NlJndkdhT1pscHJSaWh4cDN2X1FwYU1hX18zM0NEVmtQdnQ3bDRxa2FxT2s0NTRMS2g4MHVVWHc4ZE0?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-01T01:30:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Arranca proceso electoral para renovar alcaldías de Coahuila El Horizonte",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "9df4480a8a669082"
+ },
+ {
+  "titulo": "Gentrificación en Xochimilco: Airbnb oferta 165 espacios junto a zonas protegidas",
+  "liga": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPckstc1FpQnlQQ0ZsaGdhMUhnTGRveXExSXB0UTc0ZzIzWlFRUTdYQnFHc2NoT1hvNWxaaGpObk44SWZ4OWVRZDJBT052NF9INDBWaFh0ZnBUak9Oa0RoQk42LVQxSHFCeWNkUGs3d01YZUd2V2dFUHNFRzEwZWhkNFE0S1V6XzlOVEU2UnZBLUdQTF9JcThrYUJEaE44MnVQY1U0eEtoLTRnVndWOU43U0RXTGdQcmZFQXBlYndOXzllVXllMzR0WDd1M0hmWWc?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-01T01:29:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Gentrificación en Xochimilco: Airbnb oferta 165 espacios junto a zonas protegidas Reporte Indigo",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "9db383417bff7c4e"
+ },
+ {
+  "titulo": "Termina incertidumbre de habitantes de nueve colonias",
+  "liga": "https://www.elporvenir.mx/local/termina-incertidumbre-de-habitantes-de-nueve-colonias/1049448",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-01T01:25:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Durante la mesa de trabajo llevada acabo este lunes, los habitantes de este sector aplaudieron la resolución de los legisladores.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "63ecda0f39224de2"
+ },
+ {
+  "titulo": "Dos décadas de abandono y 30 millones de pesos: así fue el rescate de la histórica aduana de Tampico",
+  "liga": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjBvQ0FuX3N4a2pLMkp3S09HM2E5a2JmbjAtNldQN0I1VE9nRTF4MUpVYkpuOXRTSUJZTHJNUjh1aE01cDB2cnRROElHN2J4TFFkTHZuWkJYZGc1R29oY3VaYmRZZ1dNRVQ4NDIwYmhIeUlTMVZUbTh3eUY1cktCbGlpUjgwczdZZmfSAYoBQVVfeXFMTnZQb0NncERaZVMtNE5VNGxQWGdUSGxMN25uTTRNT29MNk1SNnBiUTVKa1VnMHdzVkh1ZWl5clNuVkhkZjgyNU02X3NsRWVYZEtjVnlhd1hMWVdMRzYyNGNoUmJwOV9ZaWxnTzhGa01EcUhwcWFBRmw2ZG41SXZjU19mMWhROFRiRnNB?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-01T01:19:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Dos décadas de abandono y 30 millones de pesos: así fue el rescate de la histórica aduana de Tampico MILENIO",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "2fc22b1df0de52fc"
+ },
+ {
+  "titulo": "Matías Almeyda y Chivas, una relación como pocas en la Liga MX",
+  "liga": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSnFmYlB4TGFnaDl4VG1EV2ViQlB3Rl9lSmxuYk5vVGd5clQzRDVtOXhVZU12ZVNibkcxek5WNEY3X2s4eEdCczdkUWxZRjR2bnByenNHalFKV20zeW5sRWgwd29xZDVpZW9hMkpXZHRrTmQ1MUg1MXU0OFF0cmo2OF9ZZ9IBgwFBVV95cUxQUkhZeDZtanlCeUFzc1psaVNuTl9MZi03WGhTTTQ0TGI0aHBzaTd6Y2haOVc3VnV6b1ZWT1NuUnV1eVFRMTB5ZnF3a1NhY3pRYWM5VWJQXzgtZU1pWm1vOTNoeG1kTjExQjQtcUlmRy0xYzNJbDd0WEZMS2NLd2U1MlFFTQ?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-01T01:17:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Matías Almeyda y Chivas, una relación como pocas en la Liga MX MILENIO",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "0c0032acf967f71c"
+ },
+ {
+  "titulo": "Mikel Arriola busca la consolidación del Tri Femenil: \"Reducir la brecha implica traer Mundiales\"",
+  "liga": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNWIzN0RPc1p2dl80NTBjeUYtNTRpUk9QdE1peDYxTi01cERGb2xsUjdRLU5MZ2VkMTZNaU5LeUVmU2dVMGNnT3RIQzQ0T2VQU1VRYUlrZFF6TEloaGJhTENVdFJYUUo4VDFaSnQtZEtKMHp2WU9kdGNPQk5aY0NveWRoRVFqV3FfOXB2QlJmLVczZWZTX1lUaUF2U05lbmxjTFY3ek80WXd0OTR1THZlWnE4X0xzdm1wQXN6etIBvAFBVV95cUxPUkF1LUZfUGtUR1ZlR3lSalpUQTAxM0hhUHRJNlMwdjFWNUVWdE5jZHlYaWpuRENZc2l2Y2V4a2pEaWFPTHlycmhIdDFFSzl3Vk1uTmxURkZWV3FoWHZVS2ZRQkRCc1pXLVVPVlNSOGV0UEsxYXlYbGlPNnZDV2tIM3Y2c2ZUcEZxVW1MUks4dk9QdDVuN3lWRU1zUUIzOC1KTTJOWG10OU5vb09UREtrWmhINi1lT2xtT1l5Qw?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-01T01:16:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Mikel Arriola busca la consolidación del Tri Femenil: \"Reducir la brecha implica traer Mundiales\" MILENIO",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "97df5b4447db671d"
+ },
+ {
+  "titulo": "Lentes intercambiables y un sensor 30% más grande: la nueva cámara de acción 8K ya tiene precio en China",
+  "liga": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOW9fN3ZYbHd5dVZfOEtYbkNJQ1U1RTJnbEhKNnFFWEgyYVlYVDRsTHNpY0RZTmduRTFYajVMa1RhWUlldXhjT0szVUFrQi12XzJGZEJHX0lZaUN3bDJyWERZVzZ6RW1DRVY5M0tNb2hfR3lpa18xNWNyT2pIOTNKVHZJeHRYMm9rZllRc3poSXJCdG13VXVfc3c0VDZGell6Z1JHb0drR1JqZWloSVlLSlc0NDVjc3d1VVVFU3ZUOEFkQWtIblJaaTNuclhjY0NFOUNfNmUtTkNFZjNsT0JmMGI2TjdJUQ?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-01T01:12:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Lentes intercambiables y un sensor 30% más grande: la nueva cámara de acción 8K ya tiene precio en China El Financiero",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "2fd06a7e5e038fb7"
+ },
+ {
+  "titulo": "Presenta Yandel su espectáculo sinfónico en la Arena Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHhSTzlBTDJIUHU1MHNzakctYTlSRXFqM18xTHZyWm5WYnBKYkZuUWI0aW1YN1d3cmFnLUhpRFpaUjNEQXN2QTBuQzBxY3c5UXdtMUZqTk16UXJYaXBaUTZ3WkJtU3VFVzF0LTBkaWFsbU1OdTFLYWRPeU9hemdJakVpbVNzV1QzUUFoclZkMGRmYUNRNHVZV294QUctSVhUckFKNG5IcmNveVk?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-01T01:10:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Presenta Yandel su espectáculo sinfónico en la Arena Monterrey El Horizonte",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "200deb20c96b6f66"
+ },
+ {
+  "titulo": "InVersiones",
+  "liga": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOEkyVXU4MWUyUnhFVTYtak44ampTTi1TbC1adUhaalJ2RTZmcUNiTF9fRGRVV0FFVE13OEM1ckgtWk1OSmhnY19ReXdoLVdtaHJpNTNfYmZNVkpTY2tXRVY5MVIwWTB2WXZIMDBFRkJ1QTB3eV9MSjY4M0tpdDBxU2tYSl9VVWlf0gGIAUFVX3lxTE9xN1JDa3VsZWNodE1kMHRkVjRFa2dBazRHWnV2SDM3cGJWb3NZUVJMdVg1N0pmc1NQUEFETE1FdVlLOHhwbDZtZ1pYUWhYZkJDZEM0UVhPSjV5bWJKU0RXcFVKdWIwa2V3ZGNwLVdOcm54eGY3eUtLSWs1Wmd4aVIzOC1weUdXMEQ?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-01T00:52:50-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "InVersiones MILENIO",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "54f95d7c4aa14c3e"
+ },
+ {
+  "titulo": "Ahora ocurre en Canadá: denuncian ciberataque con uso de IA a sistemas gubernamentales",
+  "liga": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYlRTTzc5ZGZWU3k1cExiYXByN0x4OERVcUFIejU3cDJ3S2hkc2d5S255VkQyMWFicXU4LXNIX203YXktQllPWmxBcmlWOXNaejBxSEtKRTBjUldhOXhwNV9oeGZqRGhKMUJ1cFppMEhUVXNjTVpneEdxV3AzbzJ4M0RwMXNpN3pDVk4yX0ZWVmtrWTVsQUlhUks3OVFWY3pQUGhiYjJDOS0yRTEwZUhjbzZ1ckFlbFcxZGtra0huUkVTQ1U5WURRdE96U0FBcG90?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-01T00:47:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Ahora ocurre en Canadá: denuncian ciberataque con uso de IA a sistemas gubernamentales El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "749f29bd14784424"
+ },
+ {
+  "titulo": "Temblor HOY, 1 de diciembre 2026: ¿A qué hora y de cuánto fue el último sismo en México?",
+  "liga": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZVprUVpGSGRiNUt6eWl1VW40OEM3T1dkWVNoMHczNjVId3lKMkdXQWJudktJOXBvME9rbVlPQUFjT3lvS05uekg4UzVyTVVLYy1uTENIMDRsTEFOdmhwa2xnSjM5N1VBc0pjc1hJQkNfWG9wYXlITEdfWlIxSDNjaXhOZElpZGVHNml4V3czQjNRcmVjQ3dDZExwYlNCNkhDLTBwNEZBZzhfeF93dUVFdTVBeUtvZjczMjZ4YXlRaXNLcG9lM2Jqa0tyUUlSX3BoXzhLenowSldIUQ?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-01T00:45:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Temblor HOY, 1 de diciembre 2026: ¿A qué hora y de cuánto fue el último sismo en México? Reporte Indigo",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "b79bac9a8a095253"
+ },
+ {
+  "titulo": "Isabella Basteri, sobrina de Luis Miguel, habla de su infancia",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFMxVTYtWmd4RjJfSk5xRjdqZml3WG8zVW11WlZ3SjVTRXk4Y0NXdTBEVHNWWjRlanlRSlFUTTM2VWVvOHBnR1AwbWd0cVBud0xXREFkcU5hdlVCRjNZWG1tVVUtUTNINE16dkxwR0hmTFJuZkZwV0VSMXlSNHBVOWRuUDhIZGNQWVdsUkJfbjEycDhfWmdxQkY2TGFXcTN3eFVXRDVqRGc?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-01T00:30:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Isabella Basteri, sobrina de Luis Miguel, habla de su infancia El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "f2aed05f87326782"
+ },
+ {
+  "titulo": "Feria del Libro de Guadalajara cumple 40 años con Italia invitada",
+  "liga": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVUp5cTBCd2IzeXdkT3QzSFIxNkFVNGE1OHFubW03OWNrbEZDd1Azd3JCUl9OTEQyOUtKY2ljSUFRVmZpVElyUHJ1cHJqbzhTLWk3MTNKOUQ2ZHNral9wNzNwSVE4QzN2MUE3RU9HUW1YVEpUemNWcl9QY1A3dnZyWTF3VkxoeWVkeEU4VWpSRkY4a0o0X01lX9IBmAFBVV95cUxONmdnVU1RT1R1cmlHeFcyc3VYQ01Tb2JybE51MlZHUXVsMDlvRUZadkNsaE50RzI0WWUtQi04VUZyQ2RuSjMweGRYQm1zZHdfdHduSURsNzZfQkVWbkpLcGstU1RSUXJLaUZGYWhYZzZ4OEhVMmJ2ZXRlTHZDcFBhdFgzb3VKdlMwWlBlOHV2ZXg4QU5mZWJ2aw?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-01T00:26:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Feria del Libro de Guadalajara cumple 40 años con Italia invitada MILENIO",
+  "temas": [
+   "Cultura y tradiciones"
+  ],
+  "local": false,
+  "id": "41616a22e6ba1611"
+ },
+ {
+  "titulo": "Detecta Canadá presunto hackeo asistido por IA en sus redes",
+  "liga": "https://www.elnorte.com/detecta-canada-presunto-hackeo-asistido-por-ia-en-sus-redes/ar3324833",
+  "medio": "El Norte",
+  "publicada": "2026-12-01T00:22:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "El gobierno canadiense detectó actividad no autorizada en sus redes, relacionada con IA; algunos servicios podrían sufrir daños temporales.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "72a15cdbb399f1f4"
+ },
+ {
   "titulo": "Clima en Nuevo León HOY 1 de diciembre: heladas y rachas de viento",
   "liga": "https://abcnoticias.mx/local/2026/12/1/clima-en-nuevo-leon-hoy-1-de-diciembre-heladas-y-rachas-de-viento-297155.html",
   "medio": "ABC Noticias",
@@ -182,6 +664,20 @@
   "id": "e20befdd8c15bda6"
  },
  {
+  "titulo": "Ford muestra en México un Mustang de 795 hp: así son el Dark Horse SC, el Bronco 60 y la Territory de Ready Set Ford",
+  "liga": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRzcwc0VJWC1iMGoxYjFnQW9Md2syMVdOZmt4LXpGYU9SNXdkdk1WSFowNGdyZWNwYnNyMi1CZVNRYjctNVdYVjQxdUtkbV9taGgwUXJqdEJRTnpOdmFrVTJvTVN5VmVtTHVDSHVHOER1MEVndUxSZlY4VG1hMXdmUFhOVDVMYUlVdkd5MjZPekgxQWxqSFdTR3h2UW41U21VWnVWemowMkIwM0hJSG1PRlBLYVIyNXh6NHAwUjNQeWlCemJfbHpWVUJyT1VVZExxTFpLY194enI3aHIxLTZzcFRGN2VzeEZYWV9lTlQ5RFNVNGFndVMw?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-11-30T23:52:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Ford muestra en México un Mustang de 795 hp: así son el Dark Horse SC, el Bronco 60 y la Territory de Ready Set Ford El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "41feedde8050001c"
+ },
+ {
   "titulo": "World Car Awards 2027: los 29 autos y fechas de finalistas",
   "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONE02UWkxbG1EOG85eGpwRXFrLV95MTh0TGpSMkV2aTFfRnNPZ184eUxkNjhSeXZYQ0VyU2lDWUQ2X0pVQml0aU5UQmh3SnF1c2ljZFFtRkV2MVc0bVhRd2w0czZuU2JtSmlQcWRvRmtGbEhMTHBHRy04cFU5ZEc5WFBBeTcxVVh0VHoyc043VGM1Q2ZndnpkQndNMDZQeWU0Tjc1NWNNY2FWdUU?oc=5",
   "medio": "El Financiero Monterrey",
@@ -224,6 +720,20 @@
   "id": "1ae045f099212357"
  },
  {
+  "titulo": "Joven potosino es reclutado por ejército ruso con falsa oferta",
+  "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVBuQkxxMUh2RkhKVjRrRUtVZ1lQMHQydmZDUVdQRzBUQzdkX0xJQzlaTDRWQlNPUjFzNzhNd2lGQjRQcWxSZ3NJZ0N3eEhzaWxfWWxjT0QxWWJweE5OQ0lyUUhwNURmUEpJMWNQXzZYMTlFUnB6ZmRpUzFTaUJGZV8xT2tUUHZrSHV4bldKUWhTeTRXNE85TkpXZ0ZDMVhFVkdBWWk3VdIBpwFBVV95cUxQQUNzMDB3N1lrM2FpQVpiRXpBbnhra1p3bk1mRU9STWY4RFlXaGVLc1JpU3l3STFiWThRSkFEM3BIQzd2TE1XYWZCOHA2d19PenhmeDVBVWV2QS1IOWx3R3FLR21FVThWNC1nR25iVW5KczZGU3dIRlAtMVdtNzRtWU1IUDNYWFJQR0RJdS0zY0ZXd2ctSUFDSFV6RTZZR2plM242bW5XMA?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-11-30T23:48:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Joven potosino es reclutado por ejército ruso con falsa oferta MILENIO",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "0258927083584859"
+ },
+ {
   "titulo": "Muere Javier Guzmán Obando, catedrático de la UAT en Tampico",
   "liga": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkgtUlVPOVg0bzFISkJMdWZnRExOYmFONVRtSDg5UmM5ZzN3VXhRaHFCZnBZeU1DZDR3QmFlVVNZeXUzQ003Y2JmaUpseWRfZzdjdUVPZDFRS1dneUxBN1k3blFTTW1lZjFfVU92cllpdnpjX0VTYTR1b29vRHU2b0dsdFJSbEtGeHNJZkxPUGx2WGhmZHI4R3BzWnNRMVk?oc=5",
   "medio": "Info7",
@@ -236,6 +746,20 @@
   ],
   "local": false,
   "id": "07211cf164c85413"
+ },
+ {
+  "titulo": "Club León tendría nuevo dueño pero familia Martínez quiere mantener un porcentaje",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0xpaElLTVh3YlpDVXdsSV9yOVJOVFUwdkFUem1QbC1aTHBIM1dsZFAzZmJ0UXMzS0hFV3paSTdMcmhocVhQUVBqLU1EdC00a0xVOXhwM2ZQSDdyRVA1UExNb3g3OWsxd0Mwck5CVjF1anF2eHpKZUJRdklBU0FvMDlRQXpyb2FFNmFIY3NZRV9nbTludmxkTVQ3OWVtam00czg4TUFCN2M1QW9PZEHSAa4BQVVfeXFMT2NKYzVOelA3V3VyYkxMRTdoTERPc3F2QzgwYWpCUmEwSVo2QklGSzhNMTI4WW5GOTgzaktUdy1Kalh6aXBkSGJUc1lueFZkeWtsZzJIbENzOWt4Nm5YbDhBVEx1VDdSLUZJUDJwcVh4Tk12NFNPeThRaHNIVy1TN2plajNpNzFEV1RxUnNuYkU1c1gyb0kxZVFoeTlQRTBadGV6YTg0VXJFMFJUS2dB?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-11-30T23:45:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Club León tendría nuevo dueño pero familia Martínez quiere mantener un porcentaje MILENIO",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "a2c1b43fba2e6c43"
  },
  {
   "titulo": "Fraude en el examen de ingreso a la UNAM: Vinculan a proceso a Helen ‘N’, ligada a academia Más Preparación",
@@ -278,6 +802,20 @@
   ],
   "local": true,
   "id": "413a048bb41d7f91"
+ },
+ {
+  "titulo": "Noticiero completo de Alejandro Domínguez del 30 de noviembre de 2026",
+  "liga": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU0Jpd0RUQndPd01LVnJjMmlzbk1FOFF0SzVxeTJvOVZHTXNfVWxCalFMMXo2Mk5vSE9xMmFlMHFieFJ0TzZaajE4THRyZ3FSMk5CRVJJTjdGcEVacl80VGpVZWY2WHYzZHFFSTE1eTlJUm5XTVk5dW1Vcm9XdVpZRXpFaVVJbjdIR3NlZjVyRGZvTzNzcXYwdTZYQ3lyd0duUkRXbDFNVWdORlJWbHZoVm9hZ0FzUk5rVzNMODJqT3ZpUzYzZkNzd2lGWWNUUFBaejlIRTVLQdIB1wFBVV95cUxQZ0JQZmRtVUhYNzhmank3eEVRdlBnYWYyWnkwSzNsdDkxUHd4eVA0Q0NFRElzbVNCdXFrZkstM2pDNUpVeUZkOEY4TWYtcXBGVDlPX1ZmbU9OTnBvWGpOajUtV1RKZ1NrUFRBamk3NDkzTUF5RXlVaUpIdGNBOGtSUmNZNWZBZVdNX0lJMHpLUGxHWnRXcnN2WHo0aDVRNkVBWDhfcWJjT3ByNzdoMjN1MHd6N0xSSGpwemNWMEJmaEdyUE1vVG9JR096Z3Q0SjNubjZxOUd4UQ?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-11-30T23:27:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Noticiero completo de Alejandro Domínguez del 30 de noviembre de 2026 MILENIO",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "37b8344881312463"
  },
  {
   "titulo": "Tren embiste a un camión en NL; hay reporte de lesionados",
@@ -619,6 +1157,20 @@
   "id": "71c7ed99723363f7"
  },
  {
+  "titulo": "Pablo Lemus llama a blindar la FIL y la UdeG de intereses de partido",
+  "liga": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY3BSdHFsV1ZOTUdYUHV3NEZocExWZVY2RUtMVUZkVEhhR0pzUFR4NEZESUxuSnVUU3lJZ1RDZ2pmYXNnVE1hTjNZVXZhQ3ZRbkNhU21IOVoxZWJBVnhXN1FTX1plUHVEeEJDakFzbFRpWUEwMVNMZWlybVVlUkN2YlhtbFJaX2tPNENaT9IBjAFBVV95cUxOYTczM2xMOUdKRlg3b0xTRFdGN3FOcGVueU5rQTQzWmtkWEdwbVgxY1pYbkNvQjZ6Z1V3N2tkTjdtX1NGRm1YTEtZc2hpNENtalZ0Q2lrU1NPa0lranVwTHFLeFFZdWZSdUhjQnlLWVdYZkdkYjUya1p5dnVVWURDaGlPei1udHdpLWxtTA?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-11-30T22:25:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Pablo Lemus llama a blindar la FIL y la UdeG de intereses de partido MILENIO",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "1bd6474a73fcddf5"
+ },
+ {
   "titulo": "Buscan a Melanie Yamilet Favela, adolescente de 16 años desaparecida en San Nicolás",
   "liga": "https://www.posta.com.mx/nuevo-leon/buscan-a-melanie-yamilet-favela-adolescente-de-16-anos-desaparecida-en-san-nicolas/vl2285220",
   "medio": "Posta",
@@ -687,6 +1239,20 @@
   ],
   "local": false,
   "id": "5507edbc24babc37"
+ },
+ {
+  "titulo": "PJCDMX impulsa la justicia y la igualdad con festival dedicado a la dignidad",
+  "liga": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVXZvMmhuSzJMb0std2tJWlhqN2xWR2VvLXE2Q0gtOXE3N1R0czBmNWNjb2hPN20tWk9FVGpub09qNl9naVpmaXFEZVE0dXdEUTl0UjN2ZzRtZF82Y2xrX3BVLV9oRWFHS2E4X1dxYXpzUHdnT2h3ZGZtSmFkU2o5RHNkcHphNmJBMGlFcEE0VzNUWXk4N0JDRE1scnZ4UHJibURSZldJakI4bEFxWnVjUVpiYkRPX0tCbVJjT1Fyc3FaWTMwdWF0eU53?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-11-30T21:57:15-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "PJCDMX impulsa la justicia y la igualdad con festival dedicado a la dignidad Reporte Indigo",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "30dc44ad5005e9f8"
  },
  {
   "titulo": "Entrega Gobernador el premio estatal del deporte 2026",
@@ -787,6 +1353,20 @@
   ],
   "local": true,
   "id": "e1615d41956c2b4f"
+ },
+ {
+  "titulo": "¿A qué hora juega Panthers vs Buccaneers? Dónde VER Monday Night Football de la NFL 2026 HOY",
+  "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa0J5S0VGSG1rUGp2ZVRRY3BROXB6UTlYSzRDUzBMSmVINzNSUlk5LVIyemlHXzdiQ1pwNFRZLVVtZ3hLTldINzZiUW0tWlhwWGVsWmZwVVpJUGNOT1hHRnNrVHN4d0ljREpTZ2hpU2tNNWpPOWhzLW5DMjJSZTJhbnRCLW96Sm5nS090ZnVFcDViM1lmN3c2UTIzc1ladlR0OGVGRDBSRdIBpwFBVV95cUxQc0tRRjBwWURvTHRWdG4zRkNzQzVOVGN4VFFsRlpzVGRGTjR3Yy1VdFg0UkpVTE9zZDBtQndCblVObWdrbXkzcXRmYlkzTmJRbU9wYUdVVTgyM3RoelB5ZmlEVGtRTEdVWHNBOG8tU3l3cGh2YmRmckVBdHJYbDMyVXZSUVIwVV9VNDc4emxwTUptZ0dOQUc2djJzRlJQOUNycTdFMGZnWQ?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-11-30T21:43:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "¿A qué hora juega Panthers vs Buccaneers? Dónde VER Monday Night Football de la NFL 2026 HOY MILENIO",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "51d52a0f13b7fdff"
  },
  {
   "titulo": "Muere niño de Monterrey tras caerle portería de futbol en McAllen, Texas",
@@ -914,6 +1494,20 @@
   ],
   "local": false,
   "id": "373d224e5d8086a9"
+ },
+ {
+  "titulo": "Azcárraga define el futuro de Almada y prepara cambios en América",
+  "liga": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS2Y3M2hUejBqNkVrVjJFN1lpSVlaLU1sRHY3MXRwcU1CVjlRLTQxYkdsNmZGZVhHMFlHbGd6enVfSHlYTld3dTJxa0ZPNXZBeXJ3NmV0VE9qUFdVdE1UYmhDeE1XVjVtRk1fcWY0ME91VVpWZk1IMFFTQWV5WXJocjBmMUU4ZFFEcDNxVlVFTXhjN2Y0cTF30gGXAUFVX3lxTE95bG41M2RZQ2NGVmgwc1dTX2FiM0ZRM1BEYjRQTUdzLWI3Y3V5YjFHNGRhLWJ4c1JrdENKVlFBYXkzWUNsZmNfMXJCMkVfdXZfZTFpM1pITWdSQ1lEVU1SU2ZZU1BrSlRVcUg1Y1hHd01McXVIN3hyanVSd0JVekl4dFRUb1hPVEppYmV0WVYwVDI3MmNPalU?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-11-30T21:25:11-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Azcárraga define el futuro de Almada y prepara cambios en América MILENIO",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "1fadde53c97ac6b3"
  },
  {
   "titulo": "Fraude en el examen de la UNAM: \"Fiscalía CDMX consigue vincular a proceso a una tercer implicada\"",
@@ -1437,6 +2031,20 @@
   "id": "d0e1c355ca73ee0e"
  },
  {
+  "titulo": "EXHORTA JOSÉ LUIS GARZA A PROTEGER A LAS FAMILIAS DURANTE COMPRAS NAVIDEÑAS",
+  "liga": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUQ2WThJZnN0SVNwYnkwZE5WZmRJU0tZc1dlUzBYbzdIbzNsRkZCWTFYaWhhODBpckV3bFBtT1BUSmlkVmNPTXZ5dlZzY0RPTXh0US1uZ0dCODlLS2RkVFAxRTJQWktwMVBnbWRpRTNfM2x6eHkyVWVVaDFqMFNic3d2dDNIRlk0MU1MS0hqWUJhLUdNWUU3aGlrSzZYa1B3QkltUHQ0MVpWMW4wSkZ2RE5UVGZweTdMSEVrUnFtekZhc0FG?oc=5",
+  "medio": "H. Congreso de Nuevo León",
+  "publicada": "2026-11-30T20:29:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "EXHORTA JOSÉ LUIS GARZA A PROTEGER A LAS FAMILIAS DURANTE COMPRAS NAVIDEÑAS H. Congreso de Nuevo León",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "6833f7e9699a02dc"
+ },
+ {
   "titulo": "Afirma Pedro López que México busca la hegemonía de Concacaf",
   "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMm1NT1R3bTNXYm5tMENDSXp0TXcyY1FtSS1OeFEzU25NVm9QaEdrUnNVU3ktWnZQak9IZmVpMHo3MGxmbDdteEg0VW4wTnZkNVRRdU02d2ItNkxJQUYxdGx2SEdMcnVzWkRHSENibUZ6ajBNdmFRZzZSd2JEaXpRSjRXRERpVGQ1QWV4RDNfTW5vdUpKcFpLVHlOSHlENFVJcElBMXZiaEZJZlk?oc=5",
   "medio": "El Horizonte",
@@ -1808,6 +2416,20 @@
   "id": "2d1142de12d1b1de"
  },
  {
+  "titulo": "Muerte de ‘Cejas’: Esto sabemos del estudiante que habría disparado a un perro en Puebla",
+  "liga": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNUwtTGJIdzFjMHRVMGczeVBwNmMzcW11RDNRVnFiWDdVYnRiYVhRNE1oZG56MlRjamNCa3JMRGo0ZmtFZFozY2JOQk9lYXFzM3hSMFF4SGRwRzF6NUpkNWtkY3d4NTlRVExScVlTZ2hQRXA4SHY2cVc1OTQzckROeTBmSE9ReG5VU0szMjFxWG5LUm5aWF9pNkNIYVdyc0s2aUtQZWFYcHJ2YWsxQ3YxdTNyOEZ1Y19UVTh5S3ZMNHV1VHY3UHRGRVNWUEZyZC0zMThn?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-11-30T19:39:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Muerte de ‘Cejas’: Esto sabemos del estudiante que habría disparado a un perro en Puebla El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "241d7b1a7092db9e"
+ },
+ {
   "titulo": "Detienen a una mujer y a un hombre por su participación delitos contra la salud el municipio de San Pedro",
   "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYl93UlZyM1h0eFF4RlRtZTByOGdRU0NSaFRZWkdCdDEtaGNzTkZqUndSV1ZFNE5vaXpQZl9keF80aHd1M25oZHdCOTZlblVKVGd4cXN3MjR1RDlKeVNHNXBtNC1WNW5KSV9KVjNqb0RIRXBwZWQ3YjRDVUM0UHJfUF8ySnp1R3IzT2ZPb0d3MTR1SkdsWmRHOTVrRWFDZ9IBngFBVV95cUxQZVdBRk5xOXIxMWQtXy1mZGZ4RDNHZ3RRNGk0S0JGN0tJVVYzeDdhNFhfdUd4MFNjWktUS2NwZ1Ffb25TLWJtdjhpc3g1aWhMb21udjFFWllSRTY1MExJZlB1YnEzaUJEX1o3eEJCTENaaG4zbUJoalZ1OXBPc09zcnozMXlEMjE4TEE2eEVYdDdLTno2WlQxa3ZPX1RzQQ?oc=5",
   "medio": "Telediario",
@@ -1850,6 +2472,20 @@
   ],
   "local": true,
   "id": "6fb562728bc22231"
+ },
+ {
+  "titulo": "IEE Sonora tendría $75 millones menos para elecciones de 2027",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd0hHa1BiS2ppSTRDYVBqWmZDS1hXTk14X3VTWkZuejI0azB0cnZORFJjcFBLQjFucEZjVEs0Z2EtcnoxeFMxNm9OdUh4eDEwOHlkVk1CdzJJcDQybWtVX0JwbWx3VEJzZUVUMFZiWk9TOFN3SjdwMG9FRGFFNXp1UlZuX29sWUNaX19vNUlpY0hsTkQ4UVU3OXFQUWJtUmFMYzE4dUxXbXJKR28?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-11-30T19:30:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "IEE Sonora tendría $75 millones menos para elecciones de 2027 El Horizonte",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "7417602b9f9e0a0b"
  },
  {
   "titulo": "¡Visita inesperada! Mamá osa y sus crías irrumpen en una construcción en Nuevo León para buscar comida; el hecho sorprendió a los albañiles, quienes terminaron compartiendo su almuerzo con ellos 📹: Redes sociales",
@@ -2177,6 +2813,20 @@
   "id": "ad4bb21f54f579fc"
  },
  {
+  "titulo": "Michoacán realiza rodada social con 300 ciclistas en Morelia",
+  "liga": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmdFck9fZjRNN3BVN2hreC10RDktdENaZzBoZXRqTXB1VkVZWEZRLXhTNmtSbzZpTy1MMldYTzFiZ3A3U2h6SVctRjFhbHl0dHg4ZWRCTFBBRG92U01LRjdzRWZBcGlLQXlIY3ViajdsTW9ndUZraHJHNFNXdkZabFQxUVRhM3lCR2U1eXJnZjBrWEFWaGfSAZYBQVVfeXFMTVREU0hUWDh0Sk9pQVc4Qld3MVh1NUxPUjZBcXJFQjJPYTVJYlRrWE1Tdm1TaTZxWWZfUXFHYl9CYUN6b0hNQnVVSXlEUmtNNUNaR3lJMWlheWZ2RHlxOUNTbW5zdEVMbnBwQTk1bmloRVpUNG51emlYRjZNVzNCVUxNUGtvaHh5aHZZMFA5cGhZZVF1QVp3?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-11-30T18:51:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Michoacán realiza rodada social con 300 ciclistas en Morelia MILENIO",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b88e697b1ac00cb6"
+ },
+ {
   "titulo": "EXHORTA CONGRESO A FISCALÍA DEFINIR SITUACIÓN DE DIPUTADO INVESTIGADO",
   "liga": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYnVlOTE1Z05uNHI2SEhWRUhFTEp3eUVvRDctRlh1RS0tVHRwRDZKbDdRLW90czNDYlBWc1R2MWx4Rl9tNGJMOW9CYWtGaFk2bnlQRElKOE9ZYWlhYTBRZW9oYm54enkxQXo5R1IwZDh5UXRXd3pRMmxmVDZlTlJLOTBWM2o4aVhmcF9KN2QwWm55Uk9xYzNBaTlGN2Y3NXNxWktDbGE0VWJsUTM3aGdIWGpDeG9JN21CWlFEUA?oc=5",
   "medio": "H. Congreso de Nuevo León",
@@ -2291,6 +2941,20 @@
   "id": "908c91224593f43c"
  },
  {
+  "titulo": "Convoca Tesorería a reunión para analizar Presupuesto 2027",
+  "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlMzdFd2ZWRvdjRHMlgtM0hNZjNnY3lRQTNUZ3pGRmlzdlg4SVpXSGwzbGI3MGdvZzUwcWdzdXlKczVQb0Utd0RJaExUZkozeWt4Yk54bVNkWmhCLW5MbThtVkpkMXEyMmR4SmVQbzdrbUFhQVR3ZUlBVlljM3BCQkx4SHZ1RG9hUU8yN1FDRUVFVTNDaUtNdmZENlctQkRDcFNEdWd6SDB1Zw?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-11-30T18:40:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Convoca Tesorería a reunión para analizar Presupuesto 2027 El Horizonte",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": false,
+  "id": "02a489b93ed00490"
+ },
+ {
   "titulo": "Samuel García guarda silencio sobre contrato a empresa Cosmocolor en licencias de manejo en NL",
   "liga": "https://abcnoticias.mx/local/2026/11/30/samuel-garcia-guarda-silencio-sobre-contrato-a-empresa-cosmocolor-en-licencias-de-manejo-en-nl-297131.html",
   "medio": "ABC Noticias",
@@ -2387,6 +3051,20 @@
   ],
   "local": true,
   "id": "0dcd94fabff62ea2"
+ },
+ {
+  "titulo": "Index Nuevo León celebra 40 años impulsando la industria manufacturera de exportación",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkZoSkJCU1R1T1prajZMSkhRMlEtQmljZ0hSNnUwQ3N1bGMyMGcydFlDNDhuRDR3ekVxaElxYzB4czhtSy1zWmxQTHBJQ3NkS045SVlUWm9zaXB0b05wa1ZtRUh3SnFfTmZ5MHp2YlIxaHNIVnh0RWJ2dTNrUE8tNFZIYm1Sd1FLOFctWnA0VElIaHFNLWhwUkYxTQ?oc=5",
+  "medio": "PLAYERS of Life",
+  "publicada": "2026-11-30T18:31:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T03:08:16-06:00",
+  "resumen": "Index Nuevo León celebra 40 años impulsando la industria manufacturera de exportación PLAYERS of Life",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "d5bbc60a5e41be68"
  },
  {
   "titulo": "Germán Martínez reclamó que el PAN retenga la candidatura en Monterrey",
