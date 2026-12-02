@@ -1,12 +1,12 @@
 {
  "panel": "Nuevo León",
- "actualizado": "2026-12-02T02:26-06:00",
+ "actualizado": "2026-12-02T04:58-06:00",
  "corte": "2026-12-02",
  "ventana": [
   "2026-12-01T18:30-06:00",
   "2026-12-02T18:30-06:00"
  ],
- "total": 188,
+ "total": 224,
  "fuentes": [
   {
    "fuente": "El Norte",
@@ -26,7 +26,7 @@
   {
    "fuente": "Posta",
    "ok": true,
-   "notas": 100
+   "notas": 98
   },
   {
    "fuente": "N+ Monterrey",
