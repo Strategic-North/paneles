@@ -1,5 +1,585 @@
 [
  {
+  "titulo": "Coahuila Turismo permite reportar posibles abusos de policías",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc0UxLTJzZnl6RXpxZWdPSEloQmVud09xOEtSM3lYZFc2T0d2MDIxRzd6WXlNYzI2NUFxRFpYRlIzLUVMYmlPN3puaU9WZ0U0djVlTDZKdEFyWnlBY0VoUnNzSVVWZHBOdTZDeVJxYlVxd1M2ejlwdDZjcWtHb1FsTjkwRFZwTklDZWlpOTNBdERwS3ZBbDB0enJlN2VocXg5SHJvOHBBNTZxdlRv?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-01T20:20:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Coahuila Turismo permite reportar posibles abusos de policías El Horizonte",
+  "temas": [
+   "Seguridad",
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "c5ed4c5bff2299af"
+ },
+ {
+  "titulo": "Pronnif pide respetar elección de falda o pantalón en escuelas",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNE1HMHJqQ1UtWlpPQ2d2a0ZSMmV4aEtUV1FuTFZYWFRkTUM1OE1HRDZnZ3FRa1J4Z2JpQmhFVTZxYjAyaVdwVGgyaUxBT1JZQjFlN19CTy1telZSNl9FRGE3Vm9RYkY0Q1dsNFRBSjFXUTRqYnhGWnBUNWduRWtRRVIxNVlEZnZ6ZTRNYWJTZ2FvQ1pCSkNwSGlLVzl6NHNhX0VMaXlzeUpINmFzUUE?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-01T20:20:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Pronnif pide respetar elección de falda o pantalón en escuelas El Horizonte",
+  "temas": [
+   "Proceso electoral",
+   "Educación"
+  ],
+  "local": false,
+  "id": "58d7b78debffdadb"
+ },
+ {
+  "titulo": "Damazo “N\" enfrentará un segundo juicio por abuso",
+  "liga": "https://abcnoticias.mx/seguridad/2026/12/1/damazo-n-enfrentara-un-segundo-juicio-por-abuso-297259.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-01T20:10:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "2857113d7591c18e"
+ },
+ {
+  "titulo": "Viaja Cuypers a Estados Unidos por tratamiento para recuperarse de su lesión",
+  "liga": "https://abcnoticias.mx/deportes/2026/12/1/viaja-cuypers-a-estados-unidos-por-tratamiento-para-recuperarse-de-su-lesion-297260.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-01T20:08:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "555e2934944217b0"
+ },
+ {
+  "titulo": "Sheinbaum firma renovación del PACIC: canasta básica seguirá en $910",
+  "liga": "https://abcnoticias.mx/nacional/2026/12/1/sheinbaum-firma-renovacion-del-pacic-canasta-basica-seguira-en-910-297258.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-01T20:02:11-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "3648fd92f4a732a1"
+ },
+ {
+  "titulo": "Roban chamarra del fallecido Mateo Ramírez, el querido elotero de Monterrey; su esposa pide ayuda para recuperarla",
+  "liga": "https://www.posta.com.mx/nuevo-leon/roban-chamarra-del-fallecido-mateo-ramirez-el-querido-elotero-de-monterrey-su-esposa-pide-ayuda-para-recuperarla/vl2285571",
+  "medio": "Posta",
+  "publicada": "2026-12-01T20:02:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "c3627e2b3cf6029a"
+ },
+ {
+  "titulo": "Creel se suma a plantón contra sobrerrepresentación de Morena",
+  "liga": "https://horacero.com.mx/nacional/creel-planton-sobrerrepresentacion-morena",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-01T20:01:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Santiago Creel se sumó al plantón de oposición en contra de la decisión del INE sobre la sobrerrepresentación de Morena y sus aliados para 2027. The post Creel se suma a plantón contra sobrerrepresentación de Morena appeared first on Hora Cero Web .",
+  "temas": [
+   "Política y partidos",
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "472f4884de717bf5"
+ },
+ {
+  "titulo": "Reaprehenden a Ángel Aguirre después de salir del Altiplano",
+  "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUmNpaXN0dnBDeHdMS0xVUS14QWFmWVc4bmNlS0NIa1kwX1dqTDluVk5PLVRiOTVTQjQyZnVJanVSU2RMSVZNTHpyeEJSQUxrUWxVTjNTR29GSWVCTjgzdFJORjdBdjhhdHZtTUFhTmN2R2Noanl2NTBNeHBuY0UtbEVUamh1RHFyMENNb2VsQjdUbEUwdE1lQzdVQ0FFN3ppMk42SlFrVHRTZw?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-01T20:01:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Reaprehenden a Ángel Aguirre después de salir del Altiplano El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "43a93ee66d803eac"
+ },
+ {
+  "titulo": "Saúl Monreal pide a la FGR atraer investigación por coche bomba",
+  "liga": "https://horacero.com.mx/nacional/fgr-investigacion-coche-bomba-zacatecas",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-01T19:59:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "El senador Saúl Monreal pidió que la FGR atraiga las investigaciones por el coche bomba en Villanueva, Zacatecas, y esclarezca si hay relación con el hecho en Tabasco. The post Saúl Monreal pide a la FGR atraer investigación por coche bomba appeared first on Hora Cero Web .",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "c652a45026e5b95d"
+ },
+ {
+  "titulo": "Harfuch preside ceremonia por los 108 años del CNI",
+  "liga": "https://horacero.com.mx/nacional/harfuch-108-anos-cni",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-01T19:55:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Omar Garcia Harfuch encabezo la ceremonia por los 108 anos del Centro Nacional de Inteligencia y reporto 24 mil alertamientos y una baja del 50 por ciento en el promedio diario de homicidios dolosos. The post Harfuch preside ceremonia por los 108 años del CNI appeared first on Ho",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "2757e4b0ee863868"
+ },
+ {
+  "titulo": "Lesión de Tyler Shough pone en riesgo su cierre de temporada",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3laX3Nua3B1Mm5nYThNWFJkaU50elR5bFhrM3VlQjk0cUJEVWdJbjJEU1Voc3ZqcFFudTdXUWdTd2k2enc5ODlZWF9YN2xZMHZfbENGQjY3RXRjRnlyUVFwSzBHYUllXzIzNVlLT1JfRXMzS0pzWXlrb05ZR3pjNi0xQVVVTG5tc2kyaW9La0pKOS1iT2RkVGtSd3VNS01QYjRldllBYmpvUnc?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-01T19:52:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Lesión de Tyler Shough pone en riesgo su cierre de temporada El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "2177a875099dee4f"
+ },
+ {
+  "titulo": "Selección Mexicana Femenil cae frente a Canadá",
+  "liga": "https://horacero.com.mx/deportes/seleccion-mexicana-femenil-canada",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-01T19:52:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "La Selección Mexicana Femenil cayó por la mínima ante Canadá en la semifinal del Campeonato de CONCACAF W y quedó fuera de la final. The post Selección Mexicana Femenil cae frente a Canadá appeared first on Hora Cero Web .",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "9d183366fd8aec6a"
+ },
+ {
+  "titulo": "Presidente de Corea del Sur elogia a Claudia Sheinbaum en redes",
+  "liga": "https://abcnoticias.mx/nacional/2026/12/1/presidente-de-corea-del-sur-elogia-a-claudia-sheinbaum-en-redes-297254.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-01T19:51:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c5d39674048a98eb"
+ },
+ {
+  "titulo": "Diputados aprueban Ley de la Universidad de Defensa Nacional",
+  "liga": "https://horacero.com.mx/nacional/diputados-ley-universidad-defensa-nacional",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-01T19:48:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Con 329 votos a favor y 65 en contra, los diputados avalaron la iniciativa para expedir la Ley de la Universidad de Defensa Nacional y turnaron la minuta al Senado. The post Diputados aprueban Ley de la Universidad de Defensa Nacional appeared first on Hora Cero Web .",
+  "temas": [
+   "Política y partidos",
+   "Educación"
+  ],
+  "local": false,
+  "id": "a6b23e4235dc96d9"
+ },
+ {
+  "titulo": "Aprueban que legisladores puedan hacer campaña sin pedir licencia",
+  "liga": "https://horacero.com.mx/nacional/legisladores-campana-sin-pedir-licencia",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-01T19:45:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "El pleno de la Cámara de Diputados avaló las reglas para que los legisladores que busquen la reelección en 2026-2027 hagan campaña sin licencia bajo restricciones sobre recursos públicos y labores legislativas. The post Aprueban que legisladores puedan hacer campaña sin pedir lic",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "2b674a73eb13a690"
+ },
+ {
+  "titulo": "Ernesto Chavana exige cambios de fondo en Tigres: Menos chismes y más fútbol",
+  "liga": "https://www.posta.com.mx/perspectivas/ernesto-chavana-exige-cambios-de-fondo-en-tigres-menos-chismes-y-mas-futbol/v-vl2285640",
+  "medio": "Posta",
+  "publicada": "2026-12-01T19:43:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "1157f003228cb21c"
+ },
+ {
+  "titulo": "Reaprenden a exgobernador Ángel Aguirre; es acusado de trata",
+  "liga": "https://horacero.com.mx/nacional/angel-aguirre-reaprehendido-trata",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-01T19:42:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Fuentes federales confirmaron que el exgobernador de Guerrero Angel Aguirre fue reaprehendido al salir del penal del Altiplano y trasladado a Toluca por presunta trata de personas. The post Reaprenden a exgobernador Ángel Aguirre; es acusado de trata appeared first on Hora Cero W",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "797188bd1723b502"
+ },
+ {
+  "titulo": "Alicia Keys encabezará la ceremonia de apertura del Super Bowl de Los Ángeles",
+  "liga": "https://abcnoticias.mx/deportes/2026/12/1/alicia-keys-encabezara-la-ceremonia-de-apertura-del-super-bowl-de-los-angeles-297256.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-01T19:42:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "f06fec9a67bf6c27"
+ },
+ {
+  "titulo": "Detienen a presunto responsable de explosión en Zacatecas",
+  "liga": "https://horacero.com.mx/nacional/explosion-villanueva-detenido",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-01T19:39:38-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "La Fiscalía de Zacatecas reportó la detención de Kevin Abel \"N\" por la explosión en Villanueva, un saldo de dos lesionados fuera de peligro y ataques en Villanueva y Tabasco. The post Detienen a presunto responsable de explosión en Zacatecas appeared first on Hora Cero Web .",
+  "temas": [
+   "Seguridad",
+   "Accidentes"
+  ],
+  "local": false,
+  "id": "4dd71487417aa515"
+ },
+ {
+  "titulo": "Claudia Sheinbaum firma por cuarto año consecutivo el PACIC para mantener la canasta básica en 910 pesos",
+  "liga": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3pQNjltbjl3QXRad2U1bTVvSTh1cll3UkZydW8yc0dHSGQ2MHo2LTVGdk5hVDJDZjlsWENEVGZWYnpjeEIzWGJQUG51QWYyOEVmMmp0UFBucWo2THg3WnhHb3BsWjJoN2JCVzRIdFEzYkpsaUdsQnRaV2x4RDBJRXJTOFR4aF81U1FBRFBrenN3NXROTGpVWjl0TkJYWkMxbnZXVXhMX0ZScWhvTl91RUFXOXVYdTgzWXIxUzNvT1ZFcmUzUjhBRE1mU3FaWUVwV2d6Tg?oc=5",
+  "medio": "noticiasnuevoleon.com.mx",
+  "publicada": "2026-12-01T19:35:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Claudia Sheinbaum firma por cuarto año consecutivo el PACIC para mantener la canasta básica en 910 pesos noticiasnuevoleon.com.mx",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c35d78d39d57ee70"
+ },
+ {
+  "titulo": "Edson Padilla debuta con triunfo en Nuevo León",
+  "liga": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTZvYU5WSnpra0UxVVBiS0gwLTNCem50QXl5VHdiMFV4QkgwR1lSc09qMmRHTVdyTTRyWWFaQWFhQWN2Q1hWcVZfQ08wNzRSRHkwRGxlbnBVRDl1VVk5YjA2NzRaakhtMXdWWXA2emhuLTRiUk5GcjhQQ0phMVRfRzh2YkhtM0U?oc=5",
+  "medio": "NTR Zacatecas",
+  "publicada": "2026-12-01T19:34:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Edson Padilla debuta con triunfo en Nuevo León NTR Zacatecas",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "fe2d94f737a5a983"
+ },
+ {
+  "titulo": "Vucetich reaparece en Torneo Internacional Premier 2026",
+  "liga": "https://horacero.com.mx/deportes/vucetich-reaparece-en-torneo-internacional-premier-2026",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-01T19:32:28-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Victor Manuel Vucetich acudió a las instalaciones de Santiago FC en El Barrial para observar el duelo entre Irapuato y Estudiantes de La Plata dentro del Torneo Internacional Premier 2026. The post Vucetich reaparece en Torneo Internacional Premier 2026 appeared first on Hora Cer",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "7e07fac23c85416e"
+ },
+ {
+  "titulo": "Enciende Guadalupe la Navidad",
+  "liga": "https://horacero.com.mx/nuevo-leon/enciende-guadalupe-navidad",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-01T19:29:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "En un ambiente de alegría y convivencia familiar, cientos de personas se reunieron en la Plaza Principal para disfrutar del tradicional encendido del Pino Navideño, con el que comenzaron las celebraciones decembrinas en Guadalupe. The post Enciende Guadalupe la Navidad appeared f",
+  "temas": [
+   "Cultura y tradiciones"
+  ],
+  "local": true,
+  "id": "a11ddcd8065a8426"
+ },
+ {
+  "titulo": "Muere Rino, el rinoceronte más longevo de Latinoamérica, en Zoológico La Pastora en Nuevo León",
+  "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekpwbFZJMlJQVk9sNzFPOHBLeHFncFZGZWxIOFJBS1Rrdm5EWjZFMzZadGRnZ2tOY1JZWWxNQ2d1Z3hZQ1B4UlVkQU9TZDAtUUhjS2NUeHFodnh1TGx4UXB6MHRvVVVNUmlBMDhHVjZwdmpRNmJjLW9pQ1hGTlk3Mi1QT2JqMGlfc0hKQ215ZHZHY19EaTdVT2RQdERSc25nb3N2UTh2TdIBpwFBVV95cUxPSGpUU3B0aEdrRGRwWGZMT0FLSHRFaW1UZWM4azU3NXZGRUhydTBEOGZHckFiM3d2dll1bWo0ZjRWb3BCQ3Y2TkI4UlprWW03aG90SUtiUmNCX3VpeTlNNm4tY1ppOEg4dmVqb0dwd1dyX0NSTjN4RldUM19XXzdHRFQxOGxLb0lscHlfdzB1aGtDendtenNJMVliQjFEeDdTX3M1c2o2TQ?oc=5",
+  "medio": "Milenio",
+  "publicada": "2026-12-01T19:29:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Muere Rino, el rinoceronte más longevo de Latinoamérica, en Zoológico La Pastora en Nuevo León Milenio",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "cf951dc2fdb94061"
+ },
+ {
+  "titulo": "Muere Rino, el rinoceronte de 'La Pastora' a los 38 años",
+  "liga": "https://abcnoticias.mx/local/2026/12/1/muere-rino-el-rinoceronte-de-la-pastora-a-los-38-anos-297257.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-01T19:27:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "1547f162b611c036"
+ },
+ {
+  "titulo": "Samuel García cambia otra vez la fecha de entrega de las Líneas 4 y 6 del Metro; estarían listas para 2028",
+  "liga": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMVZXblNjMFNzdzBSb3NEVmVWVzFaNVNQQ0U2cEp6NnYyVVZVZ0x3TG1SWllra29LdHRxSkZtNXVlMW5KTkV2LUNwOUZrdWhMeTNndVY1TWtyMHRKN1U4V25neTdEbEJDTGQtNkJWdlBDQV93cEpTVTZBdGlnRXE3VnRpb2lXRmlDY3JhV0ZrdVVZT0ZIeWttYVJyYXg3bHdnTDMtbVV6cGpmNGFIUktLQlZ5V05oQ3RLaXFrTjQydmJSMlpGQUNJeWlfSm00dw?oc=5",
+  "medio": "La Jornada",
+  "publicada": "2026-12-01T19:20:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Samuel García cambia otra vez la fecha de entrega de las Líneas 4 y 6 del Metro; estarían listas para 2028 La Jornada",
+  "temas": [
+   "Movilidad"
+  ],
+  "local": false,
+  "id": "43a9480e57cf1343"
+ },
+ {
+  "titulo": "Mijes acuerda con Clara Luz y Waldo se perfila para Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZmJyZ3NMNVVaTHhBblpTUmNwRmZYeUoyRHNQTFN2OU1rbnRmX0ZocTZ6b1lrSW5WbW5ySmZ5WTU3cHlXZlRyb2ZWUVhLTHZGalZib0NsY2lrS3pqLVRFRXFUTXBZOUpSbVdHYzFtV2JsOEtQTzlVdHg0OUFhTFZKZGNOSkdQVnZVbTZWQlpLQUdwRjRkVVBwS1puMWdEX2xOR1pZNThUeW1oWFdyMEQtVFlqcGJMZ9IBqgFBVV95cUxPLTlyelJ0dy1ralVCSlZRVmJkWHE2VGpGOVh4VUxCdlZfLUliTmNhSXJPMmliVE1YVmNvTFpEX1ZtVkN3REtjVUN1QURtNVBLeTBDalpnMm1QSnJMUUFiUHdxMmFtMGxOc0JLelNzQWJRY2pZUU5SRnU4OG5zY19jWUFBT2VYQWRIRWNQVHR3YVY0U1BxRVZYT0ZJbWNOOGdETXRHVXVHXzc0Zw?oc=5",
+  "medio": "La Política Online",
+  "publicada": "2026-12-01T19:19:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Mijes acuerda con Clara Luz y Waldo se perfila para Monterrey La Política Online",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "59a53f6df14229b8"
+ },
+ {
+  "titulo": "Espera Checo competir a mediados de la próxima temporada",
+  "liga": "https://www.elnorte.com/espera-checo-competir-a-mediados-de-la-proxima-temporada/ar3325444",
+  "medio": "El Norte",
+  "publicada": "2026-12-01T19:19:26-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "El mexicano Sergio Pérez reconoce que espera que Cadillac pueda competir con otras escuderías a mediados de la próxima temporada de F1.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "21c346da11469729"
+ },
+ {
+  "titulo": "Rescatan a joven de 17 años que se durmió en el cerro del Topo Chico y fue abandonado por sus amigos",
+  "liga": "https://abcnoticias.mx/seguridad/2026/12/1/rescatan-a-joven-de-17-anos-que-se-durmio-en-el-cerro-del-topo-chico-y-fue-abandonado-por-sus-amigos-297255.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-01T19:14:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "fda35cb3402a80e5"
+ },
+ {
+  "titulo": "Llama Adrián de la Garza a priorizar la paz",
+  "liga": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTk0bjg3T1l3MFRsbkRzRGQtWF9Lc1JieGJoNUwyNkliajkzeTVuLUVVbC1OaHBteWkyTUhpek1HbEhWdlRpX3BMaEItaDlGWjVTWGNVQXpFSlhMM2hCamoyWUJPZHFLdnFXaUtqdG5HYWhHT0dOQWRKYUdha3gwaHVQNTEzR0xBR19OaExheUFnYTVhMGZYZkRjUktaV2IyY2EzeQ?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-01T19:12:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Llama Adrián de la Garza a priorizar la paz Reporte Indigo",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "4a8721d58969cb33"
+ },
+ {
+  "titulo": "Policías de Guadalupe recuperan camioneta con reporte de robo tras ser se captada mediante cámaras de patrulla | VIDEO",
+  "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmZDVzgyb3V0SnMzYUhBVlEteXVQNWdkc2FfLXBNRExveThBa29SdnFYTTRqYl9rV21sTU5xLU4xY0taa1ZSWWRlTUo1MjlLeXlkNjd5MHliU2VPSTRHRkhKaFFHelQ3Vm12X0JrSzQtRk9IeWEtWllvYTlTcERrVDM2ZVotQ1B0V21EY0pBbEFCLUpmeXRBUlZzZG1yUdIBngFBVV95cUxPR2pfNXUwMVZ2MldpNnB4NmxkdmEzWW50NWtpQzFHeWJWTmFWQ3dhMUVPQmd0ZExRMHFmTzE3a2tXeGkzZ1ZKbDFlaWhNMjNVNDVmNXlYVEkyTzNib0x2NmZPQ2RlMjlvQlZuU190ZHhZQXlHZDlUUkRiSzhjMFZkNUI2YzBnbl95aE5GVHJsTlhGaEdteUVLeXFGVV93dw?oc=5",
+  "medio": "Telediario",
+  "publicada": "2026-12-01T19:07:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Policías de Guadalupe recuperan camioneta con reporte de robo tras ser se captada mediante cámaras de patrulla | VIDEO Telediario",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "82b3b11cbe996278"
+ },
+ {
+  "titulo": "Diputados aprueban que 9 fraccionamientos de García pasen a Monterrey",
+  "liga": "https://abcnoticias.mx/local/2026/12/1/diputados-aprueban-que-9-fraccionamientos-de-garcia-pasen-a-monterrey-297253.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-01T19:04:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "2da3e4a2fdb20857"
+ },
+ {
+  "titulo": "¿Cuándo empieza el Clausura 2027? Estas son las fechas claves del próximo torneo Liguilla de la Liga MX",
+  "liga": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM204ZlM1bXlVV1Y4cjlVa0p5RnloakZERFRSTzJFY2lnOG9ZVXcwUkhFaGdlbE5BODNoQVJPZHN6cWhYNG5zVmQ4S19rT2RCQl9mZFB0MDk0XzVjNWFlazZDSHpkS19RY25tN3dnX1kzbElfcG15RU1OWTQwcXJWN2p4Z1cxYnpudVNLMmlVU3d0elFURWNwTVNNclZmdmlZMGQ3MWFUNXlON3otRHJwaGJMZ2JkeDJyYTJBZkYxZnFUUnM?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-01T19:02:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "¿Cuándo empieza el Clausura 2027? Estas son las fechas claves del próximo torneo Liguilla de la Liga MX El Financiero",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "c56f417a139bf70d"
+ },
+ {
+  "titulo": "Diego de la Garza recibe el Premio Banamex de Economía 2025 por su tesis sobre inclusión financiera",
+  "liga": "https://www.posta.com.mx/nuevo-leon/diego-de-la-garza-recibe-el-premio-banamex-de-economia-2025-por-su-tesis-sobre-inclusion-financiera/vl2285621",
+  "medio": "Posta",
+  "publicada": "2026-12-01T18:58:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "bfb11ec1dad36c25"
+ },
+ {
+  "titulo": "Despiden a Rino, el rinoceronte más longevo de Latinoamérica",
+  "liga": "https://www.elnorte.com/despiden-a-rino-el-rinoceronte-mas-longevo-de-latinoamerica/ar3325408",
+  "medio": "El Norte",
+  "publicada": "2026-12-01T18:52:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Muere en el zoológico La Pastora, \"Rino\" el rinocerante blanco más longevo de Latinoamérica.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "2ef9e22d7c255412"
+ },
+ {
+  "titulo": "Fallece Rino, símbolo de La Pastora desde 1988",
+  "liga": "https://www.elnorte.com/fallece-rino-simbolo-de-la-pastora-desde-1988/ar3325408",
+  "medio": "El Norte",
+  "publicada": "2026-12-01T18:52:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "La Pastora despide a Rino, rinoceronte blanco de 38 años y considerado el más longevo de Latinoamérica; UANL determinará causa de muerte.",
+  "temas": [
+   "Educación"
+  ],
+  "local": true,
+  "id": "4036139a64e9940c"
+ },
+ {
+  "titulo": "¿Backstreet Boys en México? La banda da pista de conciertos en el país",
+  "liga": "https://abcnoticias.mx/show/2026/12/1/backstreet-boys-en-mexico-la-banda-da-pista-de-conciertos-en-el-pais-297250.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-01T18:48:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "8de39510673a0b17"
+ },
+ {
+  "titulo": "Advierte INE que no será rehén de intereses particulares",
+  "liga": "https://www.elnorte.com/advierte-ine-que-no-sera-rehen-de-intereses-particulares/ar3325403",
+  "medio": "El Norte",
+  "publicada": "2026-12-01T18:47:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "El INE advierte que no será rehén de intereses particulares tras la toma de su salón de sesiones; PAN, PRI y Somos refuerzan el campamento.",
+  "temas": [
+   "Política y partidos",
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "3153e360df125630"
+ },
+ {
+  "titulo": "Muere Rino, el rinoceronte más longevo de Latinoamérica; La Pastora despide a su emblemático habitante",
+  "liga": "https://www.posta.com.mx/nuevo-leon/muere-rino-el-rinoceronte-mas-longevo-de-latinoamerica-la-pastora-despide-a-su-emblematico-habitante/vl2285619",
+  "medio": "Posta",
+  "publicada": "2026-12-01T18:47:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "ffc554a0b58a3363"
+ },
+ {
+  "titulo": "Cae pareja por su presunta participación en asalto a conductora de taxi de aplicación en Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNDFvSjMxTGpVdVpaZV9TYmZzR3NyR3laMkVTUEpVRXhmU2E3d2NZZlhPWUtsRnlZM3IzYlc3d0pwTkpkVjRNblREa0VuN3NBa1pObDgtYnltYmRUWW5hRU0zM1ZlM0JFVnhqNzk1U0M3YUNnamZPbE9PeVVlbmZEZm1RZEV3WHlZZkoxa3RqTlZyVlBTZlHSAZYBQVVfeXFMTTk2bEhMWUNST3ZPbnJ0czd3aUVyOWxQZHZvMS1BN1BQMGtYQjRwaURNRjZid05Uc0tDRE5MbVFWUkJDbE5ZbDliRHVONzhDT2huendzU2RXTU5iNi16STdqTGE3MF9wdE9pNG1wa3JVcUExOWxRYTJIbmxhMzFnUXBzZjY5T2F2YXo4SkRQdkxDSUgyNGVR?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-01T18:47:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Cae pareja por su presunta participación en asalto a conductora de taxi de aplicación en Monterrey MILENIO",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "cd4b83daff1deb56"
+ },
+ {
+  "titulo": "Suspenden 11 partidos a Ángel Robles por incidentes en la Final de Liga de Expansión MX",
+  "liga": "https://abcnoticias.mx/deportes/2026/12/1/suspenden-11-partidos-a-angel-robles-por-incidentes-en-la-final-de-liga-de-expansion-mx-297252.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-01T18:44:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "6eab8ff4f74564a6"
+ },
+ {
   "titulo": "Toluca vs. Cruz Azul: ¿Cuándo y dónde ver la Ida de las Semifinales del Apertura 2026?",
   "liga": "https://abcnoticias.mx/deportes/2026/12/1/toluca-vs-cruz-azul-cuando-y-donde-ver-la-ida-de-las-semifinales-del-apertura-2026-297251.html",
   "medio": "ABC Noticias",
@@ -12,6 +592,20 @@
   ],
   "local": true,
   "id": "f0ec2fa46b2645f5"
+ },
+ {
+  "titulo": "Definen ruta hacia primer finalista en La Granja VIP 2",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRG5EaUVTYlpYRDQzMXZWb0NNMmV6RU1HZ08wT2VUNXIycE1IbHhmSHBVcS1VXzNHV1lXS3pzTldXeHRwYkdESHRHc2hCeGVvcXZzMlhydmFoZmxicEYtMEVyRm5EdzBrenpZVTdCNzZ2OWs1cy04QnMzR2VNYTNsZlNsb3JYaGUycXBNVjlkQVZtMExLS3N6cjQ4MA?oc=5",
+  "medio": "Info7",
+  "publicada": "2026-12-01T18:38:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Definen ruta hacia primer finalista en La Granja VIP 2 INFO7",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "2c2ac2979606b418"
  },
  {
   "titulo": "Organizaciones civiles urgen al Congreso de Nuevo León a avanzar con Ley de Coordinación Metropolitana",
@@ -97,5 +691,19 @@
   ],
   "local": false,
   "id": "75aa1d2b6e4d5701"
+ },
+ {
+  "titulo": "Archivo y Biblioteca",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlQ1clJHN29MRHJmdzFXd2dmYXl0a3N5WUxvNHhQaUtzLXV3MVk4aG81QlFrUEpUd2d3RHVaUU4wYnhjdkZkampvOTQtd1BjOEhhZDNjdW1SZndGbjJjNV9MUTFrbG9RZm83SFF2SHhpWWNQMjRMMHpzeXRYVnJiZHpXbGRtRWprd1FlNEV0akpaZ1FpX3BVYXhpYll2WDdxSXNraW5Pb0lzUTg?oc=5",
+  "medio": "H. Congreso de Nuevo León",
+  "publicada": "2026-12-01T18:30:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-01T20:21:32-06:00",
+  "resumen": "Archivo y Biblioteca H. Congreso de Nuevo León",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "c4072aa0dd8aaf11"
  }
 ]
