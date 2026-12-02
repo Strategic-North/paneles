@@ -1,5 +1,359 @@
 [
  {
+  "titulo": "Aeropuerto de California recuperará su nombre original tras polémica por John Wayne",
+  "liga": "https://lineadirectaportal.com/internacional/aeropuerto-de-california-recuperara-su-nombre-original-tras-polemica-por-john-wayne-2026-12-02__1747412",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-02T02:10:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Autoridades de California aprobaron retirar el nombre del actor John Wayne de un aeropuerto debido a sus declaraciones racistas y discriminatorias",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "7d138ad4d8e3167c"
+ },
+ {
+  "titulo": "Al rescate de Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XSDNDd01YbmQ0QWVRS2dBbm9ITlRLQlFMMnByU0VzZEFuTUdhRHhNa3BPa0tZNFBrZEpITjVHOGhyelVfeE9MYURQX3F5Q3VIMFBlamlvYWo5Uk5sQWlBWmxuV2pybU9uOG92cUlJZUdaNGdXY1Vz0gF8QVVfeXFMUF8yRU14Tno2N0NJUEI1ckNOcmFCTjcxR2h0dGlEaXpyemNuNXVwX3VHM2pwOHNkamNfUTA5aUNvbUViQWtzOE5EZVdwSTdiZTExN00tWHIxOXdxYkNsMEMtbnlfbE13cmVrOUFBcXhBWmRJbWhmNEJkOW84Mg?oc=5",
+  "medio": "Excélsior",
+  "publicada": "2026-12-02T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Al rescate de Sinaloa Excélsior",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "c71a307d935dd2b3"
+ },
+ {
+  "titulo": "Se registran lluvias muy intensas durante las primeras horas del 2 de diciembre en Ahome",
+  "liga": "https://lineadirectaportal.com/sinaloa/se-registran-lluvias-muy-intensas-durante-las-primeras-horas-del-2-de-diciembre-en-ahome-2026-12-02__1747408",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-02T01:58:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Las precipitaciones se presentaron luego de que el Instituto Estatal de Protección Civil alertara sobre probabilidad de lluvias debido a la influencia del frente frío número 10",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "9d25ba436a9cecfa"
+ },
+ {
+  "titulo": "Interrogan durante 11 horas al CEO de Nvidia por presuntos vínculos con China",
+  "liga": "https://lineadirectaportal.com/internacional/interrogan-durante-11-horas-al-ceo-de-nvidia-por-presuntos-vinculos-con-china-2026-12-02__1747407",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-02T01:57:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Legisladores estadounidenses investigan la relación de Jensen Huang con una ejecutiva señalada por posibles vínculos con la inteligencia china y el envío ilegal de semiconductores",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "cc2cfcca1dd4c6ae"
+ },
+ {
+  "titulo": "Llevan servicios del Registro Civil a Mochicahui; atienden 405 solicitudes",
+  "liga": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZy1RbkxORnlmT3FTV2NqRWtENFZjcnJUWEJSYVZ4Mk04N0NjVGI2cGMxTm12ck5wdDIzNGNFendmaWhGQzJRVk1XTy1fRVd1NE5WSkIzZXVnSERMZmc1RGtXQUs1RF9JaWV6aUJ0WVdrcG95NXVyWEZhXzdtVU81NnlmQ2x2a2FXR3ZLUGJwU2M5NFhkd04tb0tjVmtpdVNrMW9rYTU0M1NRODdONXpuUUM5ZFJGMXVkUUp5RUZXMlRFaUlvbFBvenRtTnRtTG4wZGc?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-02T01:57:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Llevan servicios del Registro Civil a Mochicahui; atienden 405 solicitudes Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "33ba566d070815ee"
+ },
+ {
+  "titulo": "¡Que suene la tambora! La Banda de Música Militar puso a cantar y bailar a Los Mochis",
+  "liga": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVG9wYlNfVENGLUtrTmlYaEJ2Qm9fLWpGb0JYTllXU2JpWXNwT3VwaDB3U3ZnRVU1YWR1anVtU29KeDd4cUpLR1Fia0tSTjdLZ3VLS0ZmS2FMamRLZGZ0Z0t4UjROOXBGTE5vbmJKa1R3SW8yWXJiOWZuckdwelhiRFZ2Tm1VVUNCZkZKZkkxVURkYTVpclRWWmVNSGpDNUZrZnZMUElzNXY4SDdZTUR0QnltNXVBSlRzRTNoaGxlUnN0WnV2ekZVMm00WXAxenUzOTh6b1NiTnpkZVFEYkFZ?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-02T01:46:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "¡Que suene la tambora! La Banda de Música Militar puso a cantar y bailar a Los Mochis Debate",
+  "temas": [
+   "Seguridad",
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "57017c9f6fbd0d2c"
+ },
+ {
+  "titulo": "Ocho mexicanos dominan el Top 10 de creadores de YouTube en 2026",
+  "liga": "https://lineadirectaportal.com/entretenimiento/ocho-mexicanos-dominan-el-top-10-de-creadores-de-youtube-en-2026-2026-12-02__1747405",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-02T01:42:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "El Mundial, los videojuegos, los videopodcasts y la música marcaron las principales tendencias de consumo en YouTube México durante 2026",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "d1ec68ece54528a1"
+ },
+ {
+  "titulo": "Motociclista resulta lesionado tras caer a una obra hidráulica en el entronque a Ohuira",
+  "liga": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSlRTSHNVRVN2MFpUSVhEV3d3SnJxdFBfRmpCRmFiNmRvTUx4WEVWZ0w0b3BISE9MM0w0RXk1UDRLMVBQTXY2dG9KTUltdVF2NFdtYV9VLWo2X2YtWHpjT2wxVk1vRzRuWHpUblZuN0NELXNvcDVDTnktWHRRdVZrWEF1ZGJ5RHdreDlWekprMzdsZm9iT2pwZW1nMFY1ZGZscTZxOGdGdnp2TU82b3lod1VjQmJjQ2l1NlNsbUpZMGhsRXhRNWxJbUliRlVSdXZ4X090MGp2dS1IMVRZQnFYVXMyVzA?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-02T01:33:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Motociclista resulta lesionado tras caer a una obra hidráulica en el entronque a Ohuira Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "1313779ad430aedd"
+ },
+ {
+  "titulo": "Sinclases.mx: ¿quién cuenta los días de escuela que se pierden?",
+  "liga": "https://lado.mx/noticia/22458188/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-02T01:25:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "El registro reúne las suspensiones que hemos podido documentar en Sinaloa. Es posible que hayan ocurrido otras de las que no contamos con información suficiente.",
+  "temas": [
+   "Educación"
+  ],
+  "local": true,
+  "id": "8c3b268ccb5d34ed"
+ },
+ {
+  "titulo": "1 de diciembre arranca con atención a hechos de inseguridad en Sinaloa: preliminar",
+  "liga": "https://lineadirectaportal.com/policiaca/1-de-diciembre-arranca-con-atencion-a-hechos-de-inseguridad-en-sinaloa-preliminar-2026-12-02__1747403",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-02T01:02:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "El reporte presentado es un saldo de hechos de inseguridad, y se trata de información recabada por Línea Directa, en donde de manera preliminar, hay dos personas sin vida",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "3943ca9d5a6da1e5"
+ },
+ {
+  "titulo": "INE rechaza toma del pleno por PAN, PRI y Somos tras casi 30 horas de protesta",
+  "liga": "https://www.sinaloahoy.com.mx/portal/toma-ine-protesta-plurinominales-2027/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-02T01:01:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "INE rechaza toma del pleno por PAN, PRI y Somos tras casi 30 horas de protesta El INE rechazó la toma de su pleno, que suma casi 30 horas, y afirmó que aplica la ley ante la protesta por las reglas para diputaciones plurinominales. Sinaloahoy - Noticias de Sinaloa y el mundo Sina",
+  "temas": [
+   "Política y partidos",
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "98ec068903e9eff9"
+ },
+ {
+  "titulo": "Trump, Taylor Swift y Jeff Bezos enfrentarán nuevo impuesto por sus propiedades de lujo",
+  "liga": "https://lineadirectaportal.com/internacional/trump-taylor-swift-y-jeff-bezos-enfrentaran-nuevo-impuesto-por-sus-propiedades-de-lujo-2026-12-01__1747398",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-02T00:55:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "El gravamen inmobiliario busca recaudar hasta 500 millones de dólares anuales y enfrenta nuevas demandas de propietarios que cuestionan su aplicación",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "33bb4a0a56308460"
+ },
+ {
+  "titulo": "Cañeros rompe barreras en el diamante: el beisbol se viste de inclusión en Los Mochis",
+  "liga": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcVg3V29sTlBuU0R2WGE5emlKT1RoM0E2NkhRakVzdHA3RjdwTXVaQnFadHd2T1JCSHFJOWtieGlEZGRfWEJnOUV5OUw1Y25tY3NQdk9qQ2xfTkFVU0djc0FlUUFialhZeHQ3WjZhQnN6QWRSa2txemxyVGZDY1BETzhocmlvZlZKWHA1OGRHVkQ4WGZtTTB4Z3E2OU9fc0Y5VUdQd01hZW9NSzRaY1JiMnhsZnlIRkZtRXFLbVBXSDQ5QXcxaGdycUdUNmktMkhDQmZ1UEJVSEgwdTN5d1dJMg?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-02T00:54:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Cañeros rompe barreras en el diamante: el beisbol se viste de inclusión en Los Mochis Debate",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "186e59dd6e554483"
+ },
+ {
+  "titulo": "Sin José Luis Urquidy, Venados de Mazatlán sufre “paliza” a manos de Naranjeros de Hermosillo",
+  "liga": "https://lineadirectaportal.com/deportes/sin-jose-luis-urquidy-venados-de-mazatlan-sufre-paliza-a-manos-de-naranjeros-de-hermosillo-2026-12-01__1747399",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-02T00:51:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "El ligamayorista no tuvo apertura por los Rojos del Puerto, quienes sumaron su tercera derrota consecutiva tras ceder la serie el pasado fin de semana en Jalisco",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "6ecb8ddecb971db1"
+ },
+ {
+  "titulo": "Arranca construcción de centro de emergencias en Gato de Lara; reforzará atención en la zona sur de Angostura",
+  "liga": "https://noticieroaltavoz.com/arranca-construccion-de-centro-de-emergencias-en-gato-de-lara-reforzara-atencion-en-la-zona-sur-de-angostura/",
+  "medio": "Noticiero Altavoz",
+  "publicada": "2026-12-02T00:51:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Angostura, Sin.- Con el banderazo de inicio de obra, el Gobierno Municipal puso en marcha la construcción de un Centro de Atención de Emergencias y Primeros Auxilios en la sindicatura de Gato de Lara, infraestructura que concentrará los servicios de Cruz Roja, Bomberos, Protecció",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "f645a9ffcce6a77d"
+ },
+ {
+  "titulo": "Choque entre dos vagonetas deja un lesionado y daños por más de 60 mil pesos en Los Mochis",
+  "liga": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNWU0blpmcW5acVpaZGdfRVA2WG0wOVAxbTZmbklMNXZwUno2eExYSElmV0NkdENHOFZMNy1HLWlzQy04eDEyUE9iR2kxTVNnRFFaTzl4VURKUms4eVgwdlVWUlB1S0l3bmtnOTlTaTdvY0k4WXJqNlBWOUhSeEtrbUlXWU1GcGFUTDBaM1ZSRXo3c0VQTnlibzc2YWwzZnVkV0Q4RnhUN2J0VG93eUJJbXZySjM3RWZaazVxSTR4VXNodkM2cXV5M1VhZzBCYmlrV1JMem5SdFJqS1V5UGxiQ2gtRENHdDNv?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-02T00:36:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Choque entre dos vagonetas deja un lesionado y daños por más de 60 mil pesos en Los Mochis Debate",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "6491bf9c0ef95180"
+ },
+ {
+  "titulo": "Incendio en colonia Morelos deja 78 animales sin vida y más de 200 rescatados en Ciudad de México",
+  "liga": "https://www.sinaloahoy.com.mx/portal/incendio-colonia-morelos-animales-rescatados/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-02T00:35:28-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Incendio en colonia Morelos deja 78 animales sin vida y más de 200 rescatados en Ciudad de México El incendio de una presunta bodega en la colonia Morelos dejó 78 animales sin vida y más de 200 rescatados. Vecinos y comerciantes fueron evacuados. Sinaloahoy - Noticias de Sinaloa ",
+  "temas": [
+   "Seguridad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "252c70a72e1da9ed"
+ },
+ {
+  "titulo": "Inspirada noche: Luis Verdugo y Manny Barreda guían triunfo de Tomateros ante Yaquis",
+  "liga": "https://lineadirectaportal.com/deportes/inspirada-noche-luis-verdugo-y-manny-barreda-guian-triunfo-de-tomateros-ante-yaquis-2026-12-01__1747395",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-02T00:21:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Culiacán brilló a la defensiva y ofensiva para vencer a Obregón en un apretado duelo de pelota en LMP",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "1f462cd2ef7edac6"
+ },
+ {
+  "titulo": "Los Mochis enciende su Árbol de Navidad y da la bienvenida a las fiestas decembrinas",
+  "liga": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQamdIYWJhOTlSM2tCTTNzNFNtSm5iLWNmb2lFZWNWVmRGLW5VQ1R2bTNmTnJYcVVUTzNCRmU5N1JORmVXZF82Y0F2LXlGTnVTQjdtZXVQdVFaMXZocEhzLTZvMmw2VjdSSjRENGFZekVQTjN6cGZyb1lvb2VJay1tWTFKSDVYbjhmbnR1aE1seEFhbUNsS2h0bFBtVDlnWHRHeHZKVFdhblpwTkVTNER1Ukw3QUo2TzZPUzdGU1dQR0p0c1VTZEdIUGh2d1RLSVB1eHFOaEJ3b0hmMjhvZE1YbA?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-02T00:20:35-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Los Mochis enciende su Árbol de Navidad y da la bienvenida a las fiestas decembrinas Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "890816037d2aa7df"
+ },
+ {
+  "titulo": "Mayos de Navojoa hace pesar el “ciclón” Echeverría y le pega primero a Algodoneros de Guasave",
+  "liga": "https://lineadirectaportal.com/deportes/mayos-de-navojoa-hace-pesar-el-ciclon-echeverria-y-le-pega-primero-a-algodoneros-de-guasave-2026-12-01__1747391",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-02T00:06:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Carlos de la Cruz conectó par de cuadrangulares en el juego, logrando remolcar seis anotaciones en el juego",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "4695df93a4ae4d45"
+ },
+ {
+  "titulo": "Fiscalía obtiene sentencia de 40 años de prisión por feminicidio de Vivían Karely en Culiacán",
+  "liga": "https://www.luznoticias.mx/2026-12-01/policiaca/fiscalia-obtiene-sentencia-de-40-anos-de-prision-por-feminicidio-de-vivian-karely-en-culiacan-/317585",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-01T23:57:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "0ca5fcd517b28dae"
+ },
+ {
+  "titulo": "Presenta Prime Video primeras imágenes de Voltron con Henry Cavill",
+  "liga": "https://sinaloa.quadratin.com.mx/presenta-prime-video-primeras-imagenes-de-voltron-con-henry-cavill/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-01T23:50:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "La película está inspirada en la serie animada de la década de 1980",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "fdc22ca583651cf0"
+ },
+ {
+  "titulo": "Jonrón de Tirso Ornelas encabeza remontada de Charros sobre Cañeros en el primero de la serie",
+  "liga": "https://lineadirectaportal.com/deportes/jonron-de-tirso-ornelas-encabeza-remontada-de-charros-sobre-caneros-en-el-primero-de-la-serie-2026-12-01__1747390",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-01T23:49:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Jalisco venció 4-3 al equipo de Los Mochis en el inicio de la Serie Sin Barreras en el estadio Chevron Park",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "ec94cc2c4607249d"
+ },
+ {
+  "titulo": "LMP 2026: De La Cruz encabeza ofensiva de la tribu ante Algodoneros",
+  "liga": "https://www.luznoticias.mx/2026-12-01/deportes/lmp-2026-de-la-cruz-encabeza-ofensiva-de-la-tribu-ante-algodoneros/317584",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-01T23:45:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "559d0173aaadc0f8"
+ },
+ {
+  "titulo": "LMP 2026: Mendoza comanda triunfo de los Naranjeros ante Venados de Mazatlán",
+  "liga": "https://www.luznoticias.mx/2026-12-01/deportes/lmp-2026-mendoza-comanda-triunfo-de-los-naranjeros-ante-venados-de-mazatlan/317583",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-01T23:43:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "8b6f6929b928fca3"
+ },
+ {
   "titulo": "Naranjeros castiga a Venados en la novena y se lleva el primero de la serie en Mazatlán",
   "liga": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMDN4S1pSUk5SLTFVZVl1YnJ0S1c0dXRSTGozSW12MWQwUGpISGNrSjBOV1hlSThpSlNZNk92ckN6R21XS1h3VDh3SkpRMmdXVG13R2kzbFVzejM1QmJuX3BhbUt3Rkp1cXZGTExpSlg2NGZoeGstWVlwRHJsLUZ3ZjlwT0t4M2lEMlRPMnZGdlFyZDF1dmUzQmFmYVFiclBlOG1scHk2Y05sWmV4Z0tsY1EyS0ozaVFxQlY5RlJobWJ0WE40ZGxqRU00WURrM0xDRWxGak5Ca0M?oc=5",
   "medio": "El Debate",
@@ -12,6 +366,48 @@
   ],
   "local": true,
   "id": "5645beea1142ca51"
+ },
+ {
+  "titulo": "LMP 2026: Luis Verdugo y Manny Barreda guían victoria guinda ante Yaquis de Ciudad Obregón",
+  "liga": "https://www.luznoticias.mx/2026-12-01/deportes/lmp-2026-luis-verdugo-y-manny-barreda-guian-victoria-guinda-ante-yaquis-de-ciudad-obregon/317581",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-01T23:31:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "cdaf3e6f5679b87e"
+ },
+ {
+  "titulo": "LMP 2026: Charros de Jalisco arrebata juego con dos outs a Cañeros de Los Mochis",
+  "liga": "https://www.luznoticias.mx/2026-12-01/deportes/lmp-2026-charros-de-jalisco-arrebata-juego-con-dos-outs-a-caneros-de-los-mochis/317582",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-01T23:31:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "87de11a3839908d3"
+ },
+ {
+  "titulo": "FGR detiene a Ángel Aguirre por presunta trata de personas afuera del Altiplano en Almoloya de Juárez",
+  "liga": "https://www.sinaloahoy.com.mx/portal/angel-aguirre-detencion-trata-altiplano/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-01T23:26:35-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "FGR detiene a Ángel Aguirre por presunta trata de personas afuera del Altiplano en Almoloya de Juárez La FGR detuvo al exgobernador de Guerrero afuera del Altiplano por su probable participación en trata de personas con fines de explotación laboral. Sinaloahoy - Noticias de Sinal",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "d4ac9b0bd7f13645"
  },
  {
   "titulo": "Brilla espíritu navideño en Salvador Alvarado con encendido de árbol",
@@ -228,6 +624,20 @@
   "id": "743dde1f80d32626"
  },
  {
+  "titulo": "Balacera y persecución en Tepic desata terror cerca de Plaza Forum",
+  "liga": "https://www.luznoticias.mx/2026-12-01/mexico/balacera-y-persecucion-en-tepic-desata-terror-cerca-de-plaza-forum/317580",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-01T22:48:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "76d1153c1e8a0e5d"
+ },
+ {
   "titulo": "¿Qué tableta electrónica conviene más? Estos son los modelos mejor evaluados por Profeco",
   "liga": "https://lineadirectaportal.com/mexico/que-tableta-electronica-conviene-mas-estos-son-los-modelos-mejor-evaluados-por-profeco-2026-12-01__1747383",
   "medio": "Línea Directa",
@@ -240,6 +650,49 @@
   ],
   "local": true,
   "id": "12582a3a42211ee5"
+ },
+ {
+  "titulo": "Tormenta colapsa 12 puntos de Tijuana: vialidades inundadas y refugio habilitado en Rosarito",
+  "liga": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjdCc2diWFNmMVk0LWxHUzljYnlkdHVtRFUwWTdRQ1AzX2RvU09vVUNiQldtMFZGbjNSVGJfSl9ST1g5dUQyc05vU1h1QWU1YndYZWJWVUJYXzhWNFBCUlluTVcxUWFJdmd2MHRXUGNhNWkyeEJQMWFwZWpSM3Nfd1JUTW1uaEJ2MUlrZ1ZoTU91YmpKWWJRYzhMdWpUT3dXa2U0M3hnemxNTU5RS2tkdXZ1eVJsOHZhcGpSc2NJdmV5YlA1WlJ2clpKTmx5ZXRueU5hcnFaeHRqb1BBbXFtYVk4bFZuZw?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-01T22:44:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Tormenta colapsa 12 puntos de Tijuana: vialidades inundadas y refugio habilitado en Rosarito Debate",
+  "temas": [
+   "Movilidad",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "02e295c59a6f07c1"
+ },
+ {
+  "titulo": "Agreden a quinceañera en su propia fiesta y le arrancan la corona en Goros Pueblo, Ahome",
+  "liga": "https://www.luznoticias.mx/2026-12-01/policiaca/agreden-a-quinceanera-en-su-propia-fiesta-y-le-arrancan-la-corona-en-goros-pueblo-ahome/317579",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-01T22:42:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "a49cc0c97b6dcdcb"
+ },
+ {
+  "titulo": "Cruz Roja intensifica recorridos y rescates en Ensenada ante lluvias intensas",
+  "liga": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSUcxVFZKQXdCTGNVVTFjVUF3OGxCb19OZ2UtUXhoQnFyR2tQQVpadkMwb3M3RE1ZZGtZNGJnV1N0MFdxY09yTElfVzVLVW5xYjJEeDM2Y3IyRFRTZEdsR3YzdjhUNlRndllmOF9iZ0lHMFgwV3FJejlFZ3l5elF0NTNPMUwtd2tCRHJacC1vLVlucmd6ekVnYTBoWGQ5Z3Fub29zU1BPeFhBM0RaM1oyemYxWGtCZGdQN3o3NmVURmJESEJVbnJCQzhXYmUwMUlabEsw?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-01T22:40:50-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Cruz Roja intensifica recorridos y rescates en Ensenada ante lluvias intensas Debate",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "9f3cdbed9a501fdb"
  },
  {
   "titulo": "Emite Consulado de EU en Guadalajara alerta de seguridad por bloqueos en Nayarit y Jalisco",
@@ -1375,6 +1828,20 @@
   "id": "d9c285f5bbe0776c"
  },
  {
+  "titulo": "Identifican a chofer de aplicación asesinado a balazos en Hacienda del Valle",
+  "liga": "https://oem.com.mx/elsoldesinaloa/policiaca/identifican-a-chofer-de-aplicacion-asesinado-a-balazos-en-hacienda-del-valle-33405730",
+  "medio": "El Sol de Sinaloa",
+  "publicada": "2026-12-01T19:53:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Antonio de Jesús, de 33 años, vecino de la colonia Antonio Nakayama, fue asesinado la tarde de este martes mientras conducía un Hyundai Grand i10 blanco en Hacienda del Valle, Culiacán",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "6b1628fb84e16dc4"
+ },
+ {
   "titulo": "Embiste tren a automóvil en el Edomex",
   "liga": "https://sinaloa.quadratin.com.mx/embiste-tren-a-automovil-en-el-edomex/",
   "medio": "Quadratín Sinaloa",
@@ -1797,6 +2264,21 @@
   "id": "956525928ac32799"
  },
  {
+  "titulo": "Frente frío número 10 traerá lluvias fuertes, tormentas eléctricas y rachas de hasta 80 km/h a Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNWwtMW1meHNvTllPOWs0ampFRzI3YTdEdlFKTUtWN09QQUF0U0FrWWJsb2UzV2NGb01oWnNUZlNLb0lldFBuRnFXMUs3UkNPTExQYTU0MFgzVFZVNEtLeGppNnIwSGVKdUkyd2RobEZrc0lXUl8xUWlXYU1zSnk3UmVJR2dQS3Q4QXNBMlBBMUVzWVhVeHBaUXJSVVZlbkZRMHdfU193UlVEYmRLUDJSaEtiZFhuNUg4NVJ4NGtGbnhfNVpseWhQWm9kZVIxZ05VNEhXc1lOZDM0LXU0MXdCZTFlTG9mbW9XX2VWNQ?oc=5",
+  "medio": "Mercurio Sinaloa",
+  "publicada": "2026-12-01T19:06:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Frente frío número 10 traerá lluvias fuertes, tormentas eléctricas y rachas de hasta 80 km/h a Sinaloa Mercurio Sinaloa",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "96c88cc331f84b50"
+ },
+ {
   "titulo": "El Komander comparte video de cómo lucía en el 2010 cuando arrancaba su carrera",
   "liga": "https://www.luznoticias.mx/2026-12-01/espectaculos/el-komander-comparte-video-de-como-lucia-en-el-2010-cuando-arrancaba-su-carrera/317565",
   "medio": "Luz Noticias",
@@ -1883,6 +2365,20 @@
   "id": "56cb4e696871b818"
  },
  {
+  "titulo": "Naranjeros desata la ofensiva y apalea a unos Venados sin respuesta en Mazatlán",
+  "liga": "https://oem.com.mx/elsoldemazatlan/deportes/naranjeros-desata-la-ofensiva-y-apalea-a-unos-venados-sin-respuesta-en-mazatlan-33405460",
+  "medio": "El Sol de Mazatlán",
+  "publicada": "2026-12-01T18:58:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Hermosillo castigó al pitcheo porteño con nueve carreras para llevarse el primero de la serie. Bryan Sammons se apuntó la victoria y Jonah Dipoto cargó con el revés",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "cd52c2398325c66d"
+ },
+ {
   "titulo": "Decomisan arsenal oculto en autobús rumbo a México en cruce de Texas",
   "liga": "https://sinaloa.quadratin.com.mx/decomisan-arsenal-oculto-en-autobus-rumbo-a-mexico-en-cruce-de-texas/",
   "medio": "Quadratín Sinaloa",
@@ -1954,6 +2450,20 @@
   ],
   "local": true,
   "id": "94d53f352b9ad4cd"
+ },
+ {
+  "titulo": "Frente frío 10 traerá hasta 150 mm de lluvia a Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLTVhcE1pZk05YS1lTnBGU1JFVkFxY094NXQ4RXZVQzJLYThCU0tnY01qZEhHUldNYi11d24wdGswRkFHeHEyRHljV2N6ejJ1eC1mWFVueW5PNFpnMHlib1lhOEhyWWI5eGFZLWw1ZGoyMlZrcWl1blhEaXVwWGRqU0lEbkQ?oc=5",
+  "medio": "NNC.MX",
+  "publicada": "2026-12-01T18:55:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-02T02:26:50-06:00",
+  "resumen": "Frente frío 10 traerá hasta 150 mm de lluvia a Sinaloa NNC.MX",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "215e9ec8d1bc6154"
  },
  {
   "titulo": "Prevención del VIH hasta en las calles de Mazatlán",
