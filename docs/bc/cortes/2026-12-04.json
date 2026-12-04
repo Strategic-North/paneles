@@ -1,5 +1,106 @@
 [
  {
+  "titulo": "Francesca Albanese denuncia violaciones de DDHH en Costa Rica",
+  "liga": "https://elcongresista.mx/justicia/francesca-albanese-costa-rica",
+  "medio": "El Congresista",
+  "publicada": "2026-12-04T07:46:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Francesca Albanese critica la decisión de Costa Rica que la retuvo en el aeropuerto, reflejando la polarización global actual.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "c091f0d2b083c6ae"
+ },
+ {
+  "titulo": "CFE suspenderá energía eléctrica en Veracruz por 9 horas",
+  "liga": "https://elcongresista.mx/politica/veracruz/cfe-suspendera-servicio-electrico-veracruz",
+  "medio": "El Congresista",
+  "publicada": "2026-12-04T07:45:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "La CFE suspenderá el servicio eléctrico en Zaragoza, Veracruz, el 4 de diciembre por trabajos de mantenimiento, afectando durante 9 horas.",
+  "temas": [
+   "Servicios públicos",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "d6470b072c8b7aaa"
+ },
+ {
+  "titulo": "Protestas en Tamazunchale tras manejo inadecuado de cuerpo de bebé",
+  "liga": "https://elcongresista.mx/politica/san-luis-potosi/protestas-tamazunchale-cuerpo-bebe-hospital",
+  "medio": "El Congresista",
+  "publicada": "2026-12-04T07:43:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Habitantes de Tamazunchale protestan por el manejo del cuerpo de un bebé en el Hospital Rural 44 del IMSS-Bienestar, exigen justicia.",
+  "temas": [
+   "Salud",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "2a6c5a12555566fc"
+ },
+ {
+  "titulo": "Pastor Rocha llevará su show Rocha School al Santander Arena en 2027",
+  "liga": "https://elcongresista.mx/cultura/pastor-rocha-show-santander-arena-2027",
+  "medio": "El Congresista",
+  "publicada": "2026-12-04T07:38:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Pastor Rocha presentará su show Rocha School en el Santander Arena el 2 de septiembre de 2027, tras su éxito en Viña del Mar.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "e5bb43a502b01313"
+ },
+ {
+  "titulo": "Restricción de circulación para autos con engomado azul en CDMX por contingencia",
+  "liga": "https://elcongresista.mx/vehicular/restriccion-circulacion-engomado-azul-cdmx-4-diciembre",
+  "medio": "El Congresista",
+  "publicada": "2026-12-04T07:36:28-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Hoy, autos con engomado azul no circularán en la CDMX de 5:00 a 22:00 horas por contingencia ambiental.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "fffc7ee963a70b1b"
+ },
+ {
+  "titulo": "IMSS entrega lentes gratuitos a estudiantes con problemas visuales",
+  "liga": "https://elcongresista.mx/salud/lentes-gratuitos-imss-diciembre-2026",
+  "medio": "El Congresista",
+  "publicada": "2026-12-04T07:34:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "El IMSS iniciará un programa para otorgar lentes gratuitos a estudiantes con problemas visuales a partir de diciembre de 2026.",
+  "temas": [
+   "Salud",
+   "Educación"
+  ],
+  "local": false,
+  "id": "54dbf0e885c52fd0"
+ },
+ {
+  "titulo": "Abandono agrícola en Tamaulipas afecta 200 mil hectáreas",
+  "liga": "https://elcongresista.mx/tamaulipas/abandono-agricola-tamaulipas-200-mil-hectareas",
+  "medio": "El Congresista",
+  "publicada": "2026-12-04T07:20:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "En Tamaulipas, 200 mil hectáreas permanecen sin sembrar por la falta de rentabilidad agrícola y altos costos.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "75e82ef8cfcbc573"
+ },
+ {
   "titulo": "Prevén lluvias fuertes y vientos de hasta 50 km/h en Yucatán",
   "liga": "https://elcongresista.mx/politica/yucatan/lluvias-fuertes-y-vientos-yucatan",
   "medio": "El Congresista",
@@ -130,6 +231,20 @@
   ],
   "local": false,
   "id": "e20edaaf1016c1a6"
+ },
+ {
+  "titulo": "Baja California, en el top 10 nacional de grandes empresas que emplean a personas con discapacidad: INEGI",
+  "liga": "https://www.uniradioinforma.com/sociedad/baja-california-top-10-nacional-grandes-empresas-emplean-personas-discapacidad-inegi-n917002",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-04T06:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "En 2023, 110 de las 573 unidades económicas con 251 trabajadores o más en Baja California tenían personal con alguna discapacidad (19.2 %); el estado ocupa el octavo lugar del país, por encima del promedio nacional de 16.0 %.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "95b3d4669c8f5e03"
  },
  {
   "titulo": "Baja California",
@@ -1688,6 +1803,20 @@
   "id": "57cbcad4e8ecf407"
  },
  {
+  "titulo": "Noticias sobre lisa maria pres",
+  "liga": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HNzJ4M2JLUDNLcm13RXBNWHA5LXhBeUowYzJKNXdCSWhHM0d1UzRkSlVhNlE3LU9oc1gzMFVJQXF2bFdIN2VxcXBuN3dWTVVWcnFQWTF5Y182OHR5X0IyU0FvWQ?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-03T23:15:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Noticias sobre lisa maria pres Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "7b222b610b3f4133"
+ },
+ {
   "titulo": "Confirman 3 Muertos en BC por Temporal: Uno de los Cuerpos Fue Hallado en San Diego | En Punto | VIDEO",
   "liga": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS2hzRWd6bDZlalFGR0llV1BKTGx0OHlqVE1SUE4wRVV3TUVKdFhOMGQ4NHhqS1VXXy0yaGRfZkp1WXlEUzZUUHVzamhHTFYtc255VWd6VEdpbTlHN2c0SjQxRE94bWx6eU9BU0ljQjNtZ0ZaTExQTUR6QjhhdWVSdXVQajUzVmZrc21tMU5ucWttUEVDeUNJNW93Q1lTX3ZCTW1xUTFTYVJxSldVWlpyOGNxSkVDb1JXYWlwc0M3OU5UcWdUU1dUOTI1ZnNWQnJMTmdxU2FYRXpXX1It?oc=5",
   "medio": "N+ Baja California",
@@ -1744,6 +1873,20 @@
   "id": "288c0265363f000e"
  },
  {
+  "titulo": "Ayuntamiento de Tijuana cerrará sus oficinas este viernes; servicios esenciales mantendrán guardias",
+  "liga": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHZaT2NRM21ZM09nN1dHYXIyWTdNa0FSMzZhUU5GQ2llSmdXTW9mYkJFTy1qODQzbmRQNEZVdXZMclJZenc0YUx1dEJMT2gxVjNxWmZudFpUNFpFQnBqWTNFYUI0a3BBcWhDazhURVlSZ19GanJyUkp0RjB6dHJaejRPU1YtOUYwSUpIek5lS2pnMGNTdnVLZHpyc1RFWjdHdkpQSGFWUkt3YmN5UFpGMGxtYlkwWVZSZGRDekNycDNyRk5GVUJPb1lua25EOUk?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-03T22:59:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Ayuntamiento de Tijuana cerrará sus oficinas este viernes; servicios esenciales mantendrán guardias Baja News",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "64e42c1e22be1a75"
+ },
+ {
   "titulo": "Más de 200 Colonias sin Agua en Tijuana y Rosarito por Falla en Acueducto; Lista Completa",
   "liga": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeGMzN0llSkFyUERQMXI1T2xHYmd1M3lkbjlwS2xFSS1qcHF4X1pMU1l1QUlSc1p3QlpjcFdVbmVrX0doYkpuZkJJYmRIajZ6OW9NTzNkZGduRjA2VlpxNXljLTJuaF9tUFFyUVI5dVpkX3E5UFpfY3M5MmdiY3ZlN1BTdzZpLTZZT3ItMTU2U3kyd2tDcVhXTVdUc2FMYUt4M2Y4T09XdFg4OHhIVy1tc2hROGdUMUFOYWRENjMwemxzNG9TeUE1RTN1SGNhZHZmSXItWg?oc=5",
   "medio": "N+ Baja California",
@@ -1785,6 +1928,20 @@
   ],
   "local": true,
   "id": "432933ce8dc4cf4b"
+ },
+ {
+  "titulo": "CEO de Nvidia admite ante el Senado de EE.UU. que chips llegan irregularmente a China",
+  "liga": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTEgxN1JGWExaa0luVlRlUnFjYlRIcV9mLTJKb2E2S0hPLVRVc25DczBhUl9xQk5qN1Z5VjN2Qnh0d0VyOGJvMzNwV3NVYnlBOGxueWJuQjBkX2lFUnRrWUxJdzVJMDNnZFFkQ0VMQy1TUVdITnU3Q0NBdXlzQnROc2gxbE5Yc3MtYXlJYnlPLTNVMUZweDZUX3dqdlpaUC0yMU9JUjRzODJGVVNTMy1xd2Z4dmZSM2M4OXhwOXkwUmhaZms?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-03T22:56:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "CEO de Nvidia admite ante el Senado de EE.UU. que chips llegan irregularmente a China Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "d6d138f5d1c3910f"
  },
  {
   "titulo": "INE “en riesgo de convertirse en brazo del Ejecutivo federal”: Edmundo Jacobo",
@@ -1911,6 +2068,20 @@
   ],
   "local": true,
   "id": "2c4251d4d1c7feff"
+ },
+ {
+  "titulo": "Luis Miguel regresa con “Mi Gran Amor”, su primera canción inédita en años",
+  "liga": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUFdPQ29UQnhrUjNDOTItcmctcUxMclhqSHlhUFhvS3BRa2tETkMwU1hMS0FQQWRmMHVTS3h0dVNMbEtMaWhvTmRqOGR6VHg0RE15cGFacUhaZFg0SnltS0xLT2VWOEc3M1FJS3I5cXVZTGJUeWg0a0pNNmRsVmNmZ0RGVlUxa01xU2gyaFZnNW9CU0ZiSkV4YmcycGcxTFpEYVMyWVNHNmp3MHVKN0hkSElUQQ?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-03T22:28:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Luis Miguel regresa con “Mi Gran Amor”, su primera canción inédita en años Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "3c0db95bb2b0583c"
  },
  {
   "titulo": "Noticias sobre bob el construc",
@@ -2129,6 +2300,20 @@
   "id": "8905c01b3ad34575"
  },
  {
+  "titulo": "Milei comparte montaje con IA que muestra ataques contra periodistas argentinos",
+  "liga": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb0Q4cEdiQjlIcHhvQ2xrdEJQZFZVMFFTRDdpZTZvWFJ0ejdrbldBMFlvY1FzVG5mdjZabHJBTURQOXVQcEF6cFQxVExaV2YxRGZYTzdKQ1V0WHozTmFXYWtHWkJsX3FoR3RBRC0xTW50cHdJb0FOVmVTaEoyVFdFcGVYdnNPbjFUbS1DU2gteDZUQ3BIMDlDcmlwRGRzX0dmY09DeFFEQXBhUHRUbVppUXdYZkVkU0NLVVdF?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-03T21:50:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Milei comparte montaje con IA que muestra ataques contra periodistas argentinos Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "40be6167bfdb077e"
+ },
+ {
   "titulo": "Resultados Tris Clásico hoy 3 de diciembre: números ganadores",
   "liga": "https://elcongresista.mx/sorteos/resultados-tris-clasico-sorteo-37037",
   "medio": "El Congresista",
@@ -2257,6 +2442,20 @@
   ],
   "local": false,
   "id": "d2ebf5d64d6a3967"
+ },
+ {
+  "titulo": "Noticias sobre explosivos toxicos",
+  "liga": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5saUNrUHhzWDBBOTllb0JPVWRNVUR1YjVFX2k5YnVDTm5LN1BOQkpHdm5BcnVCNTN6Rk5qQVNHaEdjdkd3YVVRVlYzaC1ZZ0xaUkRFSG9zMENkNUczTEhOSV9PVGdlTXc?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-03T21:46:53-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Noticias sobre explosivos toxicos Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "535a2c0447a64c02"
  },
  {
   "titulo": "Otorgan incentivos fiscales a 10 empresas en California para generar más de 8 mil empleos",
@@ -2514,6 +2713,20 @@
   ],
   "local": true,
   "id": "685a0e959210e1cb"
+ },
+ {
+  "titulo": "Estados Unidos retira licencias a más de 5 mil camioneros inmigrantes",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1lmV2NmLWpRZVlGbTBDdGZyam1mRjAyYXFEOFo4MEU0T3BLYm5HMXhSbWt5T0pfOS1CQVZGTEQyTlNOQUJzVzZEMm1MT0UybVcwbXF2STc5WnRfR0h0NWxfZm1GY1F2cnJRamtzUzRsSGtKX05MeWM3WHJZNnpVdEVNTGlvVURTVGpaSE5WMjk4bjBzcHBsd1BaVmNMTkw3UVdwUS11T3h2dGd5VXc?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-03T21:05:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Estados Unidos retira licencias a más de 5 mil camioneros inmigrantes Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c6b410ad66bdcb1e"
  },
  {
   "titulo": "Sheinbaum presenta reformas a leyes de Aviación Civil y Aeropuertos",
@@ -2901,6 +3114,20 @@
   "id": "72032cf1dc3de0ec"
  },
  {
+  "titulo": "Noticias sobre series de television",
+  "liga": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zTW5oRGp1Z0xkXy1kME9Eek1jak9BMWswZ0trdU55R2tUTll4OWtEVXBQYUJ6RnN2ejZYTUt3MEZ6MmhWcVdIQVI0WHc2dW9VYk1zbW5hNUpCN215aXdvS3NUcEQyMkxoUkE?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-03T20:23:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Noticias sobre series de television Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "960eb0dcb7cb81c3"
+ },
+ {
   "titulo": "Marina del Pilar habló con Zoé Robledo por la deuda de Ensenada con el IMSS",
   "liga": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTh0T01PVi1BWGwxQmwydGg1SFJ5eG5pclBQcEdhZlFaTzJveGdZWHVnVW9SNmhNRXBWeVBxVmJ4Y3FyN2d1ZjJSTWtJOGZoaDJWaTFFVUp1UV9za213b3RFS2NyMEJicThpZHJVZ1lMMnpPdl9MREU4MDM0Rm9Gc3ZKMFVpRjBCaWp4bUNDVkhtODdrVVo4Qk1EWV9nNDVoejR4Q2M1OWM0VzNfR05MbE84dw?oc=5",
   "medio": "PoderMX",
@@ -3159,6 +3386,20 @@
   ],
   "local": true,
   "id": "165404c80ab43a3e"
+ },
+ {
+  "titulo": "Noticias sobre amigos y personas cercanas",
+  "liga": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mQk0yTFBxNmdVZFlBQjRLd2lLR1JKdGRrakNDNzR1Yzg1TDR2LWJSTWhIdHdmZXYtWU96ajFva3BrblhMS2NNbThkSzliaEpwbDlieFh1T3RuSGxxclR3cEZ6MndITmpRMXlpLVI4OFUxQQ?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-03T19:44:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-04T07:56:49-06:00",
+  "resumen": "Noticias sobre amigos y personas cercanas Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "5bdfaa4b155e5898"
  },
  {
   "titulo": "Morena avala registros de Burgueño en Tijuana y de Rocío López en Ensenada rumbo a 2027",
