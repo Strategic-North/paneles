@@ -1,12 +1,12 @@
 {
  "panel": "Baja California · Ensenada",
- "actualizado": "2026-12-03T21:02-06:00",
+ "actualizado": "2026-12-03T22:20-06:00",
  "corte": "2026-12-04",
  "ventana": [
   "2026-12-03T18:30-06:00",
   "2026-12-04T18:30-06:00"
  ],
- "total": 86,
+ "total": 122,
  "fuentes": [
   {
    "fuente": "El Vigía",
@@ -21,7 +21,7 @@
   {
    "fuente": "El Imparcial",
    "ok": true,
-   "notas": 11
+   "notas": 10
   },
   {
    "fuente": "Zeta Tijuana",
@@ -50,8 +50,8 @@
   },
   {
    "fuente": "El Portavoz",
-   "ok": true,
-   "notas": 12
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "fuente": "La Voz de la Frontera",
@@ -91,22 +91,22 @@
   {
    "fuente": "Google News: site:zonanorte.mx",
    "ok": true,
-   "notas": 3
+   "notas": 4
   },
   {
    "fuente": "Google News: site:nmas.com.mx/baja-california",
    "ok": true,
-   "notas": 62
+   "notas": 58
   },
   {
    "fuente": "Google News: site:milenio.com Ensenada",
    "ok": true,
-   "notas": 10
+   "notas": 11
   },
   {
    "fuente": "Google News: site:ensenada.net/noticias",
    "ok": true,
-   "notas": 44
+   "notas": 55
   },
   {
    "fuente": "Google News: site:ensenadahoy.com/noticias",
