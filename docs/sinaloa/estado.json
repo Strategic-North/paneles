@@ -1,22 +1,22 @@
 {
  "panel": "Sinaloa",
- "actualizado": "2026-12-04T15:57-06:00",
- "corte": "2026-12-04",
+ "actualizado": "2026-12-04T21:35-06:00",
+ "corte": "2026-12-05",
  "ventana": [
-  "2026-12-03T18:30-06:00",
-  "2026-12-04T18:30-06:00"
+  "2026-12-04T18:30-06:00",
+  "2026-12-05T18:30-06:00"
  ],
- "total": 542,
+ "total": 114,
  "fuentes": [
   {
    "fuente": "Noroeste",
    "ok": true,
-   "notas": 99
+   "notas": 100
   },
   {
    "fuente": "Noroeste",
    "ok": true,
-   "notas": 75
+   "notas": 73
   },
   {
    "fuente": "Noroeste",
@@ -31,7 +31,7 @@
   {
    "fuente": "Luz Noticias",
    "ok": true,
-   "notas": 535
+   "notas": 573
   },
   {
    "fuente": "Los Noticieristas",
@@ -96,7 +96,7 @@
   {
    "fuente": "Lado.mx",
    "ok": true,
-   "notas": 7
+   "notas": 15
   },
   {
    "fuente": "Noticiero Altavoz",
