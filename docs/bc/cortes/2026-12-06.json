@@ -1,5 +1,380 @@
 [
  {
+  "titulo": "The Band Perry se reestructura en 2025 tras salida de hermanos",
+  "liga": "https://elcongresista.mx/politica/nacional/the-band-perry-nueva-formacion-2025",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T04:44:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "The Band Perry se reinventa en 2025 con Kimberly y Johnny tras la salida de los hermanos Neil y Reid.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "54f697a5ea13fecc"
+ },
+ {
+  "titulo": "Tiago Forte deja su método \"segundo cerebro\" por el impacto de la IA",
+  "liga": "https://elcongresista.mx/politica/baja-california/tiago-forte-abandona-metodo-segundo-cerebro",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T04:43:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Tiago Forte abandona su método de \"segundo cerebro\" tras la influencia de la inteligencia artificial, destacando un nuevo enfoque en gestión del conocimiento.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "d9862ff50fd13b0a"
+ },
+ {
+  "titulo": "Viavélez, Asturias: puerto con historia y cultura literaria.",
+  "liga": "https://elcongresista.mx/cultura/viavelez-asturias-puerto-historia",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T04:42:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Viavélez, Asturias es un puerto que mezcla belleza natural con la rica historia de la escritora Corín Tellado.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "242a6c08b4451c06"
+ },
+ {
+  "titulo": "Advierten crisis en INE con movilizaciones en 45 ciudades del país",
+  "liga": "https://elcongresista.mx/justicia/ine-movilizaciones-45-ciudades",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T04:34:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Movilizaciones en 45 ciudades evidencian la crisis del INE, que enfrenta desconfianza y protestas en la antesala de los comicios de 2027.",
+  "temas": [
+   "Proceso electoral",
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "f1e98fc1da4ea839"
+ },
+ {
+  "titulo": "Recuerdan a Ernesto de la Cerda, médico y amigo, tras su fallecimiento",
+  "liga": "https://elcongresista.mx/salud/recuerdo-ernesto-de-la-cerda",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T04:27:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Ernesto de la Cerda, médico apreciado por su compromiso y amistad, falleció, dejando un impacto significativo en quienes lo conocieron.",
+  "temas": [
+   "Salud"
+  ],
+  "local": false,
+  "id": "aee2634a72e64d71"
+ },
+ {
+  "titulo": "Wingston González, Premio de Literaturas Indígenas por ‘Yágütaguarügü’",
+  "liga": "https://elcongresista.mx/cultura/wingston-gonzalez-premio-literaturas-indigenas",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T04:24:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Wingston González recibe el Premio de Literaturas Indígenas por su libro ‘Yágütaguarügü’ en la FIL Guadalajara.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "bf8da58fb7fe9638"
+ },
+ {
+  "titulo": "30 mil niños en México involucrados con actividades del crimen",
+  "liga": "https://elcongresista.mx/justicia/30-mil-ninos-involucrados-crimen",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T04:20:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Un informe revela que 30 mil niños en México están involucrados en el crimen organizado, lo que resalta graves problemas sociales y de derechos humanos.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "e403322491764553"
+ },
+ {
+  "titulo": "Guardia Nacional captura a 'El Chapo Isidro' en operativo conjunto",
+  "liga": "https://elcongresista.mx/justicia/guardia-nacional-captura-chapo-isidro",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T04:18:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "La Guardia Nacional detiene a 'El Chapo Isidro' en un operativo militar conjunto con la Sedena, marcando un avance significativo en la lucha contra el narcotráfico.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "a0c401bba076747f"
+ },
+ {
+  "titulo": "Inician huelga de hambre detenidos en centros migratorios de EE. UU.",
+  "liga": "https://elcongresista.mx/justicia/huelga-hambre-centros-migratorios-eeuu",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T04:13:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Detenidos en centros migratorios de EE. UU. inician huelga de hambre para denunciar condiciones inhumana.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "20aef15f4aeeda23"
+ },
+ {
+  "titulo": "Idoia Salazar advierte sobre riesgos de la inteligencia artificial",
+  "liga": "https://elcongresista.mx/tecnologia/idoa-salazar-carnet-puntos-ia",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T04:09:35-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Idoia Salazar propone un carnet por puntos para asegurar el manejo responsable de la inteligencia artificial y evitar riesgos asociados al uso inadecuado.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "8a896366de109490"
+ },
+ {
+  "titulo": "Accidentes en Sonora: dos conductores lesionados tras colisión",
+  "liga": "https://elcongresista.mx/politica/sonora/accidente-sonora-conductores-lesionados",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T03:40:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Un accidente en Ciudad Obregón, Sonora, dejó a dos conductores heridos, uno fue trasladado a un hospital.",
+  "temas": [
+   "Accidentes",
+   "Salud",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "c89333b71506bbf5"
+ },
+ {
+  "titulo": "Detienen a hombre con drogas en Nogales, Sonora",
+  "liga": "https://elcongresista.mx/seguridad/detienen-hombre-drogas-nogales-sonora",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T03:39:38-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "La PESP detuvo a un hombre en Nogales con 18 envoltorios de drogas. Continuarán los operativos en la región para combatir el narcotráfico.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "f7910a30acfa21b9"
+ },
+ {
+  "titulo": "Chiapas: 14 nadadores participan en Campeonato Regional en Mérida",
+  "liga": "https://elcongresista.mx/politica/chiapas/chiapas-campeonato-regional-natacion-merida",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T03:35:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "14 nadadores de Chiapas participan en el Campeonato Regional de Natación en Mérida, evaluando su preparación y buscando mejorar sus marcas.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "1e035526625d540b"
+ },
+ {
+  "titulo": "Baja California",
+  "liga": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jeHMzbnhVaWZGNTNLaFFDZ1dzRDNJRXVPTEh2LV9Hd1hLN2VGZU9OS2tFckRRTFY4VVBsUU1TaUdxS1Q3N2NQYXpxd2E5dVdwSkJmaFlMZjZSMGk0T2tBM003SVp2WVZtX3c?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-06T03:24:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Baja California N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "e832a165f8955635"
+ },
+ {
+  "titulo": "Miles marcharán en 50 ciudades para exigir autonomía del INE",
+  "liga": "https://elcongresista.mx/politica/nacional/miles-marcharan-50-ciudades-autonomia-ine",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T02:57:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Este domingo, miles de personas marcharán en 50 ciudades para exigir la autonomía del INE, en una jornada impulsada por más de 110 organizaciones.",
+  "temas": [
+   "Proceso electoral",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "aed2d8aea6ba067c"
+ },
+ {
+  "titulo": "Estudio muestra que 73.7% de alumnos en Jalisco no leen bien",
+  "liga": "https://elcongresista.mx/politica/jalisco/estudio-lectura-jalisco-2025",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T02:50:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Un estudio revela que 73.7% de los estudiantes de tercer grado en Jalisco no logra un desempeño adecuado en lectura.",
+  "temas": [
+   "Educación",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "47b0c53d4ecf2dd2"
+ },
+ {
+  "titulo": "Acusa padre que más de 20 policías asesinaron a su hijo en Tabasco",
+  "liga": "https://elcongresista.mx/politica/nacional/tabasco-padre-acusa-20-policias-asesinato-hijo",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T02:49:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Don Lucio Isidro Álvarez denuncia que más de 20 policías estuvieron involucrados en el asesinato de su hijo y ha recibido amenazas.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "ed98dc2eafdee676"
+ },
+ {
+  "titulo": "Ejidatarios de Ocampo exigen justicia tras fallo a su favor",
+  "liga": "https://elcongresista.mx/justicia/ejidatarios-ocampo-exigen-justicia-sentencia-minera",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T02:47:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Ejidatarios en Ocampo exigen cumplimiento de fallo sobre 2 mil hectáreas tras 14 años de litigio.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "d61ad73c1c3ca9b1"
+ },
+ {
+  "titulo": "Detienen a cuatro hombres en Hermosillo por portar armas prohibidas",
+  "liga": "https://elcongresista.mx/politica/sonora/detienen-a-cuatro-hombres-hermosillo-armas-prohibidas",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T02:33:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "La policía de Hermosillo detuvo a cuatro hombres por portar armas prohibidas en distintas colonias el pasado viernes.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "ac2d7e3d09d4996a"
+ },
+ {
+  "titulo": "Detienen a un joven de 16 años con 26 envoltorios de drogas en Sonora",
+  "liga": "https://elcongresista.mx/politica/sonora/detenido-menor-16-anos-nogales-sonora",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T02:32:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Un adolescente fue detenido en Nogales, Sonora, en posesión de 26 envoltorios de sustancias ilícitas durante un operativo de seguridad.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "39256d3c6f492a69"
+ },
+ {
+  "titulo": "Panamá espera un crecimiento económico del 4.2% para 2026, según BM",
+  "liga": "https://elcongresista.mx/politica/nacional/panama-crecimiento-economico-2026",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T02:27:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Panamá espera un crecimiento de 4.2% en 2026, superando el promedio de América Latina, según el Banco Mundial.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "8b149bcde6476091"
+ },
+ {
+  "titulo": "Expertos en Tijuana advierten que Europa limita la importación de vehículos híbridos mexicanos",
+  "liga": "https://www.uniradioinforma.com/sociedad/expertos-tijuana-advierten-europa-limita-importacion-vehiculos-hibridos-mexicanos-n917422",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-06T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "La Unión Europea establece un cupo de 34 mil 755 vehículos híbridos procedentes de México, lo que obligará a fabricantes a revisar sus programas de exportación.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "ba1c210e66cb2dc5"
+ },
+ {
+  "titulo": "Crece uso de Inteligencia Artificial entre católicos: 81% la usó",
+  "liga": "https://elcongresista.mx/politica/nacional/uso-inteligencia-artificial-catolicos",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T01:57:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Un 81% de los católicos ha utilizado Inteligencia Artificial en sus actividades pastorales, aunque piden más formación.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "d656ecaa26a58b1a"
+ },
+ {
+  "titulo": "Detienen a Michelle Núñez, edil de Valle de Bravo, por nexos con crimen organizado",
+  "liga": "https://elcongresista.mx/justicia/michelle-nunez-valle-bravo-detenida-nexos-crimen",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T01:52:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "Detienen a Michelle Núñez, alcaldesa de Valle de Bravo, por presuntos nexos con el crimen organizado a pesar de anunciar logros en seguridad.",
+  "temas": [
+   "Seguridad",
+   "Gobierno municipal"
+  ],
+  "local": false,
+  "id": "67742f6a3d33f4d6"
+ },
+ {
+  "titulo": "Presencia militar en Valle de Bravo tras detención de alcaldesa",
+  "liga": "https://elcongresista.mx/seguridad/vigilancia-militar-valle-bravo-alcaldesa",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T01:51:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "La vigilancia militar en Valle de Bravo se mantiene tras la detención de la alcaldesa, frente a preocupaciones de extorsión.",
+  "temas": [
+   "Seguridad",
+   "Gobierno municipal"
+  ],
+  "local": false,
+  "id": "a95d15c9eb03b931"
+ },
+ {
+  "titulo": "Cuatro policías en prisión por homicidio de estudiante en Tabasco",
+  "liga": "https://elcongresista.mx/politica/nacional/homicidio-estudiante-tabasco-policias-encarcelados",
+  "medio": "El Congresista",
+  "publicada": "2026-12-06T01:32:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "En Tabasco, cuatro policías fueron encarcelados por el homicidio de un estudiante, revelando un alarmante panorama de abuso en las fuerzas del orden.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "d375f228437de519"
+ },
+ {
   "titulo": "Autoriza el PAN \"explorar alianzas\" con varios partidos en elecciones 2027",
   "liga": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcVlJVGN2MHVxcDkzRVdfeVItYnVlN1k2ZTl1Q0NieUQyZWV6Zms3bXlCLVFQYVN0MVVfeDNXdUJCTWlKeGtlWER0TFZrNi01aUdqR0FrbzRIbzZYOHQxZXU3SjhMaGxZNjRTcWxzWTRqRUt6Rk5YQ1BBQ0JacnktblVyYml5MkIxaTZnSWpjb010UFFhYkR4ZVZ6Yi1rb3VDbHFBVUZrVHA4b24zXzQ3ZE9tWVE?oc=5",
   "medio": "AFN",
@@ -290,6 +665,20 @@
   ],
   "local": true,
   "id": "0f5a371b3180e971"
+ },
+ {
+  "titulo": "“Nos encaminamos bien para playoffs”: Valente Bellozo",
+  "liga": "https://oem.com.mx/lavozdelafrontera/deportes/nos-encaminamos-bien-para-playoffs-valente-bellozo-33467176",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-05T22:23:26-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-06T04:49:46-06:00",
+  "resumen": "El lanzador mexicalense afirmó que el equipo emplumado está tomando forma rumbo a la etapa definitiva de la LMP 2026-2027",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "ac3fc7b3a325a3de"
  },
  {
   "titulo": "Al lado del muro en Tijuana, celebran una posada para los migrantes",
