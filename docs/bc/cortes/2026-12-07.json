@@ -1,5 +1,381 @@
 [
  {
+  "titulo": "El dólar se cotiza en 19.77 pesos en México el 7 de diciembre",
+  "liga": "https://elcongresista.mx/finanzas/dolar-19-77-pesos-mexico-7-diciembre",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T04:16:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "El dólar en México se cotiza a 19.77 pesos este 7 de diciembre, continuando con una leve recuperación.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "65bce95d65a3c21d"
+ },
+ {
+  "titulo": "Miles marchan en CDMX pidiendo la defensa del INE en gran protesta",
+  "liga": "https://elcongresista.mx/justicia/miles-marchan-defensa-INE",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T04:08:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Miles de ciudadanos se manifiestan en CDMX en defensa del INE y demandan su autonomía y renovación.",
+  "temas": [
+   "Proceso electoral",
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "11320aa940380a21"
+ },
+ {
+  "titulo": "Protestan en 22 estados de México a favor de la autonomía del INE",
+  "liga": "https://elcongresista.mx/politica/nacional/protestas-autonomia-ine-22-estados",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T04:04:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Cientos de ciudadanos se manifestaron en 22 estados de México en defensa de la autonomía del INE y la democracia.",
+  "temas": [
+   "Proceso electoral",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "ac858e067400f095"
+ },
+ {
+  "titulo": "Sheinbaum critica decisiones electorales detrás de puertas cerradas",
+  "liga": "https://elcongresista.mx/morelos/sheinbaum-critica-decisiones-ine-cuautla",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T04:02:25-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Claudia Sheinbaum defiende la democracia en Cuautla y critica el papel del INE en un acto público contra decisiones de élites.",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "bc3fa85176748366"
+ },
+ {
+  "titulo": "Refuerzan seguridad en Valle de Bravo tras captura de exalcaldesa",
+  "liga": "https://elcongresista.mx/estado-de-mexico/seguridad-valle-bravo-detenidos-exalcaldesa",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T03:43:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Refuerzan seguridad en Valle de Bravo tras la detención de la exalcaldesa Michelle Núñez por extorsión agravada.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "fbef5648236cf099"
+ },
+ {
+  "titulo": "Movimiento Ciudadano registrará aspirantes a alcaldías en Jalisco",
+  "liga": "https://elcongresista.mx/politica/jalisco/registro-aspirantes-mc-jalisco",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T03:41:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Movimiento Ciudadano registrará aspirantes a alcaldías y diputaciones locales en Jalisco los días 9 y 10 de diciembre.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "480dd8ce5bf63b2b"
+ },
+ {
+  "titulo": "Xochitepec acogerá el STS Forum y el InnovaFest el 10 de diciembre",
+  "liga": "https://elcongresista.mx/ciencia/sts-forum-innova-fest-morelos",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T03:37:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "El 10 de diciembre, Xochitepec albergará el STS Forum y el InnovaFest, con 4 mil asistentes para impulsar la innovación en Morelos.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "98f182e9af1925fe"
+ },
+ {
+  "titulo": "Detienen a ex director de Policía de Mexicali por segunda vez",
+  "liga": "https://elcongresista.mx/politica/baja-california/detienen-exdirector-policia-mexicali",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T03:34:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Pedro Mendivil, ex director de Policía Municipal de Mexicali, es detenido por segunda vez en un caso de desaparición forzada.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "912f8d571cac562d"
+ },
+ {
+  "titulo": "Inicia ruta navideña en El Florido, ofrece souvenirs a familias en Ensenada",
+  "liga": "https://elcongresista.mx/politica/baja-california/ruta-navidena-el-florido-maneadero-ensenada",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T03:33:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "El Florido en Maneadero lanza su ruta navideña hasta el 6 de enero con sorpresas y actividades para las familias de Ensenada.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "13b16d9c555ad77b"
+ },
+ {
+  "titulo": "El Florido en Maneadero inicia su ruta navideña con atractivas sorpresas para familias, hasta el 6 de enero.",
+  "liga": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVE5ZGQtNTE3eUY0ZFprVGFtbkV2d0xLbHBqcFd5VWFfRjM3NktaRXd0c0s4Qk5ZQ0l1c2dMbUNJdHF4ZTc3M3lPSjR0QmZoN2JxOTc5dlRfQjI3RW1ybXRRV2hvMHg1S3U3S2dqNzk3ZWlWaDlXNDJRM2k1VnNsNmFHZTJGMHNXRFlaWGZGYjZzbXhzaWxQcA?oc=5",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T03:33:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "El Florido en Maneadero inicia su ruta navideña con atractivas sorpresas para familias, hasta el 6 de enero. El Congresista",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "01b3673164f152ad"
+ },
+ {
+  "titulo": "Eduardo Ramírez destaca logros en su segundo informe en Chiapas",
+  "liga": "https://elcongresista.mx/politica/chiapas/eduardo-ramirez-segundo-informe-chiapas",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T03:28:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Eduardo Ramírez presenta su segundo informe en Chiapas, destacando logros sociales y un fuerte mensaje contra la corrupción.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "619cf31fe0a66068"
+ },
+ {
+  "titulo": "Detienen a cuatro alcaldes mexiquenses por extorsión y secuestro",
+  "liga": "https://elcongresista.mx/justicia/detencion-alcaldes-estado-de-mexico",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T03:25:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Cuatro alcaldes del Estado de México fueron detenidos por extorsión y secuestro en una operación que reabre el debate sobre la responsabilidad política.",
+  "temas": [
+   "Seguridad",
+   "Gobierno municipal"
+  ],
+  "local": false,
+  "id": "2828c09281bed5b4"
+ },
+ {
+  "titulo": "Carolina Herrera promueve empoderamiento femenino y deporte en Talca",
+  "liga": "https://elcongresista.mx/sociedad/carolina-herrera-empoderamiento-mujeres-deporte-talca",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T03:23:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Carolina Herrera trabaja en Talca para empoderar a mujeres y fomentar el deporte, especialmente el fútbol, entre las jóvenes.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "b1d662ab9c7e6319"
+ },
+ {
+  "titulo": "Musika Berria: lanzan plataforma para disfrutar la música en euskera",
+  "liga": "https://elcongresista.mx/politica/nacional/musika-berria-nueva-plataforma-musical",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T03:20:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Musika Berria lanza su plataforma que incluye streaming y catálogos de importantes bandas vascas, como Negu Gorriak.",
+  "temas": [
+   "Deportes y espectáculos",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "13c6d1450e3b1528"
+ },
+ {
+  "titulo": "Verónica Delgadillo lidera preferencias con 30.6% en Guadalajara",
+  "liga": "https://elcongresista.mx/politica/jalisco/veronica-delgadillo-preferencias-guadalajara",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T03:17:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Verónica Delgadillo lidera encuestas en Guadalajara con 30.6% de apoyo para su reelección en 2027.",
+  "temas": [
+   "Proceso electoral",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "1b33f0cf14c95a87"
+ },
+ {
+  "titulo": "Revelan que el cuerpo del Pirata de Culiacán estuvo en la morgue",
+  "liga": "https://elcongresista.mx/politica/jalisco/cuerpo-pirata-culiacan-morgue-falta-pago",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T02:45:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "El cuerpo del Pirata de Culiacán permaneció en la morgue por falta de pago, revelan detalles sobre su situación familiar y contexto.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "e0e8cc0e0f7bf691"
+ },
+ {
+  "titulo": "Abogados fiscalistas de Tijuana recomiendan evitar pagos en efectivo de tarjetas de crédito",
+  "liga": "https://www.uniradioinforma.com/sociedad/abogados-fiscalistas-tijuana-recomiendan-evitar-pagos-efectivo-tarjetas-credito-n917729",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-07T02:45:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Los pagos en efectivo que no guardan correspondencia con los ingresos declarados pueden generar alertas para la autoridad fiscal.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "402930c358c869f6"
+ },
+ {
+  "titulo": "Abusos de poder en la Iglesia afectan a fieles y comunidades.",
+  "liga": "https://elcongresista.mx/politica/nacional/abusos-poder-iglesia",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T02:41:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Un reportaje revela cómo los abusos de poder en la Iglesia afectan la fe y la autonomía de los fieles.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "289e64d972679a12"
+ },
+ {
+  "titulo": "Exfuncionarios cabildean cambios a reforma de seguros en México",
+  "liga": "https://elcongresista.mx/finanzas/exfuncionarios-hacienda-cabildeo-reforma-seguros",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T02:36:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Exfuncionarios de Hacienda cabildean cambios a reforma de seguros, generando preocupación por conflictos de interés en México.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "ad33b196535369b5"
+ },
+ {
+  "titulo": "Detienen nuevamente al exdirector de la policía de Mexicali",
+  "liga": "https://jornadabc.com.mx/principales/detienen-nuevamente-al-exdirector-de-la-policia-de-mexicali/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-07T02:34:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "El exdirector de la policía de Mexicali fue detenido nuevamente por la Fiscalía General del estado por ultraje a la autoridad La entrada Detienen nuevamente al exdirector de la policía de Mexicali se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "2f216b483f9761aa"
+ },
+ {
+  "titulo": "Vacuna Patria: 550 mdp gastados y sigue sin aplicarse",
+  "liga": "https://elcongresista.mx/salud/vacuna-patria-sin-aplicacion-550-mdp",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T02:33:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "La vacuna Patria, con una inversión de 550 mdp, no se ha aplicado en México tras su autorización.",
+  "temas": [
+   "Salud",
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "7699b4b01b0c55ed"
+ },
+ {
+  "titulo": "Román Tarango se retira a favor de Samuel Herrera en Morena Guadalupe",
+  "liga": "https://elcongresista.mx/politica/zacatecas/román-tarango-samuel-herrera-morena-guadalupe",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T02:20:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Román Tarango declina a favor de Samuel Herrera en Morena Puebla, buscando unidad entre aspirantes para elección de 2027.",
+  "temas": [
+   "Política y partidos",
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "67fe06a36f373af4"
+ },
+ {
+  "titulo": "Aumento de impuestos se perfila ante carga de deuda pública en México",
+  "liga": "https://elcongresista.mx/politica/nacional/aumento-impuestos-deuda-publica",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T02:15:50-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Analistas prevén medidas fiscales en México debido a la creciente carga de deuda pública y su impacto en la economía.",
+  "temas": [
+   "Gobierno del estado",
+   "Economía y empleo",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "c1953812ff67d6a2"
+ },
+ {
+  "titulo": "Lamentan en Baja California fallecimiento de Gustavo Astiazarán Rosas",
+  "liga": "https://elcongresista.mx/politica/baja-california/lamentan-fallecimiento-gustavo-astiazaran-rosas",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T02:09:15-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Lamentan el fallecimiento de Gustavo Astiazarán Rosas, empresario y fundador de Grupo Uniradio, en Baja California.",
+  "temas": [
+   "Economía y empleo",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "8b08a0fa0a56011a"
+ },
+ {
+  "titulo": "Ex jefe de Policía de Mexicali se dice perseguido político",
+  "liga": "https://elcongresista.mx/politica/baja-california/ex-policia-mexicali-perseguido-politico",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T02:07:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Pedro Ariel Mendivil, ex director de Policía de Mexicali, se declara perseguido político tras ser detenido y denuncia fabricación de pruebas.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "80003e7b2bbf2692"
+ },
+ {
+  "titulo": "PAN reserva candidatura a mujer en Baja California para 2027",
+  "liga": "https://elcongresista.mx/politica/baja-california/pan-candidatura-mujer-baja-california",
+  "medio": "El Congresista",
+  "publicada": "2026-12-07T02:06:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "El PAN confirma que la candidatura a la gubernatura de Baja California será exclusivamente femenina en 2027, abriendo el camino a Margarita Flores Guízar.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "811b956f160f1a0f"
+ },
+ {
   "titulo": "Ejército de EE.UU. ejecuta a Nidal Hasan por tiroteo de Fort Hood",
   "liga": "https://elcongresista.mx/justicia/ejecucion-nidal-hasan-fort-hood",
   "medio": "El Congresista",
@@ -12,6 +388,790 @@
   ],
   "local": false,
   "id": "fc3a60fccdac1036"
+ },
+ {
+  "titulo": "Sigue agenda del Ceart en esta semana",
+  "liga": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR3lfNlVWRTJWQ0JVS1R4Y0xyMGRrQklZWUQ0bUp1c3RWVVlJQS1GcUUxZ3RLR0p6N1pFSUhwTXRZYTZWb2ZuYS1LVHFtQ3hwZzB1aUN2blR3VUIwdWt5ZHVtY2E0ZWJKdnlNSjBJeEhKNUpPaWZYSWhQVzFzUzFsRVZFUzZrRkFxVFFHSHp0Y1FKRE1QSEE?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Sigue agenda del Ceart en esta semana El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "560f61d77dd06d1d"
+ },
+ {
+  "titulo": "Invitan a posada atlética comunitaria",
+  "liga": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWTBTX3laQkpDaUIyX2VKMndtMHhsaFZLZkNpY2V1N1JDNllaNDlMR1A3c2ZLMVcwVUhhbDUyMWVUdjU1cXZaZG9YZ21uN0xGY3ZNZjQtWTNnUENuY2p5alJDSTNuRklra2RydUp1U1dVWXlQVXJhQlppSnJTVE95MldjMFRRUEpWalNHZzdlNjFHUW8ydXc?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Invitan a posada atlética comunitaria El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "30fb3046ca9e6e2e"
+ },
+ {
+  "titulo": "Colapsa en la ciudad recolección de basura",
+  "liga": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbldrUXdncmZCX3NUcWpmdTduUVdLU0trZWlOQ3dXT3BXUlNlMG5iamFiY2dQWHpmQVQ5REZKaXlmZnBKSWVmZkEwQ2lSRDZ6VXk0dDMzY3JxRFd0LVB3WG1XdUNzRGY1ZXd4enpacnJ4MDRON1lIa1ZtbmxVQWtyOEtDV2Ftc3VYeVF5SUFmRWEyeFJZZVJwV3MzMkk?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Colapsa en la ciudad recolección de basura El Vigía",
+  "temas": [
+   "Servicios públicos"
+  ],
+  "local": false,
+  "id": "5afc2d2b80516456"
+ },
+ {
+  "titulo": "Participa club de lucha en encuentro deportivo",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUzl3NFZ0V1Mxb2IwbENCX1k4Zmc2LTk3dUZLRHgwX3hidE8wOU53ZFV0Nm95ZmdJcGZvR2VtOXZKMUxtTXNTUWROVEtpNTVqaFdwMTM4SzA2T1VfUmEtaHBIbkh5a2xNaTZ0SElvVmxHT05ZWmVrdGVWd3RvSWlEbllhd2pSMEM5WkhHTzBmUzhvdlJTQVpNUVp5cjA1dHdJQ3cw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Participa club de lucha en encuentro deportivo El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "721a5067488d45d3"
+ },
+ {
+  "titulo": "MARCHAN POR UN INE AUTÓNOMO",
+  "liga": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSTRoSlFQRjZRUXZWVnVBT3JudkxKVVRQVTVsSzVZNV9qS1pNVTNYT3ktZ09GdjNzRGlOSEJDQmZuZzVWa21rMHdPN21xMTJ1WmFvVGlEZHRrWUFwdTRYLWV5WEk4amdvZWJLcjB4N0dmYXUtcmlKMXd6bWtwUE55ZE9xRmVpMjdY?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "MARCHAN POR UN INE AUTÓNOMO El Vigía",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "17f138954b973290"
+ },
+ {
+  "titulo": "Tercera victoria para los Socios en Torneo Máster",
+  "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONGFRelJ5N0VYeDg2TU1OQW84LXpyLUNhSElRRDJtTTY3d3RrNDdqVUJFTDZfbk9yaHZOU2lLTmNNMm53Rmk1VGk1MzN1blYxaWdYZ3FoUkNMamVWY2lCU1VJMEdhdzRjUmE5ZzhWRUV3a0pYaHdBM21PUGVySktsQklFbHZZSElCbVVGWlBiY055MEZ3cE5qeFhidGNUdnE1Q1J5QzZHdw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Tercera victoria para los Socios en Torneo Máster El Vigía",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "e48ceb5db3e5e5c9"
+ },
+ {
+  "titulo": "Avanza Leviatán Blanco a la final",
+  "liga": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYzF2aHE5VkZGSVBzVXhtSHRUZmYwRXVScW5CR0Z5a0FtamtGem41UGstU29wU0RFVEZPcmk1cGtUT0J0WFlkMkFob3ljOGxLVUNvR2ExdFFnRWd6d3hnMEIzdzU2NkJfcmJrRW9NWlRzYWVaUjdHYy05NEMyeGJLZVdQNm1vOEFNaWs2d2pOQndKQQ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Avanza Leviatán Blanco a la final El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "bf824bf53c3ae064"
+ },
+ {
+  "titulo": "Echa Cruz Azul a Toluca y va por el bicampeonato",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1RMUnoxUEpuMXhjSTkwVnktd19ycFBQTkNxbVhDdFQxZEFrM3FKT2Fvd3Zpc01iLWxtMzdFRUZvdGljX3JPOWQ3VVNfS19rWl9yYnFYcWE3Ymh6RWg3Xzd0UmZSbDhIVW5tbHB0RUNpNkdDTDZsS2VZcGZDOFU2QmljUU5UNmpnSzR0VDNheDgzMlNNeGFMN2ZlanU2UXZhUEJQVGdR?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Echa Cruz Azul a Toluca y va por el bicampeonato El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "16aafabb240cc837"
+ },
+ {
+  "titulo": "Leviatán Blanco conquista el campeonato U12 Femenil",
+  "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzFFRUZQUDRCejJKclRCczBzMkR1Y0pfS25zOEF2ODVuY0R2Y01FZXZFNGV4REZJMlZURFY3cDZfb2N6SEF5c0ZLbXNDeWR3NEZVZlhqMy1YVlJocWNpeVk0cHNLVmhKLWZ3WURsbTFfQU9uZU9FanZsSkw0TkpzWUNLVHgzY2xkRGFNVkgwdFpWVzFFYzhZVklpNUh3TjQzdWVieldRR2ZIdw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Leviatán Blanco conquista el campeonato U12 Femenil El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "302ad3b1801a1950"
+ },
+ {
+  "titulo": "Aseguran arsenal y equipo táctico",
+  "liga": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3ZxVTY3Z1ZzTUsyV3NLcDNsTXZ0cXJjSUdHczlIX3MteC1PeVVjOEdQNW5JUGlFcmozZ19ubW5MR0Fnc0J4SXcwZzkzNWoyRnpRWkF2d01SMkZybEdDc0VoS09ZRHI5LUtSN0Z6ZGdQQzJid0I0VldJX290TWpic3ZZejJMNFFzLW0wa0JQZ08xZw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Aseguran arsenal y equipo táctico El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "4bf17a820569949a"
+ },
+ {
+  "titulo": "Alistan octava jornada de futbol",
+  "liga": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNalgxalR2VmdmYm9XNWFTNE1nUnZXOW00cGUzcm9PNXpQMlluMkVQUUx1Z3ZRNkVtSkIwbkZvdXlCeWRWME5ESm5pSlZKTzNLV2s3Sm5vTnBGNGVMZElsbjNxYnJQQ0hCQnBMOFczQ0E4R2ZfMW5STWxWam9IUmdERl85VUZORDZZbU9uMldJYU8?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Alistan octava jornada de futbol El Vigía",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "96dcb5c43111bea6"
+ },
+ {
+  "titulo": "Desayuno con misión y compromiso",
+  "liga": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb2E3bFJhcmczX1dlckctUHlmMmNqWTVLRVlFLUV6LUJYUlpmYjRkZk9DZUoySExadjctVkExMklqMmF1UGRUaVVoUHJjZU5wdm9Vby1Sd3gyY3hyNUFmNGtNRFFVRlFZRWdtb3VRVlpDZ0hFYkduTmhVLVFRZmJVMUJiR2pUMk9YdUNz?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Desayuno con misión y compromiso El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "36af168dfe7d2fd6"
+ },
+ {
+  "titulo": "Alistan duelos en La Cali JORGE PERZABAL/EL VALLE",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbWt2Qy1tOHN2emd2ZGp6aGxRUTNnMVBfMDVlRlF4OUVTTE9qSVJLeXlTRXZ6MUVLS09iUFhTR2R0MHRNUjhPYTFEeUtJZzlxM1U0WFVUSTdfcFNzZnhNcFB0NGlxbTNtNEMydzFuUGREXzR0aXNKbm5jT3lsUFhxTHJycDF3eVlfc0ZvTHZoQUx3UHVUc2gzcEpwMTloZU1Qb3NkTkVB?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Alistan duelos en La Cali JORGE PERZABAL/EL VALLE El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "55f5625f6ea8c423"
+ },
+ {
+  "titulo": "Suman tres robos violentos en una semana",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3lpSEhQSWVkNkhiZDZLNjJBVGt4X3FCV204RkFlcjNSMkdtSjVtdl9YUnR5dXdEZVIyWWN0NUkydWdtZmpudnNRanBxX3Vlbk9KcFBxOXBhc203OUN4RTBfLVllUmI5dHJLWlptSmoxWGV2em9nT2Ita3NJM0lTMWxKMWY0MXBueVFKa1ZLTk01ZndGNF9TUkw4OA?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Suman tres robos violentos en una semana El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "a18d6cc180b34c11"
+ },
+ {
+  "titulo": "Realizan segunda edición del medio maratón SQ",
+  "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1d1NXlvT0JWSEtIYkE5MHVsdkZzbVFkODNrWThPbkxhMDl6a1ptTkpKMnczbDZIRE04S1JGQ3B5M3ZZRG9rYmRNanpUU29PZGdNTk1KV01lTlJPcTNEa3hyQ1ExMWJLOUdlUDN1eU10RDRBYjNDRjVLeTZPVWdOdDlkVU10M1FjS3F0X052QUJSR2FISEVrV1h4ZnV3czNJSWc?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Realizan segunda edición del medio maratón SQ El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "8bb4a64ac68dcdd3"
+ },
+ {
+  "titulo": "Sufren dos mujeres agresion de exparejas",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlYwR3B3TmduS2YtM1FuRzVMSVpIOFkzenRGY3RvendCTGxnOFlBS1lDMThfcTJmVDJTaDNYRk9SUEpfS3h2d3hiclFmRkEtMEZWNmRNUXp4X2R3VFVtRkJZUHlJMDAzRGFIQnZKM0pIWWd0ZC11dEhPSHB6T2RFU2o2c3l5MERwWTltbktiWkw0VUNEUTBpUjFMTQ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Sufren dos mujeres agresion de exparejas El Vigía",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "d6717010e30ded87"
+ },
+ {
+  "titulo": "Yankees es tetracampeón en la Industrial Comercial",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcVU0UkVpYnBfU193RW5vYUNyUFRVZWdUWjZmcmxCbm02OTFBNmpBWWdUREJJeXl5dS1LVWFqZVQ4OFF6Z0VDSTg1Rml2aml4Qy1SbzJTeHFmXy16Z0J2THN4bEJ6cWFxdnA5WmxaWVlfaG9tbUdZeVl6bFRHX19YRmVwMjFod093YVAyVGtVbWhMeDVsU0hrQTF5eGk4NlRjNU1vNENoRFM?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Yankees es tetracampeón en la Industrial Comercial El Vigía",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "e372afd369626b30"
+ },
+ {
+  "titulo": "Tendrá “4 Patas” otro bazar animal",
+  "liga": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1FoUFdOZ1hfNUNxemhGejBvcDE5QUR3dk4yVWY4LWlRRzVqNmlWenpmTERtdDlZbDltNFNYeDhTazRmR09oSWJFZDQzWGQ5aHpneUtZVGd5YnRxdkpZOVpOR1kwU0ZvQUU3UVJTSHhPTjdqMXhSckpQNVp2Z2JKdlB5dUdQX1I0OTRZTGZHNA?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Tendrá “4 Patas” otro bazar animal El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "27d39e8f05bdfc97"
+ },
+ {
+  "titulo": "Capturan a “El Kooky Monster” por presuntos nexos criminales",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR0hJb3NOWWJYSzBVM0tiUTlkeVd0YURqRjBoOVlfSGhxUFhKT1dxM19uQzNWWkRrckZ0ZXVNLWVHalBtUXVkSlRFckpySXhWeE5mcHU0VjdpcHRCMElYc1I5VWpUbEo0YXFzeWxzUXBmX21nV0JlZmxaTDVvWlVxUmUzZmxpUVpHUGx1X1BRZ0JvZmVRS2hWbUlCZ0Z2dVJlcGdRRlJZWVlvcmMx?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Capturan a “El Kooky Monster” por presuntos nexos criminales El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "6b21bcf13af601db"
+ },
+ {
+  "titulo": "Rugen Leones en la final de U14 Varonil",
+  "liga": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDdrWTlPaWxXNFhHOWZXX3k0UHd1N2dobndtR2V0cl8wY01lZXV3Uko0Y3h6OHZBQVg1VkNjMWZERG02ZHQxcUlYQmd4RktFQXhFdm0xeXdjRmFZUFZPczdVeHRHUnNkODVYOVNCVTBlZ0o1cHJRQTcyY1Fzb0JCNExxVzZyNnNKYmpyVnJpenRoV3FjUzEwWmt3?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Rugen Leones en la final de U14 Varonil El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "e9f2aa3d6ca19374"
+ },
+ {
+  "titulo": "Olvida Cespe franja abierta en la Hidalgo",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWFHampUNGY2R1NieXZwcy1SeWFXUUdQUS03amprZlJmRDV3bEUtS3JERkdtVEVoMDVmWjZIYm5jaW9Bc2I5YmJKUXhrSUh0NkxqSWE1OWN0NUN6b0d5Q0RJQUJkbmt1c2drdXlrcWZiOHgxaVJoVnJ3U1dCRWtKVVR6ZG82dmxnWUo2VjZ6V0hNWEtXTkFDOFl5SQ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Olvida Cespe franja abierta en la Hidalgo El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "fba300ce65643e04"
+ },
+ {
+  "titulo": "Sin avanzar iniciativa de Comisión Ciudadana del Agua del CCBC",
+  "liga": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORWJ5UC1ZMDBrR0lOdUtYLTc1RXpmRFFLNnV1WnY1SUhWWDAweUxhcmY3X3NCOHVpOFJXODVhVllhVllHVlU1dUx5b3RSOUlveko5LUU1dUw0eE1BaVRJU2VxaG1hNjB2aUhWSDlCcU5BdmlleUppV2tNeFVvODlQWFZCOV9XQzZ1QzZpM2FJMElNUnEyMG1GV3dNZ1pfRmdFekdHbmhIZ1BmUmFUWldoRjlDSzgwa2s?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Sin avanzar iniciativa de Comisión Ciudadana del Agua del CCBC El Vigía",
+  "temas": [
+   "Agua"
+  ],
+  "local": false,
+  "id": "0f7cab3c2e8e6902"
+ },
+ {
+  "titulo": "Roban 100 mil pesos en equipo electrónico",
+  "liga": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWEs4SzBzZWV3c1Q1MnJOblNqcmRGQ3NwUDgtR05TMlFaRWRJTGZ1RFMzYWhsVUk1VkxSWDhMWjl1Vng3dlUyV2NOSEVWaFVFNF9qNTBnLXBfLTQwRGRBQ24zd3V1bkFuMnAzX2xBTXhQWG5GUlRia2ZGVGoyYVBWWFM5anBVYm5IcDV3Uk1FNXBTZ3FBOVE?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Roban 100 mil pesos en equipo electrónico El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "2157afa3e62ba4e5"
+ },
+ {
+  "titulo": "Advierten riesgos por automedicación",
+  "liga": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWJrSWhRWlNTNlk2Ym5ZUjB4SUFfNEJfanBYZmVXYmg0T3lBb0w0b2F5RkZGUDJ0NTNZWG8xbDlZbjc5d19nYlV1MW9Ob2wyaFlUUE1VeDQ0TTlQZ3hSaFluS2hQejFqanpzU3FDX3Y4Vk55NmlLU3RxdVpabGp4TlVOby1zM3J5aWkyNHc5SzUzdHkz?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Advierten riesgos por automedicación El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "aadd931f6bfa9cba"
+ },
+ {
+  "titulo": "Potenciales a egresar de UABC",
+  "liga": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcFRPQlJha2RuVTUwR01HeC1oWXRRbWJwS1pSWWpOdkF2dV9QT2FJYnlNRS14RXUyRVVOVnZYM0xxOW4zS1Q2eGotWFA1WlJnc2lsMEVGa3JUZFJPWHZWNndMNDMtZm9TclFLVWVEbjh1bmhpZDNqT0tkWUN6ZjFKYmRCWmZHcGs?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Potenciales a egresar de UABC El Vigía",
+  "temas": [
+   "Educación"
+  ],
+  "local": false,
+  "id": "5e92664d7a494f85"
+ },
+ {
+  "titulo": "Se empata serie final en la Liga Empresarial",
+  "liga": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSWlMV01JVWw4dUhpb3lQTHRUeUxXa25YdjY4TkVPNVo3dktaUDhxNWlySDBRQjg1NEdBUW9GUkNwTnJTVnBKN1c0a1pEQS03bjc3WFhyaWtKQm5MM2NjRHdmcnp5TEZqUkVUenZOcHc4Y1lqZHg4MTRvbUJHbTBTQUdlQS00SldnQ3BsYkh4ZUo0b2FvQWp6RVR0eW84ZVJf?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Se empata serie final en la Liga Empresarial El Vigía",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "90d94093587231f1"
+ },
+ {
+  "titulo": "Chivas elimina a Rayados y va a Final del Apertura",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnVJc3pneTFna0hHSFZLYkgzNFN5V2VOX3NXRGJuYjVLOHkyNkVteHJfSXQwUFAxakdlYXZvNFlpcjdBRTFBaWlCU1pPQ1MzdElWVVVVS2xNQ3FWVThRcGZIZ0FlWU81a2VrdnFRdGhyT1hvanZlaWY0aFh2WXlYZGJkb3JxSENoXzhWUXhxSWdCVEZSUUJiUnN0d0VUME1HMVg0cEVoSTU?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Chivas elimina a Rayados y va a Final del Apertura El Vigía",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "8d14ad22f6af5647"
+ },
+ {
+  "titulo": "Reconoce Cicese a 152 graduados de posgrados",
+  "liga": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOajdpSzJRUWtxb3FmMWZQUEZXWUZ5Q3BIdHBaRVJwZnFpYXB6cDRQMWRtdGoxZTA5WE9taHBIQXZpVFI0NXI5ZDlON3c0eTYyNjNtaFozeEtsYkVPQTZjNmY1M2thb2dfWFhyZXRZZVlzQnc1cDdTMjM2eFc3UzhYN21xa3ZfM2FSYmc1dFVHRXBYNzlaNVc2MVNyNndLZ1U?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Reconoce Cicese a 152 graduados de posgrados El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "878053e58ad39441"
+ },
+ {
+  "titulo": "Reúne carrera de El Vigía apoyo para Casa Gabriel",
+  "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDloWTJmMURzS2ZQRGROMVR6YlRST0p0MENmTDdQZFV2NkctdWltTWN0RjltY1dVZFBfRDhBVnNZbVhfclBJblprRjd2dFh1bDk4RW5oQndkLTI4Q0liMXlzVUx4R056WFN5Y0dlSGpwb1I0LW5tRFdsejRMOEJXYURCS2w2aVJoQW5zVG9vRXNWemlRcEIwV2c5M3VpVlpIdEtleEh2UQ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Reúne carrera de El Vigía apoyo para Casa Gabriel El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "d8c9a0898d189cb8"
+ },
+ {
+  "titulo": "Organización cívica para acuerpar proceso electoral",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkVSaG93LUhTbUI2My1TeF95b3l1aUF6WUJCb0xzNzVZMXVVWjJiVlRlT0xWS2dtZVM0LTFNcm9CRGxzOXZpdTV0Z3B1NGdhTFpzdnlsZGlXQ3RFLU1PeHFFZ3c0d3pDVXZOSUdlNmFIRTg2REZrS1A3Z2l1Yjk2cXFOa0w5NUZRVGtocFZSc1oxUVJnbjRVeGY3bGYtMHZKMWxCbzNZMzM?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Organización cívica para acuerpar proceso electoral El Vigía",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "eb3c99020b039cef"
+ },
+ {
+  "titulo": "Acarician 49ers Playoffs con Purdy ante Gigantes",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMjVQLWd6VWlEUFdXc0psc0UyVkdXSG1jQWI2QnRPZWVfSl9CaFBYcTdHbUVGVG82TU0ydF9IVWd6TVBBUThza296b3ZJSTUtamJ4Uy1waG5qTkJyb0hfeFY2bUNVcVJhQ2pJWGFSdlBacDhyQ3BFRWlpcE1WaTBXSUZqelJHOFBnUmdDY2V6TlNlMzhOWGF2VzZEZHI2T09IWlBVelhn?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Acarician 49ers Playoffs con Purdy ante Gigantes El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "e161c973e0c098bf"
+ },
+ {
+  "titulo": "Recibe Adriana Paz Coral de Honor en Festival de La Habana",
+  "liga": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3dFaFRyNGEyb3ZUMnRYQUJsTGFOc2d2MmlwRV9uWTdERkZ3ZjNJVXFFWEctYy1WdzdiUVlVRldJWTZkYzVoMXVfcmVuZmoyMURXeXJlSkYtc2NIOEhwS0NpTjNwbHZCQmhVUFB2elhQQ3ZpSmg3TzA0cWp4MXJINURLMk1kYTZ5bU54eW5hajZmdGRIWEtQajFtZ3MxQnJjUjNZQnktV1FKY3NfUDdlQkUxWWdzQmZo?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Recibe Adriana Paz Coral de Honor en Festival de La Habana El Vigía",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "0237937d6d759331"
+ },
+ {
+  "titulo": "Reportan ocho muertos tras balacera en Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUFJWM1h0RWx3ZTRsVmliU3drVGpYV2xrYTFNWncxb0JRelUxTzBRSVVPQXNfM2pMZUlMdXdtTTRSaDN4Y0twZXVEdFlRLURiNGRVOFNVWUJOR1hqQUN6ZU42VWNONUZMUzZDZXBQNVlSOUxQdUtmV2lCX0s2bnIyV0luNG8tSjFKT0NMYmxRWE1iMjNha0UxNkdEUG1KSnEyU2k0?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Reportan ocho muertos tras balacera en Sinaloa El Vigía",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "df73c7843595f750"
+ },
+ {
+  "titulo": "Liberan a directivo de Tim Hortons México",
+  "liga": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZDF4WW9LZzFFc1VSRHhOSGN1a0Y2VzFxdjJOVkNJLVhnbkxwLUpROFh3N3VNLUxfXzdLbUczeXF1ekpOeWd5NkVoZ1ZERDZOU1lGWWtsRFNrWDhveTJOSHhhMnFlaHk4YWlpRVgyMEFIMmdRNVE2bGpnWENyR2hZaTlCelZXdS1lQTEtSHUydzJ1VFZ2VU9WcWY5NDk?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Liberan a directivo de Tim Hortons México El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c72abd8a4696945d"
+ },
+ {
+  "titulo": "Acusan a Fidue",
+  "liga": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tWTZ4NmhRSVgtbGs3M3V5cXFEbnJpdldCb3ZXX3Q4azFGMDd5d1NMS1AtOGZiMEhtd3VLWXN4OXcwbF94WW56Z2NfbXFMOVpXMjdXOWpnWHRFaEFXNHNyajI1UjQtSDZZSGUyVXpPOERmU1cwaDY5Qg?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Acusan a Fidue El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "9bd72e089eda1c05"
+ },
+ {
+  "titulo": "Mueren dos conductores tras choque",
+  "liga": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVm5LMmxibDk5N2F4MFM1QVNrNE43enVlV3haWm9zQnFrclB5N0tRcHNFWGRud1VsdWt4ZlhMdXBoQW9ubWdLaXFJTnotU3hmakl1eUJwRnhGS2xKem5GOUl1dXViV05CTDhnakd3ODlfZ2Qzai15Zy0tZzZfUmtRNExIZnI1YUh5UFpDaA?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Mueren dos conductores tras choque El Vigía",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": false,
+  "id": "c44e8a005722d93e"
+ },
+ {
+  "titulo": "Impulsa alcaldesa deporte con la entrega de canchas",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmxwY0dZZk45T0RKeElfYnRFSmJDZXpMTXltUUtRbGpCVldIbHVlWXlFa29wZWs1N3pOYk5SeVFoakJPaTltZG50STl4a3RWSTR6dTkwZGtqb1FzSUxfako0V1VWVUwyUS1GM3R3WHZLNUJoUjdKR1VrbjBqT3ZLZDdBd2dsdjBuVXdkbDgtMXMxam13ZDFiU2J4UHdfSG5fWnlHR3lhNHg?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Impulsa alcaldesa deporte con la entrega de canchas El Vigía",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": false,
+  "id": "cfbb01cac9067a05"
+ },
+ {
+  "titulo": "Prepara Netflix una serie precuela de “300” con Zack Snyder",
+  "liga": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRU1makplcUJ6RlBBWkNSQV9oY0NrbjRRQlhpajhKVmNPc3l2R2NLcUZFS3R0Q0NVRE5FTHZXanJnMF9BOEZPaFhPcUhlcFRvRkN6ek9iUWFDZC1WaVJ5VEt3TERaTDZOWEFEdlBYUzc1ME80V3dpTkZ5Ylh5VC1QUHRRLW9mYXQxMGZSVF9OR1h5NVA0ODFNVjlXd1FOckoxeW9nRzd2NGdEcmc3UzI3ZDR6YUw1eW8?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Prepara Netflix una serie precuela de “300” con Zack Snyder El Vigía",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "89311a77f56b040e"
+ },
+ {
+  "titulo": "Dará Majo Aguilar concierto gratuito en el Zócalo",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDlLLXpMbWg2dVV4dTZGYng2M19LQm5lcWVLMzd3YWNFeXlGN09ORlBuODctdkxBMVlWczFEVmpuSUxrRjVWcktlVXNpaGpGM3l5YklxbW15b3ZVOHVWQTJqM3IySF9lYnk5bm1mdDNMd2RZZ2JmQzdpU1JNY0pUejdoT3NIUVoyejBjam9UTkZTOXV4a2U5aWE5RnRXa19GeWxKMmZ6UVpaRVJJ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Dará Majo Aguilar concierto gratuito en el Zócalo El Vigía",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "12da891784ec7d64"
+ },
+ {
+  "titulo": "Marchan por un INE autónomo y ciudadano",
+  "liga": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbnkxbEg1Ul81aU1IZlpGSzJlWV92U2NRcUVkREtQMkZhVnI0SDNLbU40Y1lyNm1idDFBT3VKd1JNQzZscVdDOWN5ajB4d0JsWEJoLUpBbzY0Y3FFYmxqbV9vN1NDaGczNG1xQ0hGdWFyNGRFdWUySG5pRkI2TjVUWFN2eVNMMENNQW1fMnREOG1qeXRPWk54VXJ3?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Marchan por un INE autónomo y ciudadano El Vigía",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "46d19857cc32c399"
+ },
+ {
+  "titulo": "No todo está pesimistamente perdido",
+  "liga": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREFYSmdpa2JsTm0xcWJWa0h4MEdkeXotazJyOTZyd1QwMGhCSTBHM2hUSnUzRWJrT1h6b1UyNUNuUGEzczl0cFBJTW51cGl5UzduYUx5Q21QWllGTjA4X2dHRS0yV2VyVENHcEZRRXBHS2plTnZtTUstamwwaTkzR0Fld21TWTdJSmdaU01jdkJUX3U0?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "No todo está pesimistamente perdido El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "39c5aec13e0bcc20"
+ },
+ {
+  "titulo": "Desarrollo habitacional afecta a varias familias",
+  "liga": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVm5jMDVYVVBFZk83Q0pTaFRld2hoLS1WempselloSk9MTTVhd1hJWlpEUGptZWVheDRnRDRyTVh0QkFrcG54V2FxOXpnZDU0YWdhLVktVmhPRmQzUGFSSkVYWWVmdHNqZm5QdVI5dzNvaTAtQVpMV3VkY2dYbmRKT0Fsb2hlVTZnbnhlNGhwUUw4VFFIMzJrSEtpemVUcUNGZzFZMw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Desarrollo habitacional afecta a varias familias El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "a540945809f4b556"
+ },
+ {
+  "titulo": "Desconfianza ciudadana",
+  "liga": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQlFGYW9IQ1VqVDN2eWNhMTdwUnowN2EyYWhoV3hfZExCM2JwSW5QRGVna054bm9CRlJ6NlhaUUlwQ0dmV2pYRW1scXdLeVI5eGJRclU1d25MaER3LThkVzltTDBTN1RmOThkbDB3Qnl1Z2plWmF4NzR2WWZ3UXZvT2g2TQ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Desconfianza ciudadana El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "386f7a00e59d1343"
+ },
+ {
+  "titulo": "Facilitan a familias iniciar año sin deudas vehiculares",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV1Z0dlFpQUE0WnF1XzBxUmlyNXRBdWRpVTROckltYlJDTEJXNkhaQ25JZkI4Y3FCQXBMMHVUeWNoY3NUQV85M2tGSHRlRXVfZmluY19qNm5URnBZVUxpeEhLaElmUDFHaXp4SU9EZHFIUjlnSDJseXpQd0xYaHNuLXRZd3BaVXZvNHE1b2dTMmJVUFdfeDFsTkMyRmRQUGxPQ19RalNyWXMzZWtmN1E?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Facilitan a familias iniciar año sin deudas vehiculares El Vigía",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": false,
+  "id": "41eda4d2271ec236"
+ },
+ {
+  "titulo": "Inicia en BC el proceso electoral local ordinario",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnlMa05uZE1YSE8yYmpnd0NTWm1KYXRZMDh2NVpjazhxbV8zcTVuWl90cjJ0VXZweDBJWUROQ29MWGFPMndRY3VRZUFzN2NmWGI0Nk5nNzBqZnlldnBJSHBpREczbWdtdS16aWhUQkdGS2hES0xuUW1UZ0VnaW9EcmtQWU5DRVRLV1pMUGxhUThHU1RmX2VlTWtBcGZDZ1pfejk0dlZB?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Inicia en BC el proceso electoral local ordinario El Vigía",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "b50242e395ca7f9d"
+ },
+ {
+  "titulo": "Consiguen Patriotas de NI triunfo ante Bills en casa",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzBIZGFncy1raVhkblVCeHAyN2ZuVWNyMl9DWHdRRnJ0VXhFY2tfUWVycGhTYzVMTGIxOUxWV09VOEI1M1NmRTljOUpmaXhHV2Z5Q0J0MkNVSFZtRmE5dmw2T2hXQTNJWU9QQjg2c3Vfa3g3bThqRlNzOG14SEhqTFFuYnlwOHJoSmNkUjM2SmxIMkY4bFdkQnNDUWNsS1E0WjRuWXliT2RxWVE?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Consiguen Patriotas de NI triunfo ante Bills en casa El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "7e4b85854d32befd"
+ },
+ {
+  "titulo": "Confirma PAN que postulará a mujer para la gubernatura",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGZOeFhnbjE0NWRZZUNIV3pKLVpXQ0RxSVIxX1dMaS02dU9SOXdkd0UtNTkxa05iMXJKM2JENWh3V3VGNXVRQ2dGc0RWVnFhcHNSdzhwV2RXVjRTeThPU1ZYNElRamUwaEVxUXVxVDNiMUY5UXBGQm0waDd6VTFTUTZxVElPZll2bzJPSll1eFd2eWxrYlpLVEFCZzNUVGFueS1sRU9yTnQzSWNW?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Confirma PAN que postulará a mujer para la gubernatura El Vigía",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "5df04d491f4bb543"
+ },
+ {
+  "titulo": "Pavimentan calle en Lomitas Indeco III",
+  "liga": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWW5KUWNiTVRtd1BFbFlkU2p6NXRoRHlZZmhhcmZ3YWxSQWJRQnZ6dW1jV1lwTmhsQmVLOTVoSUs0dUwwaFZic2xodEFndFI0M2JhTEN2SmtfOEttSnkwR3hld0liYlh3SV95WEMySzc5UnVkV0M3ZFpyMFlKYzJuNlVjR1JwNDhYQ1B0bUhxOURCcWFVdUpF?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Pavimentan calle en Lomitas Indeco III El Vigía",
+  "temas": [
+   "Servicios públicos"
+  ],
+  "local": false,
+  "id": "6f341683a9abfe0c"
+ },
+ {
+  "titulo": "Aleja Vasco Aguirre al Valencia del descenso",
+  "liga": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHIyUnNETEFzVjFsMDFuR3NhQTBnOUhtdXBtVjR4b2NOeUVjOXNZVWF6UTlMdmhmSzJWSnB1MUd5aGpXWlFMdW5tMjlPM085QWdXM2YtQzNhc3VwbWFCQWVNbzNYNkNwMDVXcnlOZ2RsVDh4dFpON3cyY2R1R1dscnhJNUZoSm5vZW93QkFvWXpTNnJyU3Nfa3BvVW9RRGlk?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Aleja Vasco Aguirre al Valencia del descenso El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "f87f2fcd268fb648"
+ },
+ {
+  "titulo": "Capacitan Bomberos a personal del Ayto en combate de incendios",
+  "liga": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ081akgxMW40eDBCQXI5R19La1Q3ZHpDTGNyUGFHWW5fMm91TlppV2s5b0hwZXR1NkN0MS05RXhmVXIwYmlfV0FuRjREcnVpMERkQzJOMElnbVUxdHR2dk1fbUFNRUlOS2FOa2lZZUpqRlZ6TnlOcExydmRhdkkxb0hNV0xGeHY2ZnI4cWNoS1lrWFkwQ0FTWjVoWkozVU5KVkQ3S00yUzlEYWtCdjEyX251VWgyaXM?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Capacitan Bomberos a personal del Ayto en combate de incendios El Vigía",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "70a707b23603611f"
+ },
+ {
+  "titulo": "Detienen en Mazatlán a operador criminal",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMFIycWs4MGFwVl9zd1JhZzhlT0pmUWFENmFqdXFqa2YtVVg1SlJkMHp1MHFDdGJHTnY5UVRUaEpzX3pIZU1lanlWYzg3SEx2aDRzQ0x6a2lfZ3BoSkhuZTA2ZmMwVm9kLTJyTU9nRWtQVmFhcW1WRVBBOFdhaGVub1I4UU4tVVFWNFJJZWJ5LXlBZjJCTTN0YXN5MA?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Detienen en Mazatlán a operador criminal El Vigía",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "12b50e30afe1335d"
+ },
+ {
+  "titulo": "Se impone Verstappen en el GP de Abu Dhabi",
+  "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSmRRN0dTdElLVGRSZFQ2ODFkQmxxR2JoRW9DXzVCYlJBN3hGM04zR1I3VWRORGdVbXdJbi1qQ0tkVjdzaWhNbnNhR3ZEQVlBSW5mM0M4dmxPWndUSGZydVRMXzc5YmpqSEtZQjNQOW0zTkkyTDBaRGdiWjJodEtxTDlxNl8tWEtQTkRBNWJOQnBvSTVXMnpzLTc3alhUdw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Se impone Verstappen en el GP de Abu Dhabi El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "1ed5c3162227de19"
+ },
+ {
+  "titulo": "López Gorosave y Burgueño: ¿contrapesos a la “coordinadora estatal”?",
+  "liga": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWNVSmI2WHVYbE1XRmd2WmVKOEpIU3BfeGpQWHp5aDl0amNTU3d6MGNUamNDVEJoMVNBSUl3enBGT0tSd1pobEhiV0ZJNHFBa3IyZVVFWHJxZW9GTXpzY1k1Qkw1R0hOUThFOF9QcnJwYUdtYVVFdHcyTjFjR3hoMzhHM2M5U2x5Qm5Ja2g2MXNXTzd1Yjl5YU15NzlMSi1WcTVROVl0azhBaWdfNVRrdlJPRWF1X195amc?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "López Gorosave y Burgueño: ¿contrapesos a la “coordinadora estatal”? El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "1a11ac6e0eed3ca6"
+ },
+ {
+  "titulo": "Prevén lluvias aisladas y frío para este lunes",
+  "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR0VwakxYVHI2ekYwVXZka3dtQU0zVFpKZ0R2cEFfVG9KUGdjQWlILURsNDZFQjZrUGJPMHVEeTZGdXJwbkZwWFRHMThWa3ZtSHRZR24xd0ZOdHRYUU9JVktkLVB0U3RwUk5DdzQxQ1J3UG1YOHhUYWVhVXhiYUtRbmRRUjdnOWh0a29VWUZYVXhJQzQzbUdtYlpObmFQNWlBREE?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Prevén lluvias aisladas y frío para este lunes El Vigía",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "9a3c81c97167c561"
+ },
+ {
+  "titulo": "Debuta Lana Del Rey con su primera canción navideña",
+  "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLVN1WGZ5VUZvQTNTOFVfbXNYeVh1Nl91c19CdzkxMURBVER2NTV1LVMxU1c0M1JFWlpGLW1wMHVUNXRqQmN5S2VtTTQtZThiWWc0cTRvYmstT0gxS0pNeVR0Q0lueTVzdHNqZjRTSTYxLVpDX2RTbU5wTUhMMFZNWHVBQnFOXy11SGhYVVF2MThESllmM3N3WV9adHFmQ0ZESUNXbEhJWkhWd0J6RVcw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Debuta Lana Del Rey con su primera canción navideña El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "3ec5b5894f262edc"
+ },
+ {
+  "titulo": "Aumentan ciberataques al Ejército",
+  "liga": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDJZU2FOU0FSZnBZb2RhNlFhRnM3eXFnTVg3M0F3NndEVHA5eDNROHNZeTg5LVF2UDVfWkxPRm5jSnRkbktpQkpyb05mNXRpSVNrYW9hbHlxQmFfdFhzQXJxNTVRWk1mN29meWF4Qk0yQkhYTmpxeDRKanNvenlibmNoUXNJRUdOQ1ZINlNUNll2dw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-07T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Aumentan ciberataques al Ejército El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "f6f0656cd1eec7d4"
  },
  {
   "titulo": "Luis Donaldo Colosio evita responder sobre su relación con Sonora",
@@ -1282,6 +2442,20 @@
   "id": "1f2e026f2ef638f1"
  },
  {
+  "titulo": "Noticias sobre dia de los vete",
+  "liga": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBibXhCWW1TbF9lRWtsNFpJOUFlcGdGLUtEU1BQRjdtQkZkbm1EVUZTSkJzN0M3SDEya2ZTdkptNVJoazk0T1k5b3hXdVZETGVpUmV1M0xzU0dqZG9hUERaUFlIOA?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-06T20:08:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Noticias sobre dia de los vete Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "1fe230abbc990da5"
+ },
+ {
   "titulo": "Cara cubierta con paliacate y cuchillo oculto",
   "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdjgtSEo5ejdXWllCYW02OEc1bmxULVdIOE9GUnBHaEdLMTFaMjhVOXJkU3hqUFNnNzlkTGtnSmJ1UUlSVjV6ZFhzRlBhZTRPNkIxWU5aZDBRcmM?oc=5",
   "medio": "Ensenada.net",
@@ -1308,6 +2482,34 @@
   ],
   "local": true,
   "id": "dbea34b2792b22c4"
+ },
+ {
+  "titulo": "Noticias sobre cheve y taco 20",
+  "liga": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15TnF1Mi1RcXFWeHdXb3FidmRjdWtqZ1hSVWFhSXdxQTNQMGdDZ0MtYU5LdkpnMDdaV0Jia0N6RHo5ZzNzbmJJR2JPMEt5QlprLVhhcnJ3OE9FMEt3d0Z6X0lnOA?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-06T19:54:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Noticias sobre cheve y taco 20 Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "59b5ded9e738ee7c"
+ },
+ {
+  "titulo": "Noticias sobre elecciones baja california 2027",
+  "liga": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DWnNNSGtBY3FVTXVORW1BeHJZS2gzOHp1TEswR05NMWF2SWg0RWJ5SFRLZHBkMklUZmhCVkpmdjdIbUt3ZllGdlpJOUNGSnl1Ny1mbGFIblRFYkxOUUdncndZWWNRWlg4dG10d3Jlam01aE56SkV4bA?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-06T19:51:38-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Noticias sobre elecciones baja california 2027 Baja News",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "845b748df7697e21"
  },
  {
   "titulo": "Buscan a César Humberto en las alcantarillas de Tijuana: lo arrastró la corriente cuando rescataba a unas personas",
@@ -1364,6 +2566,21 @@
   ],
   "local": true,
   "id": "2e4565fd9b19c58b"
+ },
+ {
+  "titulo": "Capacita Bomberos cultura de prevención de incendios entre personal del Gobierno de Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Zdl94MzUtSF8ydVUxVi0yN093LXFvSFVSWTNvS2laRzhEcTZYV05mUmxRcFpfU3dmcG5YMlhSdGY2cGRiNUdBcERPY0xLa1JLUk9rRVh3?oc=5",
+  "medio": "Zona Norte Noticias",
+  "publicada": "2026-12-06T19:30:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-07T04:29:29-06:00",
+  "resumen": "Capacita Bomberos cultura de prevención de incendios entre personal del Gobierno de Ensenada Zona Norte Noticias",
+  "temas": [
+   "Gobierno municipal",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "9fc36fe6a0e88858"
  },
  {
   "titulo": "FGR obtiene vinculación contra cinco personas por 156 kilos de metanfetamina en Tijuana",
