@@ -1,27 +1,27 @@
 {
  "panel": "Sinaloa",
- "actualizado": "2026-12-09T16:22-06:00",
- "corte": "2026-12-09",
+ "actualizado": "2026-12-10T04:46-06:00",
+ "corte": "2026-12-10",
  "ventana": [
-  "2026-12-08T18:30-06:00",
-  "2026-12-09T18:30-06:00"
+  "2026-12-09T18:30-06:00",
+  "2026-12-10T18:30-06:00"
  ],
- "total": 579,
+ "total": 156,
  "fuentes": [
   {
    "fuente": "Noroeste",
-   "ok": true,
-   "notas": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "fuente": "Noroeste",
-   "ok": true,
-   "notas": 87
+   "ok": false,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "fuente": "Noroeste",
-   "ok": true,
-   "notas": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "fuente": "Línea Directa",
@@ -31,7 +31,7 @@
   {
    "fuente": "Luz Noticias",
    "ok": true,
-   "notas": 413
+   "notas": 399
   },
   {
    "fuente": "Los Noticieristas",
@@ -96,7 +96,7 @@
   {
    "fuente": "Lado.mx",
    "ok": true,
-   "notas": 1
+   "notas": 0
   },
   {
    "fuente": "Noticiero Altavoz",
