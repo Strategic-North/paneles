@@ -1,5 +1,454 @@
 [
  {
+  "titulo": "Mueren dos personas en fuerte choque entre camionetas en Cadereyta; hay un lesionado grave",
+  "liga": "https://www.posta.com.mx/nuevo-leon/mueren-dos-personas-en-fuerte-choque-entre-camionetas-en-cadereyta-hay-un-lesionado-grave/v-vl2290156",
+  "medio": "Posta",
+  "publicada": "2026-12-12T08:39:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "7de4a3165df62d6c"
+ },
+ {
+  "titulo": "Entregan obra civil de Estación Parque Fundidora del Metro L6",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORm9Ba0l5NGFfalB5ZVMzUVYyQWFnaGxCaHBlemNhRmE3Z3FSb2xVdVdCc0lrWUk0Q0ZPNjNaYnZXVVFFWmljMjhzOXItTzIyREduLXJ5VUhVTVhtbUR6SGYwc2gwTkp4VzFxSHRsZ2R3UEtnTnlBb2t4UlY2cTlibUdEYUgtUmFCaE1pdk5FWVFvbTBMRko3c1NWM0JJQThPaHBsM0hEdGJiTUhkTnc?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-12T08:32:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Entregan obra civil de Estación Parque Fundidora del Metro L6 El Horizonte",
+  "temas": [
+   "Movilidad"
+  ],
+  "local": false,
+  "id": "e9f4ac1a9d51b7a0"
+ },
+ {
+  "titulo": "Relevo en el Banxico: ¿Cuándo acaba el periodo de Jonathan Heath y cómo elegirán a su sucesor?",
+  "liga": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXFPemU1Nmd3Z0c3dkJHOTFRRFdISnpyZzJIa2pidEY3SlkySjRIeHR3ZjVrd3J0S3RjNFdremFOekgyUDFHbWFfWTlvRl80OUNySU5PS1JrTkFFck8xc0wtWXFwNU1vd3hzMVdrTEZXZ2kxZk9mVWlhZHhNdnJJdmRpMkpFMVlCcEFZeExvRGd2Z2NoUmphU2JBblFFMVhnSmFWN0xnOHg4SlZTYi1mNjY4UUU3TDlVa09jTXdzRlNkUG1qR1otT0EwRW9hQnd2X1RlVnlzQzNza2Rl?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-12T08:30:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Relevo en el Banxico: ¿Cuándo acaba el periodo de Jonathan Heath y cómo elegirán a su sucesor? El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "15f7ed9bef3e40c4"
+ },
+ {
+  "titulo": "Arman la fiesta tras reta de amigos de Willie González y Gignac en la Terraza Sultán",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMkR1SVduMVFleEphejB6b282MFUwRGp3eld6eFdVb2tVaFpBeTVGNTFKWWFObVlORXc5ZW82NVdZTDBnT1hicWYtMVlrMURQbHhXeEZXR05EaFNuZ29JUVo3cUI2WVFpa1pUVWxXNzlFN1V2aXBHSXh4OHR6bkxqbjZrR0ZDRng3czdzbkd2Umk5d25yMUdjZXFQM0FkOFJldnVhbW5KQlp5NEZU0gGsAUFVX3lxTE0yRHVJV24xUWV4SmF6MHpvbzYwVTBEand6V3p4V1Vva1VoWkF5NUY1MUpZYU5tWU5FdzllbzY1V1lMMGdPWGJxZi0xWWsxRFBseFd4RldHTkRoU25nb0lRWjdxQjZZUWlrWlRVbFc3OUU3VXZpcEdJeHg4dHpuTGpuNmtHRkNGeDdzN3NuR3ZSaTl3bnIxR2NlcVAzQWQ4UmV2dWFtbkpCWnk0RlQ?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-12T08:08:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Arman la fiesta tras reta de amigos de Willie González y Gignac en la Terraza Sultán Milenio",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "459a3953003b9c8f"
+ },
+ {
+  "titulo": "DIF Tamaulipas invita al bazar navideño en Victoria",
+  "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcFVfVmpvclJwelJJV0RMT1dQbFh3UGF5T2stOTNabkxzbDV5WFZoaGNZZkF5NWVXdC1ETGZxNER4MnloY1BPQlNRcTNHVENrV202S0ZySDAyQ21INlNKSE1rNnljUVBDcXh4SVdINEhXMkpqYUU0Y1hpaUQtUEhCU1B6Z01NeGN5SENvd25aTWJ2aGh0TjYtUXU4bnh0a21VRUE?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-12T08:06:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "DIF Tamaulipas invita al bazar navideño en Victoria El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "18b8a5e02c9c0466"
+ },
+ {
+  "titulo": "Explosiones en fábrica de Serbia dejan 11 muertos",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXg4ODNtc09vcTJTa1hQUC0wTHNTc0lvTHZjR0RhbkQ0Vm5lOVhBUlhnQ283UGlJWDVCeFVpWExfV3JnYmhCVWNWN2RJZXQySzdZblBoak5OTW1lYlUtVXdpWmo1NTlZX2tQdmpaNzhvOXZlTGtYQXM2endYTURZRHdua2RGQ3hucHJiMml2djhhNXdCTXBMU252Wnd0UjNwUXJz?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-12T08:05:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Explosiones en fábrica de Serbia dejan 11 muertos El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b828712b79bfb1da"
+ },
+ {
+  "titulo": "Navidad Contigo 2026 en Apodaca: ¿quiénes son los grupos que se presentan el 13 de diciembre?",
+  "liga": "https://www.posta.com.mx/nuevo-leon/navidad-contigo-2026-en-apodaca-quienes-son-los-grupos-que-se-presentan-el-13-de-diciembre/vl2290039",
+  "medio": "Posta",
+  "publicada": "2026-12-12T08:01:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "ff0d099bbbc92ae9"
+ },
+ {
+  "titulo": "Explosión en fábrica serbia deja 11 muertos y 1,600 heridos",
+  "liga": "https://www.elnorte.com/explosion-en-fabrica-serbia-deja-11-muertos-y-1-600-heridos/ar3332083",
+  "medio": "El Norte",
+  "publicada": "2026-12-12T08:00:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Serie de explosiones sacude una fábrica en Belgrado, Serbia, dejando unos 1,600 heridos, al menos 11 muertos y daños en zonas cercanas.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "dd406fddfc862423"
+ },
+ {
+  "titulo": "Anthony Joshua derrota a Tyson Fury y conquista título de la AMB",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmNmTy1yczJfektWa0dkY182a0I5V3ZFRmdaWUVMNHNWWTQyOFlmbXBxQ3ZybHFMc2hLaXJkQzdIV3lLLVFnT0ExQXotRXdDVDYwcGwxUTVRaW1mbExNTXFrTGRELVNfRkxVV040cUVjVU0tVkk2Y1JuM2J0NHctZndPbjRicHIyMEQtYmVGU0g2ckoxZGY0VmJiV0I5ak5OWHg1T3Z4S29DemZoY1hQcg?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-12T07:57:38-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Anthony Joshua derrota a Tyson Fury y conquista título de la AMB El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "8c9cd7bd493a7248"
+ },
+ {
+  "titulo": "Joy Huerta trae la magia de Navidad con concierto en la Arena Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1JjdW9rNTRfV3V0MFVMUFNaWFJDTlBOZ2pYT05oaWROZGRCSnZtd0hIQXNSOHNrSmJWZVRHTFl2VGc2WkRjTGFxZVVGR1pGTXBONTBYMTVCM2FYc3RHMGdVOWZzWXVnSjlGWFg1V2VwZVF5dFZsUS1CUVlRTm5JWF9KMGxvR0R6RGh2dWVEdU83YXh6czVpVUZUWUdEMW1Wb0J1dkp1b25nODZDOWt30gGvAUFVX3lxTFBhdDg4TlhpX1Y1dXlscGVGeERuNC1iVmFkYmJpanBOMWFUMW8zTDgtckhmMDdjenhvWnJyZVYxZTQ2ekVLTXg2WTc1Q040SlhodmxiNjF5Z0pUdTRTbGFQMUdvZ2dackpxZjJyMzRoeE02YXRHY0Q3eTZwaGdnVGVuRWVZdFJacTZHRkRlQ21Fb1dGQ0Q2bTl0VGNjcUtjRDA1WEp0cURzRFB0Z1IxRms?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-12T07:51:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Joy Huerta trae la magia de Navidad con concierto en la Arena Monterrey MILENIO",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "65e57e64b127afe9"
+ },
+ {
+  "titulo": "León XIV destaca a la Basílica de Guadalupe como iglesia abierta",
+  "liga": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM3I3WU9tcW5KT3JUWnBYYTNYb3FuTW9Uelh4bHFTaENuY3JsbGxFUzJEUlkzZ19tWU1Rc1Z1VVhOU0FXRWQtRWRwR21oLTdrbUpKUmhVbEdrc1AzWUxPVVVhMkxueWNlLVRheUJycEFGQ3lWTklwMHEtR056akFENm4xVVdjLXNFSUNMWmdXd013bWNaN01rYXJvMUhJTE1hbVhDWml3ZTdaUlUwdXlENkctRlktNjg?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-12T07:45:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "León XIV destaca a la Basílica de Guadalupe como iglesia abierta El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "d2cdc4c62a419ba0"
+ },
+ {
+  "titulo": "Decomisan más de 8 mil productos falsificados en Michoacán",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa2NTcWFYU2xQa3BUQmRYV2VJaENtMFV4Y3BjeUtieEZGRVhGVGp6SUlhU3FGSTJXMkhlc29wNThaeGdKWGxzeWpYeWJvLUgwdEdUR2dQMy0wbXNjc2tRMWV3TTRPelZSNEt3bWZrVER2c0NBYkxySnVHakxyRTYzU2FaM0poOGtEczdDVjRpQTBEY3Zkek1yUTRmLXVDemhSN2dhOHFJZEE?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-12T07:43:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Decomisan más de 8 mil productos falsificados en Michoacán El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "74249f4453600106"
+ },
+ {
+  "titulo": "Celtics conquistan la Copa NBA tras vencer a los Spurs",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVl9LeXVINkRBdmh2MHlxOHVfLUgyejRWRThoYjE1dURYNExWX2FCdXZYeGZaX1ZoTTNnUnI5RXY4dXltaU90dUJMX003bjJoZ0o5dEZyeS1RVUd2UWFRT1BGVHRxX19QRGFiLUdRUWVucktsaEtOVWV4WWxhcUVOS3BpRWQ2dWdsM2Jici0xbHIwMTFVdU5HaWNTZzIwWDdCb1Rz?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-12T07:39:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Celtics conquistan la Copa NBA tras vencer a los Spurs El Horizonte",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "bee0789163a713fd"
+ },
+ {
+  "titulo": "Muere un hombre y dos resultan lesionados tras choque en Cadereyta, NL",
+  "liga": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNHJvUnY1TWg5OFI3WWpaTUtGSDBwajdnRzB2ZWRZYTlxSXBUYlFNY2ZJcHRXeHNjZ2FFX0pMbDd4VDdlcFdsaXhMZF85XzRGTDdsQk1va2dkcUFjVjk4Qm8wZkFPVVVGNU1yV1lGbGkxNXFtaEFSbzdSM2JBMlc5T0h5SlRLdEVoMHlz0gGLAUFVX3lxTE9qZDVUQmhpVzRXb3kzSHgyQVBsbXZhZk5YZzlMTC1zNFJPRmhJYUVzSDBvWnRUZ25lODdiSkh1WkZCeTNKbXMyeEk2ejMyRUQ4NmhuUVpZSFlPSW9TdmNPZVRNOWg2UHdjUWtpa05Zb0JGSDhWX2NwMTBoQUNGdWJub2QtOTVsZ0ZFRXM?oc=5",
+  "medio": "MILENIO",
+  "publicada": "2026-12-12T07:39:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Muere un hombre y dos resultan lesionados tras choque en Cadereyta, NL MILENIO",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "7a001dcd46e12f75"
+ },
+ {
+  "titulo": "Europa respalda posible tregua navideña entre Rusia y Ucrania",
+  "liga": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT0JPMmhoSDRmRkdaZlg4NGJaZUZXdlVPS041MnJHMW5fM1R4N3g0UDJ1WUdIOXA1S2h6UmZmREVaZXgzXzFhY0NaR3h6RHJ0aHlxVl9TdlhPd052Q0dPd1R3TXR2TzdSZHd0bkppWmxocnJicmVYRWhyWHl2UFRhRjExQjl5V2NLVmQyWnRsWVZpeTFMamxDcnZObU5kN1l6TFFQb0hfT18xdXNIZmtqLVZ2TQ?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-12T07:35:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Europa respalda posible tregua navideña entre Rusia y Ucrania El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "9100ad76d82f7606"
+ },
+ {
+  "titulo": "Conductor en presunto estado de ebriedad vuelca en San Nicolás; sin lesionados",
+  "liga": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMXE5dTl5dU1jbWpsR1FiclNQZXpTMjR2WXVPVFdnQ0hCcW5hNkpTQWpTWEhpVW9mbGs2ZHZNczd5eDB6WUNCS1lLQXhxOHY5Y2hVWlZGblpyLVA3YzBxek9KUVpxaXZnNGJ5Tnl3Y2dyejl3a1dOZ2k1c19zLWtfekVZTU1XMTZFLUdxUVd0MHPSAZABQVVfeXFMTlF6NmZTdGpNTkZSM01VdE0xVG1wX2g2VlJFdkhXcmlnQXJYSnB4dFpPWVp0c2huTkVyaEY0bEIwaE5NV2JVM3A0OHN1MUo5M1BralRiNXdsQkNqTzJySjA4SllFcWk2OWNqMUFDdVpzWGNRUWJ1ampPaEppRkhPbzNheEFJMmZUeTVsRXRPZkJ5?oc=5",
+  "medio": "Telediario",
+  "publicada": "2026-12-12T07:27:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Conductor en presunto estado de ebriedad vuelca en San Nicolás; sin lesionados Telediario",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": false,
+  "id": "7668caf5dc20641a"
+ },
+ {
+  "titulo": "Muere joven motociclista tras chocar contra camión de servicios públicos en Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2d5QTlfNWtKbWRKSkM2a1J1enFyWkw1bWxITG9rVTA2eEFuZjdTeGgyRWJWX1lCVEp6TVJHbVRwV2ZsQ3J3dkxucjctWHFyTVI2TVc5SktCZXpvR09MTXotRUIyanI1OGpGSmZTQlhMQ2tiSjB3aGRJMV9YWnp0OGJ2S19DSjNaYXBJYTAzZVk3NktjYTQtQtIBmAFBVV95cUxObGxpUzZ1dEtoUXN0T1RMS0d2eEpna3JFMEFZQk4wMkhvcVozTnhWTFBKVVB2UUtEOEIyeTJub0NfU3FaZ1ZzMWpRdEFXMjdraGJRMlUtODBrM0V5b1VCVG9wZ0dGcVlOY1k3aW5yN2hSbW1ZNU5RaEpJR1FlZjVWYmZkdFBaZWc2Qmk3dXpBaXJjaldzb2c2MA?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-12T07:25:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Muere joven motociclista tras chocar contra camión de servicios públicos en Monterrey MILENIO",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "c4614defeaf2bb10"
+ },
+ {
+  "titulo": "Detienen a sospechoso de homicidio en la colonia Independencia",
+  "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZWFhWEwwdXpqTHRXN0F3bkJfNjg5bU85bU1DbUtXMFBsOUhLbFVTTUhHRVVJWnp5ekpjekZwai1CZ3RvYlZJT1FZNjNIQksxSFVyQUZ5VXNPYkh3Q0ZkekxfLUN5SWVOVDltR2ZVbk5XVk5PZC1xUlZOb21XcE1LRmZJbDJTNVk0Y2sxQldJUFcwYk1LeXNlRmFaa0dWTEhuZlE?oc=5",
+  "medio": "Info7",
+  "publicada": "2026-12-12T07:24:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Detienen a sospechoso de homicidio en la colonia Independencia INFO7",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "6e2bda4d4b00bcc5"
+ },
+ {
+  "titulo": "Tagle revela que Prevost le consultó el nombre de León antes de ser anunciado: “Un nuevo mundo, un nuev...",
+  "liga": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS2ZQRHVaY2dXZXBreFd5aVU2QTdoREYtME5wMlNqZnkxU2NFOWVnR1Q4WjJFTTZMSVdVZHF6eS1Id081UEI1WlYyWnRVOUZVdm9TclFaYXBnLU4xLXRod2tGbjg2VHBweDJ3Uy1vTnZfLWc4c2hlcE1qNk51Zk55UU9FN253QUFFdEJRWUJLaGtJcVNSbzdxVkU5VUtWVElGUldmeHZxcFBLOV9sSDh2dW1tNVExQXA4bGZSQWFiNTBEc2tLVTI0Y9IBzgFBVV95cUxOS3VCVEtyZHBtcFRlM19wc0lrcmNhUmVVcUl4YUp5eTVSbE1neHJCdnF4czVFY0NrTFRSUnZsQTNzc25fYmlNbkxhM3VjQnc3cUUyeVB4TE40TWF2YW5rdkVZRThJOV9iNEM1MmdtTkpzWWo5YVhpLWVDaE0wVFFTTXlpWVIxcW1BaWJJWFNMdUR0eFdzQk4yMU9rRzhQaUgzb3BmeUJSM2pkSVlCcUtTSUpLeE9kbzd0SFhNY183SlRCTUxoaVZ1U3JoT21Wdw?oc=5",
+  "medio": "Vida Nueva",
+  "publicada": "2026-12-12T07:21:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Tagle revela que Prevost le consultó el nombre de León antes de ser anunciado: “Un nuevo mundo, un nuev... Vida Nueva",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "2da21759fbb77846"
+ },
+ {
+  "titulo": "¡Regresa el sol a la ciudad! Prevén sábado agradable en Monterrey y su área metropolitana",
+  "liga": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTVVlR1dqazJfXzlJaUY4SGlzSXlmRnVVeXM4dDJVVTNyZVVzWUstQnpGQ1NqMHRrTFJpcW5ob3VfdU5VZWVmRHIyLTVwekZSY1JJVWlFVC1Ba0R6aXBkdUlHWXc4MFU3NlhSM2ZWSmRuRGdVa2dYQ0NydGhodjV5bXRUTdIBgwFBVV95cUxPLTY2a0FJMHZhXzVIQVpiN3Jvb3NqcWJMNFZLbDlydUV5SGYxaVh0R0NsaTNBLWE1V0s0NXNPaXRIdlFRRnQ1SnB5bVhhSDh5Tld0NFl6NFA2YjZRQUFYQUE4c0RoSWNLVHpYdlUyaUZtaVV0dFFFdkFSc0VsWVhDTFRoWQ?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-12T07:13:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "¡Regresa el sol a la ciudad! Prevén sábado agradable en Monterrey y su área metropolitana MILENIO",
+  "temas": [
+   "Movilidad"
+  ],
+  "local": true,
+  "id": "e44f42f02157ba29"
+ },
+ {
+  "titulo": "Temblor HOY 12 de diciembre en México EN VIVO; Reporte de sismos y microsismos del SSN | Últimas noticias",
+  "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb28yWXFFcEFNTGo5RE5US2J4ZnpzS3hENWNkdlNmVjNHZzZSSlFQeWw3aGllNS1DR215dERqNklRckNIRHpNV1drQzZhN0VRb2Yybl9zcUI0SUZxWWVmZHRwcDlnTGNFR2FBRjJsZzhLWUwwR1NfcmVpWTBWRmdMX2VYT1ZybVRxUEV3d3V1SlM3N0RxTG1ZaVkyd19tWC1yalHSAaIBQVVfeXFMTlJQTzZiMl85bWVxem1yU1BhXy0za1pKVjFrSk9xSm1ObFFwQTJ2UmlPUVp3MFIyLXpDRlRCcUU0UE9qeEZOUjl3TncxbmNiT0tOV3dSTFBQQ0VvUnp4QUZma3dpMkRrSFNaYXFpU3NrSkZUSFZFa3MzUUNZY3MzTXZhX0wxRUVkZGdGa3JGSm1CTkNnQkVwWXlkT2pWVmhhekVR?oc=5",
+  "medio": "Telediario",
+  "publicada": "2026-12-12T07:11:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Temblor HOY 12 de diciembre en México EN VIVO; Reporte de sismos y microsismos del SSN | Últimas noticias Telediario",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "ad3bdf44a4705c1d"
+ },
+ {
+  "titulo": "Celebran 60 mil feligreses a la Virgen de Guadalupe en la Basílica con misa y las Mañanitas en Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUFROb2FhZkQxSWlDV0N4aGVNMHBOZENMREJ4aVFnLUxKT0RTZnJqUnZFZUJZVzlyY3BpN1U1QnF1QnNsTm5kVjkwaGYwX2kyVGZEa0g3ZHJPWkFhcGdPWVJTQjVaT3VDSEVKQWpqR2Y3a3lYODVRSUpwbldJcGZoSGxQSXU4QnVPQUlBNWlTa0NrZ3NhVHJKS2xIQmlDVUdOQW9RddIBpAFBVV95cUxNRmc4VnZ3WHJ6RUhIS2Jod25NcGRMUkJMaGJOQ0plY0xmRnBWd0Npa1Y3dl92aU9SM1RzS0x0cl9xT1FKbGlzUHAwX3k4TlM2LXA3NVl3ZkJ6aXBVZGU3N2UtZllhTGpVLXhQZHFrbHJVNmNNclhuM1FnS2V5b2tranZkNXR5b0t6alVtMlJfdFBuUTZna28tLXhiZ2JibW1wdWhCaw?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-12T07:09:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Celebran 60 mil feligreses a la Virgen de Guadalupe en la Basílica con misa y las Mañanitas en Monterrey MILENIO",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "543989bff4235675"
+ },
+ {
+  "titulo": "Joven motociclista pierde la vida tras impactarse contra un camion de servicios públicos en la zona Sur de Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0hUWVJaNEptR1BSVzhYbXFmN2VzYmRxSmFyNWxKOEZXZzdQZ29OVVgzZ1I2d2cyZ3d4OU5yUk91NWNtbllONVZMU2p5NzhlZ2g2bF8tdU1vcWRHSE0tdVJpeEhkUHBheVM1SkplNHRfZ1c0aVBLODEzeGxKSEtSU0NvMWxjU1RJUElJdDBHaUpWT0k1ZHh2SU1zZ9IBmwFBVV95cUxORk5ZSTFxNFpMZ2pGVFdpaUU1a1Zwc0Y2d2M0SkNRemlpNWtoX3JDblFlS1RZOWgzTFN3STVWcEdZY1BMNTlPU2dEb0plS2g0X1R4NWl6TE9zR0RUR3VIWFctZnRJS2wzVTNTa2owTFQ2SWp4cGI4NHI0M0NyWk02Q1dHblVLbVBwc08zSmE5b1NkSHRMOVFxOC10VQ?oc=5",
+  "medio": "Telediario",
+  "publicada": "2026-12-12T07:08:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Joven motociclista pierde la vida tras impactarse contra un camion de servicios públicos en la zona Sur de Monterrey Telediario",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "992490739f10f24f"
+ },
+ {
+  "titulo": "Rayadas vs. Chivas EN VIVO: ¿Dónde y a qué hora ver la semifinal de vuelta de la Liga MX Femenil?",
+  "liga": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZlpkd2hnMmNudzNXcUFhLS1VVFhkTGxTb1BiQUhLM3RzR0VhY1pTeVdNSTk0dXNZX0Fib3Q3cF9BRkJaRUF1VmhJOUhBd3ZKUk9KLUN3ZmF4T0hzMHlWMnVBdmJQVWJmdTIydnVZMW1fUU5LYmZuWE1lTFRzcjZJbzNiM1BKTU5TQlVwMGJwODVPRzU3cEdUM2JjYXBkeFlyRDVHTTlGUXVnNDhTMmlJaUQxMnV1ekFkTkhBdkdnaURYYnJzWEhNQzNpNG4zalk2blE?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-12T07:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Rayadas vs. Chivas EN VIVO: ¿Dónde y a qué hora ver la semifinal de vuelta de la Liga MX Femenil? El Financiero",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "f1d26877d81d4989"
+ },
+ {
+  "titulo": "Choque entre dos vehículos deja un hombre sin vida y dos lesionados en Cadereyta, Nuevo León",
+  "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckJOWUx4VF96a2RldFZ4bFY5d19iWWh1YjdpMzdhUEJ5bl95T2RfT0JfeklJRlFmNDlpRDFpTmJnVWd1Rlk3d0xQMHptT0ZjclBHSUJVSW14ampySTRfYkYycGZFZFFuZzBsSWtwNGQzcDNJT3hoSGlILUVSaUpZR0dyOTV5ZDNpWUw2VHJoMTV2dGpBMDF0OWtxbnhHQdIBngFBVV95cUxPeUpwb1lJdkRmeTVYM0xWa2FnYzh2LXlYa1VxTkhhaGlEWGZTZlJxTkdTZmNrNDNackFzWEI5eW1zY0lBaElRbkN0TlZhOHJMRVBBMWwtblpacDBHRy1qQko2Z0Y0aEZXUWFaS2xEQkxPUDdialVTOGJSX2ZENU1ReW9UQkw4emhWdC1oaVoxY3JEYWVTd2UzcmEzenNsQQ?oc=5",
+  "medio": "Telediario",
+  "publicada": "2026-12-12T06:54:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Choque entre dos vehículos deja un hombre sin vida y dos lesionados en Cadereyta, Nuevo León Telediario",
+  "temas": [
+   "Seguridad",
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "750ad1fb52b2dc1b"
+ },
+ {
+  "titulo": "Entran en vigor cambios del SPEI el 14 de diciembre: hasta 4 pasos, verificación y envío con celular",
+  "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXR3aFJGMWQ2WWNqUjIwT2VGaUxGZlUzam83clQtRDVHamNtOEpIVWloV2dXcDhGWWh0TFVhMXlvSHoyc1ZLc29hNm1wWGk1TFZoX3A2VmQ5UnFwYm9QZE9FNm1Od3p2TlBVWkJPYkh6aG9JY2lWWUdpZWExMWtuOVZLaHZCbXJpbTE2MTVMVXZGbzE4TlZMcG1PcGlWUdIBngFBVV95cUxQbXR3aFJGMWQ2WWNqUjIwT2VGaUxGZlUzam83clQtRDVHamNtOEpIVWloV2dXcDhGWWh0TFVhMXlvSHoyc1ZLc29hNm1wWGk1TFZoX3A2VmQ5UnFwYm9QZE9FNm1Od3p2TlBVWkJPYkh6aG9JY2lWWUdpZWExMWtuOVZLaHZCbXJpbTE2MTVMVXZGbzE4TlZMcG1PcGlWUQ?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-12T06:46:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Entran en vigor cambios del SPEI el 14 de diciembre: hasta 4 pasos, verificación y envío con celular Milenio",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c6d78f8b9e7f3edc"
+ },
+ {
+  "titulo": "IP compara alza en la recaudación a empresas y desarrollo económico",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcnVrdDhpRmNXSFMwUnVJV0lkVllpSFpSRTBZblBLNDlsT2E0bnpzbjZKMi02QTdlbFFHLWZEcFoyUHdrXzEtU3N3WWZmdldBdjNBVnpsdllqRndQZVJkaVdwX2lWcFVvV0ZETkZEbXBxQ0JNU0F2R3E5UjRPbm05WnRwcXZ4UEUxNWg4WjhabWlMUXhXU1h6UlBRSHA4VzRheFBR0gGjAUFVX3lxTFBfVHZKSUNEMjlvcUhLN0JTWEFucXpTTFpET2praWZneUlhSXFJTVpOZFd2Uml6QmI0VXpmTmxiZDlIdjlRbHZ5MFEtVllfUGxTTVk1NXp5b3hXbjExeTRlNVlyV1ZtQ0xkNUtFeTA0SFN5RmJaVkFZdExSOWVMaExPMlRFMy1UaDBMWENHMkNnMlVja09ic2NLOFIwSHY3cUp0UE0?oc=5",
+  "medio": "MILENIO",
+  "publicada": "2026-12-12T06:37:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "IP compara alza en la recaudación a empresas y desarrollo económico MILENIO",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "f78d073d814dc72a"
+ },
+ {
+  "titulo": "Adrián de la Garza esperará coalición PRI-PAN para definir licencia y buscar gubernatura de NL",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmhQdWJsMGI2SEhWanlITGt3VGN1c0lyT2xBVEhiRXBCRVJMaTBKOGN1d1JUdW9SOWlVdm9nOGlkWE5pTW13OVVFQ3hWSmdRWXBWNUp6ZG9VaTlyakNBSjJUdDFGVnoxcjc2MHphQWVYRXZvb2JXTlp5RUdBWkFrTzVQNFlfMmhKMTJhWWZId19LSXRJTzRJOHVyUTZDMG9FdU9j0gGjAUFVX3lxTFBZZHpTek1SbG9PLXR4VFRDa3FZZzNma2dyeUFaUGhnZFBUTkpyaTlPQkdDeXJpRjAyd3FySWhxUDZZOTV5dTBJdGkwX2l1V2FIci0ya3ZLR0JDTldSd1NTV2lZNVdmbi1xeFVkRUxOQTBvaFJzaGFpOFVMUUlzeC1ZQ0M2SjQ0aFJyU1dON3o4RXFoYi1pY0o3Vzk2VWlieFNpaHM?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-12T06:27:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Adrián de la Garza esperará coalición PRI-PAN para definir licencia y buscar gubernatura de NL MILENIO",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "f0b9bc2be03c4e1d"
+ },
+ {
+  "titulo": "Peregrinos asisten a las Mañanitas en la Basílica de Guadalupe de Monterrey; con saldo blanco y presencia de autoridades",
+  "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcExnbkJuTG4tV2ttVkU3R0dKTkUwblIyamVGcGMtVnFEMS1yVmpnU3VpcXBMbG9zc3d0QU5RTXhCQ2VwemxiLUxST2ttVUZHYU9CLVlLNnpxeTVqbzZJSG1rS1pRQ0JPUnRRRU5BTm5GVk8wbEV0OUdZY0k1QTdJMTh1UHpaWERGMm9uYTU4UmF4NE1SNXlJXzZSU2NBQdIBngFBVV95cUxPU2pxaHczMWdpM1dWNlZqT2tzdDh2Q0tTSXIzZTRvZ0Mtbnl1UzBycEdrS2h1M3VLWGp5MGxZeHlBVHRBVjY4Y1otSG5zNjlsVl9WSzNYT0FuU1NhR3d3d0xSTVJoeGxTMjRHcjEwSkU5bTdsLXB1MDhpSXB1NUpwUmMzekJRRnRxWjQ5ZEFWZ1g3UFR5RnlIRmRDZHV4UQ?oc=5",
+  "medio": "Telediario",
+  "publicada": "2026-12-12T06:23:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Peregrinos asisten a las Mañanitas en la Basílica de Guadalupe de Monterrey; con saldo blanco y presencia de autoridades Telediario",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "8b219e09d4780576"
+ },
+ {
+  "titulo": "Travis Scott llegará por primera vez a Monterrey con el Pal Norte 2027",
+  "liga": "https://www.posta.com.mx/nuevo-leon/travis-scott-llegara-por-primera-vez-a-monterrey-con-el-pal-norte-2027/vl2288066",
+  "medio": "Posta",
+  "publicada": "2026-12-12T05:55:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "94b4766c2c6cc4c3"
+ },
+ {
+  "titulo": "Santa Claus en Bioparque Estrella: horarios y actividades en Monterrey",
+  "liga": "https://www.posta.com.mx/nuevo-leon/santa-claus-en-bioparque-estrella-horarios-y-actividades-en-monterrey/vl2289957",
+  "medio": "Posta",
+  "publicada": "2026-12-12T05:54:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "31fb9a2ac69ce1aa"
+ },
+ {
+  "titulo": "Precio de la gasolina en Nuevo León hoy sábado 12 de diciembre: ¿Cuánto cuesta el litro de Magna y Premium?",
+  "liga": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQamYxRjhLQTg3SENNdjNpZWpEazIwZ3oyeFdwZ3h4MEdMMHhXa1VPa09EVU9wdkNYWWRUUWJ6aVhCeDh2YjRRc0haRTN1cjlTUWFicGtqQW5DMjZVMzdZSHJSOXBuQnA5VE1lWnNTVVlDX3pyMFU4bTNoU2h4ZjBxNDhPdk1nSTVUNEZPSGdnRFJ1Sk0zNmU0MHR0NXEyR0hVVEFESmNWSE00ckhlMzB5cTE2RzJmdEVJUF9FN1RXUTd4dXJ4dlM2NC1nZGltUHhRZmZfMTM4RjRHbkpVNEkwa9IB-wFBVV95cUxQY0FkZWV5bVk2dFA4Sk1fNnViRnI3TVRPRWs5dlZncm4yeGU2THhjcnZ6Z1FlMFhCOEV5WlFEUTAxa0NtaTMyd2VPWUdZYjFoRTZ2bFZnNVNhY29hWnJva1hqM0pEZkkwMEUxTGV2Z0NmU2JiNGY3OTJJakphM29MTkZPanhTSEItWks4STBkUGdiRWFGejdiMGtOUWgtWEdhdUxsTjRRV190R1lGTi1iZTBiRmFneVA4dUlxZDIxRWg2R2M1OGU4dkRROXhrSW5LZWpYWDFOVTBGVmNqNlRoaEpTb2xCOWR1U3hMMjRiX2tCQUktWS1ZUk9DWQ?oc=5",
+  "medio": "Infobae",
+  "publicada": "2026-12-12T05:31:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Precio de la gasolina en Nuevo León hoy sábado 12 de diciembre: ¿Cuánto cuesta el litro de Magna y Premium? Infobae",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "3e1afcc864550b73"
+ },
+ {
   "titulo": "El mágico mundo de Nuevo León",
   "liga": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aUXZDT3pDakhEU1g4OHprRUVGaHhxd0dyR05tQjVjRHVZY3RVR29Ca2VGRmVMMU1kS3JfbVltNzJqRGlSNHJnbkUwSlNzT2VBZG5UUmpRWVZ4TE9LbVFzVTRxZUdhT3d2b3JuN2RwNlpZaTNhT0R3?oc=5",
   "medio": "El Universal",
@@ -54,6 +503,34 @@
   ],
   "local": true,
   "id": "0f663603c6ecdbfa"
+ },
+ {
+  "titulo": "Samuel no debe poner a Mariana, dice CSP",
+  "liga": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZamNRUWZlOTF1a0FxQUF1UkpIVzU0aTcyczQzVlF5YjUwYzNoZDNldkYyZnJsV3ZRNnBvRW5XcDJSYUZSdlNWc2dqT2dFTzR0WFZEcmFCSmJhM3c0V3V6cEVVTlZXWmxPSFM0QXhhQUtfQTU2V19CNm5GV0RoZw?oc=5",
+  "medio": "Reforma",
+  "publicada": "2026-12-12T05:14:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Samuel no debe poner a Mariana, dice CSP Reforma",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "5e7023ed3a9d7ae0"
+ },
+ {
+  "titulo": "Futuro",
+  "liga": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NVpJdTExQVdZcU03STFQa3phMGRHU3Q2NktKNG5EaFBROU1hOFRPQm1Sd2Z0bEF1VFhXM2tuR3U3TWRXa1pPNnRpTGNUMHEtWUxkWTZfNkpteWtCMzZv?oc=5",
+  "medio": "El Norte",
+  "publicada": "2026-12-12T05:09:22-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Futuro El Norte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "daa24f3311dfe5d8"
  },
  {
   "titulo": "M.A. Kiavelo 2026-12-12",
@@ -310,6 +787,20 @@
   "id": "3ffe23d69b4cd33b"
  },
  {
+  "titulo": "Mariana Rodríguez, candidata",
+  "liga": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGUxYUQzMWxzVm1LR2VrZ2F2QzQyNEpqM3l0SUV4SXlWWE51cVFLZkdRejZlYTFvZ3loTGw2Nm1QMFFqeHZpcW85Vk84amlzUnlYQlFnWXNVWHNaQmc4MUNDWFByVTdUbVFKNlpGYnIzUWhyU2htTUptcU9VWmJDZmRkTDnSAYoBQVVfeXFMTzhlMDk1cUJvWkNQUlZIaktUX1dYcTNzZWJOQ0VyLW1EWXh0b0dzV3h1ZVFkNUtkbHR0d1hFNER1QWJnR1hLWHpMX2ctWndmU1Q3SXl3WXp1T2w5Y1BibzA5SWlHOG9xRnZqTjVRaTl0MnJIRFZTRlNjeGhBSHoyRjYxdmdmT1hVLUNn?oc=5",
+  "medio": "El Informador",
+  "publicada": "2026-12-12T04:20:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Mariana Rodríguez, candidata El Informador",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "175b9dd79fa44fe4"
+ },
+ {
   "titulo": "PT rechaza candidatura de Clara Luz Flores y designa a Jesús Elizondo como su aspirante en Nuevo León",
   "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeFRsT0RBTVlwak5iZG5GQkRacXhPTFI3OTBVQ0U3bUpYVXlGNk1uVy1lUlkwVkFiSHhvN1FEVzNrQWVxSXdXRzNtREdXdEpvSGZ3U0ZaNzdxZkNObjhDTzE0ek1FcXl5ZHdpcUpjektiSTh4SVpoaEoyS1JfVTJvcTNaTm1YOENwNWhNbmpyV3ROaTJNRWZzLVExRGU2OFYyenFuc1ln?oc=5",
   "medio": "MAGMA Noticias",
@@ -462,6 +953,20 @@
   ],
   "local": true,
   "id": "f5e576f493162b79"
+ },
+ {
+  "titulo": "Evita Senado de Estados Unidos cierre parcial federal",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdldNQVI5YWppQ0E5dTFWTUhJTGJTMk10clFtOTNmRU9sR0p3VHh1UFI4R1o2cmJIVTlKTDlsdTFJd1dyV3JaSmt2UG56aktnTUtFYXNLTnF4eFFqdTFUakRzWWswZV9wOHgzUlprdkJUMS0yUkRGTkxzNFNJV0ZBMHZra0U0RDY1N1NHVkRwZlpSbmVWSkJJQzY4MEVLcndvMGNjT0lGUEI?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-12T02:06:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Evita Senado de Estados Unidos cierre parcial federal El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "6a059920cff0d998"
  },
  {
   "titulo": "Cantan Myriam Montemayor, Tatiana y Priscila en Basílica",
@@ -856,6 +1361,20 @@
   "id": "4eaf954dc270e0d9"
  },
  {
+  "titulo": "Clima en Galeana, Nuevo León por horas",
+  "liga": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YSlkybXVhbGVNM3RscmdZWHh4ek9BdTQxMGdLXzZqZ2x1aHBsTW9kdWMwRExGeU1HaXNnRXpnekppUVlfMkEtazJFT3NtVUhzLWc4cnBvQ3VvcWVaSXUyOE5KZXhaXzkzUU9ER0F4M013R0NUd3c?oc=5",
+  "medio": "SpaceRef",
+  "publicada": "2026-12-11T22:19:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Clima en Galeana, Nuevo León por horas SpaceRef",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "0a7849d2d310c5ae"
+ },
+ {
   "titulo": "VIDEO | Extranjero visita la Basílica de Guadalupe en Monterrey y queda asombrado con los matachines",
   "liga": "https://www.posta.com.mx/nuevo-leon/video-extranjero-visita-la-basilica-de-guadalupe-en-monterrey-y-queda-asombrado-con-los-matachines/vl2290107",
   "medio": "Posta",
@@ -968,6 +1487,21 @@
   "id": "28f0c292635eb6b1"
  },
  {
+  "titulo": "Despliegan policías por inundaciones en Tosagua, Ecuador",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWozZUxrZUVFMFFvTUVOMjNEODJQN21LVEJ5UmZrUmphajV1bG5CeEdiUF9TTjZpMDhtVm9KTVpHcWlDYWpDYmF3WUVKVVB5eGZ6OW9FNnFyanAtdEJlTDk4Tmt6Y0h2dG1SZ1BOOWp5WHpYa2dhbEx1TExCSDgzWHZaOUF2OUVlV1FtUjRZaXJkbW5xbnlzaWFJSmxXaGh3d1JsYkF5YVMwLTA?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-11T21:45:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Despliegan policías por inundaciones en Tosagua, Ecuador El Horizonte",
+  "temas": [
+   "Seguridad",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "c19d22c918518374"
+ },
+ {
   "titulo": "¿Puede perder México el grado de inversión?",
   "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSWRkb3htMnBkeTB2SFBiYVdXQ1BGVzlTWUtfRUlocnJTczVOZExycV9DcnFDTEpibjJkZElvXzFhenAxSnoyNVRNcHlWaVNZM3dYYjItOUczNl8wZ2ZZLW1fb1NkdFM4UFhrWGxCbGFPSnlUcy1YUUk3ekZHYWVPdVBvdjcwYXhnUFhXLXkzUHFDZkpYWER0OExpOGt3dm5CZjdZZnNvVQ?oc=5",
   "medio": "El Financiero Monterrey",
@@ -1011,6 +1545,34 @@
   "id": "d3c6b30dbef4e21e"
  },
  {
+  "titulo": "Mexicanos en Ucrania: Rusia niega reclutamiento",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbTZpVHEtR2E3Z2xvWFY2b25oWDE3Ykh3OG5JNnJUUWJrRmRfSEo2eC14RkxpcUZaVDRMV1hVa1h2aE1yWmtWR01DQnlNeGNxZmdXcWpTV1dLSjE0bl9qMEJQRGhwZFc1YmNEN3JmNlZpYXRyMnZpVHpOc2NzZHdvbWdhSk5QVW9rMkU3R0tIVC1RRmNmNmRxajVKQ2o2TTlBTHFYZk1ZbXIzRTIy?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-11T21:37:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Mexicanos en Ucrania: Rusia niega reclutamiento El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "d909357b0ceaf71a"
+ },
+ {
+  "titulo": "⁠¿Cuándo juega México en el Mundial Femenil de Brasil 2026? Fechas, rivales y más",
+  "liga": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc0EwQWljNURMVnR2TVNfUEdKNUFzNlNSUFZkNXBscmVKVkpTTW00S3VwYXZYcFpBclBEamFrSWNSc3RfQ2p5WFVNS0RsNG95dVI4TFhka1hwaEhCLTh3OHBRYnhtSTFmYV8xMWRHUmNOODdTekFUMWVILXppZTBUc0oxREZmcmY0aXV4WDVLTjBPWTBQel9DRXBuM25HbXBkUHFsTUNDSE5OZ2ZCZ0lZS2RlbW5HTkFSWHZhSVdLWVVfd09feEpV?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-11T21:36:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "⁠¿Cuándo juega México en el Mundial Femenil de Brasil 2026? Fechas, rivales y más El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "0385632bd5992561"
+ },
+ {
   "titulo": "Adulto mayor de 74 años muere tras manejar herido de bala varios kilómetros por avenida López Mateos en Zapopan",
   "liga": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTM1dDlvWm0yMTYyOFZFcl85R2JKUG9jVkpxT2FaVnVEQnI2bHFwdnktM2VubFZPdXZtUUI2OVdmMFhfcEhDZndxemZ2VWVrVU1ZMUJldE5zMm9jSTFJWG50OE5FZlVVakw1eXdScDkyY0QxdGNyc00yV2g2RElLaEU1V3VqSXFmMk5NZzZ4SUXSAZABQVVfeXFMTWttNHIwbXJ2Wll3aGVxSnhaLUFVRmVXVlo3aXZ2NXNpMjN4Um02UWVrdTZPbGlldVNhX2ZOVldIczNSUXZOSF93a2ZvcVRzcW5qMmt1QnpjRjdDbnU0THFnNDktUVgzbkx3bXppZXRXaDNUbGszZ2t1TUtxT3BEUlZqSDA0akdxbC11aDh6Y3lK?oc=5",
   "medio": "Telediario",
@@ -1051,6 +1613,20 @@
   ],
   "local": false,
   "id": "5183a608c26faca6"
+ },
+ {
+  "titulo": "Tiroteo en el Centro Islámico Da’Wa en Milwaukee, EU: Atacante fue un joven extremista de 19 años",
+  "liga": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUUJwM1pFNm9kWlpVWUJyUUlFQjFjYmdUR2EtbUliRDhOYkxjeWU1ZUM4SFRaWGRMUW05ejZUMXVSa0w5R0I2LTU1NHpYN3UxWXNYczBpc0pGeFAxVUhTYjlJN2kwN2xiaXMyb2FJaUlEQ19pdkdhZUMwd054cTcwbGQ2cm1DV2k5QXZpYTdXclItNm5aaVVncEdkTDJuMk1Gd21mM09fQUJhNzZFNElTTGhSTHh2MVRWRWhBVlVDaWFhWTRHb1dnTE1WWHFldy1EWm1RaE1zT3FzaVNX?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-11T21:33:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Tiroteo en el Centro Islámico Da’Wa en Milwaukee, EU: Atacante fue un joven extremista de 19 años El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "3f0f2ac09ac99a5c"
  },
  {
   "titulo": "Muestra Lady Gaga grabación para el juego The Witcher 4",
@@ -1107,6 +1683,20 @@
   ],
   "local": true,
   "id": "bb29b233aa4ffd76"
+ },
+ {
+  "titulo": "Helicóptero Black Hawk traslada a dos menores lesionados en Edomex",
+  "liga": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRVI3bkxaLUZ4Q3A4R0w2VENQMlJkcjEzemx0NHR5dndpR3Q4MnN4dF95Qk10Wk51blQ1eUFWamR3ekE2S0MxaXZVVW5IRTFtYWhhcDJDcE8tcTh6Z0hQSDV5NG1fYjZzSl85elZvM1RGU3hoQ1FoN3ZUOGhWQWE4amFjRE5NOWozQ2t3Z25kUDjSAZABQVVfeXFMUEVSN25MWi1GeENwOEdMNlRDUDJSZHIxM3psdDR0eXZ3aUd0ODJzeHRfeUJNdFpOdW5UNXlBVmpkd3pBNktDMWl2VVVuSEUxbWFoYXAyQ3BPLXE4emdIUEg1eTRtX2I2c0pfOXpWbzNURlN4aENRaDd2VDhoVkFhOGphY0ROTTlqM0Nrd2duZFA4?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-11T21:00:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Helicóptero Black Hawk traslada a dos menores lesionados en Edomex Milenio",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": false,
+  "id": "71b74d2f78121856"
  },
  {
   "titulo": "Elecciones 2027: Morena designa a Clara Luz Flores como precandidata única en Nuevo León",
@@ -1447,6 +2037,20 @@
   "id": "68943a55010f042e"
  },
  {
+  "titulo": "Antonio Rosique",
+  "liga": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zcjQtQjBVSXk5c3hGTi1ITGFzSlNUcTdzdWhkckMtNE5zSGxqRVpfR2Q5V0d6U1ZmSVRGVUpTbXNjYlJReFpCWEdFYUF4S1c5ZXZtb0Y5MWVqMnlHYVpxWmJubHg2ZDRhNVFrbDRvYnpvWjQ1RGc?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-11T20:26:11-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Antonio Rosique El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "9c9b44c4dda50a23"
+ },
+ {
   "titulo": "Aprueba Comisión Anticorrupción continuar juicio político contra Samuel García",
   "liga": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWtRTU5DX0NiZmpfeFp5TDg3RzdzcWV3ZUhpaFNZSU1WU205NkFVZDc2c2Z4YWFQZnY4R1l6SjUza1VqaFFtaWI4YWhoZ2cyUzUwMVlHQWxQa1A4S1VBS1NmcV96VjcwSHZ5QWRVSzZzdVZrZ3ZkU0dHUjQyaVpuX0Z1T3VfdWw1YWhEYmQ4c19kd3hXb2wzNUlxRFV0SUY5eUw4SGNPQlRXT2tPOTg0MkhB?oc=5",
   "medio": "Noticias Nuevo León",
@@ -1545,6 +2149,20 @@
   "id": "1ab2bb8b589490f2"
  },
  {
+  "titulo": "Fiscalía confirma muerte de hermanas desaparecidas en Chihuahua",
+  "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVlpOWUtWUzB5VGFJQS1ubE5iWktzc1VCLVd5c1p0YVFXcHpIcG8yaE9BRjVXdHdVYm56MFltVmpJYzZmYTUtMDJmZms0dnA2bFdlZ3FOUnJWd1k0MzRKdkkyX2RJUHdSelVMSzBsWWt5aGNFTUVpeE81ZmR6bkJuelh2bi1VeDlCazdpOEFMTF9ySnE2VXpQS2RObWpTajlNV0ZOUVFnYWJXQzIwd3I4?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-11T20:08:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Fiscalía confirma muerte de hermanas desaparecidas en Chihuahua El Horizonte",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "71c00316e044e324"
+ },
+ {
   "titulo": "PT rompe con Morena y respalda a Elizondo en Nuevo León",
   "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRThFQng0OW04T3M3WlNFdWcyajBfMUNJbHFxU3pRMUlhZWtmVk5xQkhsaTdxUDYwUTZUM2FWWlZ4ZksteVFCbTNUZ0sxLXdyX2FJU1Fya19OU0RRRXhIS3RfcHpyWU4tMnBsODdtaEZvTGcyV0dWek0ybzV6Zy0yWUczd0xMSnlwZHljLVJrbEVoNlBtaHJFbHprY01DcVB1Nkw0cEJSUQ?oc=5",
   "medio": "Netnoticias.mx",
@@ -1615,6 +2233,20 @@
   "id": "10e4949743060c20"
  },
  {
+  "titulo": "Condenan a tres años de prisión por sustraer a menor",
+  "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTlRCT2xOZmxWTklnY0d4N19KRWN3TE9fVlkzM2ZTVk8zZU5Sb3hqTG1PQ2J4NWwyMVRYT3Zfb0pmRFZiMkVjcVUwMktyRnlsYVRkakxLcjZwTUd5elJlWE1FNnA1VmgyY2RSb0NrNm9jWE5LSGVYTThjUTZKNHZTZ2VEcXZOTGZqc0szaWVpc0t1ZjBMT3ZKSnFINHMwWUw2QWZQZUVITQ?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-11T19:45:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Condenan a tres años de prisión por sustraer a menor El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "49be962cbd1146a1"
+ },
+ {
   "titulo": "El PT rompe con Morena en Nuevo León",
   "liga": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SbElpNmdGNk96QlljNGxKel93b3J1Zm8yeHVfMm9TTF9ia2NUM3E2YTFWMWRKZlc0SjJDdm93aUlQTlJZd05UZzFMQXZwaUJQUlc0aFV5UGpnT290WjFjY0ZJd2xtQmZETzdQdk9lS1pyU2Ix?oc=5",
   "medio": "Código Magenta",
@@ -1683,6 +2315,34 @@
   ],
   "local": true,
   "id": "487dc6db4286e274"
+ },
+ {
+  "titulo": "Viral: Hacen réplica de la casa de UP (VIDEO)",
+  "liga": "https://horacero.com.mx/viral/casa-de-up-globos-arizona",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-11T19:34:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Una réplica de la Casa de UP se elevó con más de 600 globos de helio rumbo a Arizona en un intento por romper un Récord Mundial Guinness. The post Viral: Hacen réplica de la casa de UP (VIDEO) appeared first on Hora Cero Web .",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "28ca4b1c795e6f82"
+ },
+ {
+  "titulo": "“Gobierno de México protege a 680 periodistas y refuerza acciones por la libertad de expresión”: SEGOB",
+  "liga": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbGF2MkNiOVQtMTE3R0pPTHFoYWVic2VRenlfSmZSZEtCQ3JQcVZhbWZGdGNnSVpmWlBTOVR5VXhoNXlGa0lzLWN0VncwSm01QkRqT0QzZ29DaHk1d19za19oZ2F6bGVDVmJ3V2JtS0xDMXJGUDdNZ2ZweDNtRko4c3A3VUhuV2x6OGFTRDZYaFVpeERVYjZOTmtTT1dHeWNQaWtCMmRqa3BQTjNPNDNhWFAzempWczV5QWJac21ka3BoaXJCSnBScVdZU3hUVDNqZVYwUXVCZU83ZUd1U1ZhUHZlUFEtMlI0bzRtbVBR?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-11T19:33:28-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "“Gobierno de México protege a 680 periodistas y refuerza acciones por la libertad de expresión”: SEGOB Reporte Indigo",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "d51276ff36c72781"
  },
  {
   "titulo": "Llega Joy a Monterrey con espectáculo 'El amor de México'",
@@ -1896,6 +2556,34 @@
   "id": "e48f4a2fdc7744bd"
  },
  {
+  "titulo": "“Operación Enjambre”: Busca a los alcaldes de Malinalco y Zumpango Evadidos de la Justicia",
+  "liga": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hxcVNrVmtEazhtbkJHVXpwdFowRUVCYlZ6T2lhaW5kajY3NWp4OXdxQkpncEh1S09FMnNkaHpMR0pvM2JqXzhIWnQ2dDJ1REdWSzZEc1pZT3ZOOHZOVDhvaGdlb1lvX3UtZmQ1RHRMcm1nMDdDUjlEREtxQVFaV2tCSU5lQnhnVVBPUmpzLUhob1pyZElsdTdCcGVZMVRzUjJZRVhac3hiZWRZcW1CQ0x3Nm1CR1lUWG04RndTYU9PS2JJYzU0YU5PUm5taXlwRjF0UG9penpRa0NH?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-11T19:02:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "“Operación Enjambre”: Busca a los alcaldes de Malinalco y Zumpango Evadidos de la Justicia Reporte Indigo",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": false,
+  "id": "1cc2ff072ddf5ff1"
+ },
+ {
+  "titulo": "Luis de Llano cumple punto de su sentencia; ‘continúan pendientes tres’, dice Sasha Sokol",
+  "liga": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZlBzZ0ZLTExNMzFjeTJnLW8zUEl2bk1CQjNSVmlGT1F5VkN5NndSUmdqNXpTSE1yN19FY1J4aTJVb1JCZVpVTVNOV3lmdUprYjUxVFNPMGJNRmU5cmx1aWxIRHd0ZXhISW9XZUotTVBQZWNXeEQ2QUZ6dkFod2dLejNsNV9lN3pOYmxPakF4cEQwSWpUMGxJeUhRUU5LOU1TXzVOLWZ5T2Q4NTJKdnJQbnZJcmpSOUx4Z1BkWkY0bjZQLXFpaUhDZ3hZblVabjQ?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-11T19:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Luis de Llano cumple punto de su sentencia; ‘continúan pendientes tres’, dice Sasha Sokol El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "878b9fc23ea05b21"
+ },
+ {
   "titulo": "'Maestro Shifu' llega a la Basílica de Guadalupe y rompe en llanto",
   "liga": "https://abcnoticias.mx/tendencia/2026/12/11/maestro-shifu-llega-a-la-basilica-de-guadalupe-y-rompe-en-llanto-298274.html",
   "medio": "ABC Noticias",
@@ -2006,6 +2694,20 @@
   ],
   "local": false,
   "id": "1576c8c1f9ef3d16"
+ },
+ {
+  "titulo": "Temporada de Música 2026 I Encuentro y Diálogo",
+  "liga": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdmJ6dnBMdzNUMWR5Z2JKZzFQeldTcGhpaEtxQkxxWldwVEo2N3cydFI2YnJDbFdnT1pkblJTZm9KRE51NlZCeGc4RjFyUlJXVW15MXhiVlQtbVItNjhtd1NaanctRWF1SWM5YmFobUVvTHEzajdpNzJBdXVxODJXYWZKbw?oc=5",
+  "medio": "CONARTE Nuevo León",
+  "publicada": "2026-12-11T18:37:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-12T08:46:53-06:00",
+  "resumen": "Temporada de Música 2026 I Encuentro y Diálogo CONARTE Nuevo León",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "7b08364d04c02c9c"
  },
  {
   "titulo": "Un presidente con placa del FBI: la distinción que recibió Trump",
