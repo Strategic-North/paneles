@@ -1,12 +1,12 @@
 {
  "panel": "Sinaloa",
- "actualizado": "2026-12-12T08:46-06:00",
- "corte": "2026-12-12",
+ "actualizado": "2026-12-12T21:15-06:00",
+ "corte": "2026-12-13",
  "ventana": [
-  "2026-12-11T18:30-06:00",
-  "2026-12-12T18:30-06:00"
+  "2026-12-12T18:30-06:00",
+  "2026-12-13T18:30-06:00"
  ],
- "total": 161,
+ "total": 73,
  "fuentes": [
   {
    "fuente": "Noroeste",
@@ -31,7 +31,7 @@
   {
    "fuente": "Luz Noticias",
    "ok": true,
-   "notas": 494
+   "notas": 543
   },
   {
    "fuente": "Los Noticieristas",
@@ -96,12 +96,12 @@
   {
    "fuente": "Lado.mx",
    "ok": true,
-   "notas": 3
+   "notas": 13
   },
   {
    "fuente": "Noticiero Altavoz",
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "notas": 10
   },
   {
    "fuente": "Punto MX",
@@ -110,8 +110,8 @@
   },
   {
    "fuente": "Altavoz",
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "notas": 0
   },
   {
    "fuente": "Google News: site:debate.com.mx Culiacán",
