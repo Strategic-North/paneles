@@ -1,12 +1,12 @@
 {
  "panel": "Sinaloa",
- "actualizado": "2026-12-16T06:52-06:00",
+ "actualizado": "2026-12-16T15:40-06:00",
  "corte": "2026-12-16",
  "ventana": [
   "2026-12-15T18:30-06:00",
   "2026-12-16T18:30-06:00"
  ],
- "total": 230,
+ "total": 549,
  "fuentes": [
   {
    "fuente": "Noroeste",
@@ -31,7 +31,7 @@
   {
    "fuente": "Luz Noticias",
    "ok": true,
-   "notas": 348
+   "notas": 398
   },
   {
    "fuente": "Los Noticieristas",
@@ -50,8 +50,8 @@
   },
   {
    "fuente": "Ríodoce",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 522: <none>"
+   "ok": true,
+   "notas": 20
   },
   {
    "fuente": "Café Negro",
@@ -96,7 +96,7 @@
   {
    "fuente": "Lado.mx",
    "ok": true,
-   "notas": 1
+   "notas": 9
   },
   {
    "fuente": "Noticiero Altavoz",
