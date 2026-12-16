@@ -1,5 +1,753 @@
 [
  {
+  "titulo": "Aclara Fiscal Anticorrupción: Yo no he firmado inejercicios",
+  "liga": "https://www.elnorte.com/aclara-fiscal-anticorrupcion-yo-no-he-firmado-inejercicios/ar3334005",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:02:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "El Fiscal Anticorrupción afirma que no firmó el cierre de cinco investigaciones contra Samuel García por presuntas triangulaciones.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "ff4e6c7905aa894b"
+ },
+ {
+  "titulo": "Chocan otra vez fuerza civil y policía regia",
+  "liga": "https://www.elnorte.com/chocan-otra-vez-fuerza-civil-y-policia-regia/ar3334053",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:02:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Policías de Monterrey y Fuerza Civil tienen altercado en el Multimodal Zaragoza-Zuazua; Adrián de la Garza pedirá juicio político.",
+  "temas": [
+   "Seguridad",
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "020e07d887e7c4d0"
+ },
+ {
+  "titulo": "Baja Fitch calificación crediticia a Metrorrey",
+  "liga": "https://www.elnorte.com/baja-fitch-calificacion-crediticia-a-metrorrey/ar3333971",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:01:11-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Fitch reduce la calificación de un crédito de Metrorrey al detectar que transfiere menos recursos de los pactados para pagar la deuda.",
+  "temas": [
+   "Gobierno del estado",
+   "Movilidad"
+  ],
+  "local": true,
+  "id": "a90859640fcfa955"
+ },
+ {
+  "titulo": "Niega Ministro a Samuel suspender juicio político",
+  "liga": "https://www.elnorte.com/niega-ministro-a-samuel-suspender-juicio-politico/ar3334052",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:01:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "La Corte rechaza frenar el juicio político contra Samuel García por no entregar a tiempo el Presupuesto 2023; Congreso seguirá el proceso.",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "b9c31ba7d387e61e"
+ },
+ {
+  "titulo": "Reclama Samuel a ASF y le reiteran anomalías",
+  "liga": "https://www.elnorte.com/reclama-samuel-a-asf-y-le-reiteran-anomalias/ar3334024",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:01:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Un día después del congelamiento de sus cuentas, Samuel García acude en CDMX a la ASF sin cita y le reiteran de investigación en su contra.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "11601dfdec7ef757"
+ },
+ {
+  "titulo": "Avala Congreso Presupuesto, ...¿para veto?",
+  "liga": "https://www.elnorte.com/avala-congreso-presupuesto-para-veto/ar3334026",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:01:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "El Congreso local aprueba el Presupuesto de Ingresos y de Egresos 2027 para el Estado... que todo indica que será vetado por el Estado.",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "d07379d416e954da"
+ },
+ {
+  "titulo": "EU todavía no quita aranceles ¡y ya amaga con más!",
+  "liga": "https://www.elnorte.com/eu-todavia-no-quita-aranceles-y-ya-amaga-con-mas/ar3333960",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:01:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "EU no sólo no ha considerado retirar aranceles impuestos a sectores estratégicos en México, sino que ya contempla nuevas tarifas.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "7f7d502353d30530"
+ },
+ {
+  "titulo": "Sufre 73% de maquila por devolución de IVA",
+  "liga": "https://www.elnorte.com/sufre-73-de-maquila-por-devolucion-de-iva/ar3333989",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:01:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Los retrasos o rechazos en sus trámites de devolución del IVA ante el SAT tienen afectadas al 73% de las empresas con programa IMMEX.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "fa8634f7e1bab75f"
+ },
+ {
+  "titulo": "Conservan en INE a ligados a Taddei",
+  "liga": "https://www.elnorte.com/conservan-en-ine-a-ligados-a-taddei/ar3334027",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:01:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Tras polémica en el INE, red de funcionarios ligados a Taddei, su familia y Hernández Casillas permanece en áreas clave de Administración.",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "9b7ed42601500497"
+ },
+ {
+  "titulo": "No seas el 'Grinch': disfruta a los tuyos",
+  "liga": "https://www.elnorte.com/no-seas-el-grinch-disfruta-a-los-tuyos/ar3334020",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:01:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Expertos sugieren dejar el celular, respetar diferencias y valorar la convivencia para disfrutar las reuniones navideñas sin ser un Grinch.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a538cdd1a83a6d1d"
+ },
+ {
+  "titulo": "Se les alejan grandes a los Tigres",
+  "liga": "https://www.elnorte.com/se-les-alejan-grandes-a-los-tigres/ar3334006",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:01:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Cuando Tigres llegó a 8 títulos en el Clausura 2023, parecía que se encaminaba a los grandes ganadores, sin embargo, ya se le alejaron.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "24b35e20d7136ea2"
+ },
+ {
+  "titulo": "Regalos Geek",
+  "liga": "https://www.elnorte.com/regalos-geek/ar3333043",
+  "medio": "El Norte",
+  "publicada": "2026-12-16T05:01:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Si buscas un regalo para alguien que siempre lleva un objeto curioso en el bolso, aquí tienes ocho ideas que estimulan la creatividad.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "cd28aa6271a15935"
+ },
+ {
+  "titulo": "Samuel García pone en la mira a 'Mike' Flores y a su hermana Marcelo",
+  "liga": "https://abcnoticias.mx/opinion/2026/12/16/samuel-garcia-pone-en-la-mira-a-mike-flores-y-a-su-hermana-marcelo-298663.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-16T05:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "bee3438496eca110"
+ },
+ {
+  "titulo": "Preocupa a ciudadanía seguridad y servicios: Flores",
+  "liga": "https://www.elporvenir.mx/local/preocupa-a-ciudadania-seguridad-y-servicios-flores/1054158",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-16T01:56:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Flores Serna encontró que la seguridad y el mejoramiento de los servicios públicos municipales son la principal inquietud de las familias",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "613e03f246f7c77e"
+ },
+ {
+  "titulo": "Veta Samuel delimitación de García y Monterrey",
+  "liga": "https://www.elporvenir.mx/local/veta-samuel-delimitacion-de-garcia-y-monterrey/1054142",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-16T01:54:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "El gobernador usó su derecho al veto nuevamente",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "bdb4f548fb3e2ae4"
+ },
+ {
+  "titulo": "Llama AyD a negocios acreditar el manejo de grasas y aceites",
+  "liga": "https://www.elporvenir.mx/local/llama-ayd-a-negocios-acreditar-el-manejo-de-grasas-y-aceites/1054133",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-16T01:52:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "La paraestatal pide que se incorporen al Manifiesto Digital.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "f06d0494f605ef39"
+ },
+ {
+  "titulo": "Piden castigar a responsables de irregularidades financieras",
+  "liga": "https://www.elporvenir.mx/local/piden-castigar-a-responsables-de-irregularidades-financieras/1054122",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-16T01:49:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Solicitan que las investigaciones sobre una posible triangulación de recursos públicos lleguen hasta sus últimas consecuencias",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "5b172ae80f44e078"
+ },
+ {
+  "titulo": "¿Ya llegó el invierno a México? Esta es la fecha y hora del solsticio de 2026",
+  "liga": "https://abcnoticias.mx/tendencia/2026/12/16/ya-llego-el-invierno-a-mexico-esta-es-la-fecha-y-hora-del-solsticio-de-2026-298644.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-16T00:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "fee4a77a35e5bc92"
+ },
+ {
+  "titulo": "¿Se aleja el dólar de los 20 pesos? Así cotiza hoy 15 de diciembre en México",
+  "liga": "https://abcnoticias.mx/negocios/2026/12/16/se-aleja-el-dolar-de-los-20-pesos-asi-cotiza-hoy-15-de-diciembre-en-mexico-298642.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-16T00:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "2a67afa8938a0ff3"
+ },
+ {
+  "titulo": "Clima en Nuevo León HOY miércoles 16 de diciembre de 2026",
+  "liga": "https://abcnoticias.mx/local/2026/12/16/clima-en-nuevo-leon-hoy-miercoles-16-de-diciembre-de-2026-298669.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-16T00:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "4f336a219ef417fb"
+ },
+ {
+  "titulo": "Tiene Tigres casi cinco meses buscando nuevo director técnico",
+  "liga": "https://abcnoticias.mx/deportes/2026/12/16/tiene-tigres-casi-cinco-meses-buscando-nuevo-director-tecnico-298653.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-16T00:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "47d2b6734769fbe1"
+ },
+ {
+  "titulo": "Migrante detenido por ICE explica cómo cantó 'La Chona' con agentes",
+  "liga": "https://abcnoticias.mx/tendencia/2026/12/15/migrante-detenido-por-ice-explica-como-canto-la-chona-con-agentes-298668.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-15T23:33:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad",
+   "Migración"
+  ],
+  "local": true,
+  "id": "43964f4f260ba698"
+ },
+ {
+  "titulo": "Cámara de Diputados Podría Iniciar Desafuero contra Samuel García si lo Solicita la FGR",
+  "liga": "https://www.nmas.com.mx/nuevo-leon/politica/camara-de-diputados-podria-iniciar-desafuero-contra-samuel-garcia-si-lo-solicita-la-fgr/",
+  "medio": "N+ Monterrey",
+  "publicada": "2026-12-15T23:18:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "43b96464deb8a530"
+ },
+ {
+  "titulo": "Sheinbaum cierra gira en G20 y Dresser pide disculpas por crítica",
+  "liga": "https://abcnoticias.mx/nacional/2026/12/15/sheinbaum-cierra-gira-en-g20-y-dresser-pide-disculpas-por-critica-298666.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-15T23:12:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "6cbf4d371418e240"
+ },
+ {
+  "titulo": "A Mariana Ochoa le falla el playback en Sale el Sol con villancico",
+  "liga": "https://abcnoticias.mx/show/2026/12/15/a-mariana-ochoa-le-falla-el-playback-en-sale-el-sol-con-villancico-298665.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-15T22:56:38-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "a4f8e9eaee6b669d"
+ },
+ {
+  "titulo": "Pelea pequeño boxeador de Tepito por llegar al Óscar",
+  "liga": "https://www.elnorte.com/pelea-pequeno-boxeador-de-tepito-por-llegar-al-oscar/ar3334013",
+  "medio": "El Norte",
+  "publicada": "2026-12-15T22:54:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Damián López, joven boxeador de Tepito, acaricia el sueño del Óscar con 'Para los Contrincantes', corto respaldado por Hayek y 'Canelo'.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "af701bf0c4b741b6"
+ },
+ {
+  "titulo": "Zelenski ofrece renunciar si Rusia termina la guerra con Ucrania",
+  "liga": "https://abcnoticias.mx/global/2026/12/15/zelenski-ofrece-renunciar-si-rusia-termina-la-guerra-con-ucrania-298664.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-15T22:32:53-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c37b8c9acc14f03e"
+ },
+ {
+  "titulo": "Va Roque Yáñez a Secretaría de Innovación en Monterrey",
+  "liga": "https://www.elnorte.com/va-roque-yanez-a-secretaria-de-innovacion-en-monterrey/ar3333986",
+  "medio": "El Norte",
+  "publicada": "2026-12-15T22:13:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Roque Yáñez asumirá la Secretaría de Innovación de Monterrey, pese a denuncias por presuntas irregularidades en permisos urbanos.",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "69bbc1af4adc2e31"
+ },
+ {
+  "titulo": "Detienen en Xalapa a Silem García Peña, apoderado legal de La Luz del Mundo",
+  "liga": "https://abcnoticias.mx/nacional/2026/12/15/detienen-en-xalapa-a-silem-garcia-pena-apoderado-legal-de-la-luz-del-mundo-298662.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-15T21:49:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "7ae5b9e3c420034c"
+ },
+ {
+  "titulo": "Ciudad Madero celebra posada en Hidalgo Oriente",
+  "liga": "https://horacero.com.mx/tamaulipas/ciudad-madero-posada-hidalgo",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-15T21:05:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "La emoción de escuchar su número y la ilusión de llevarse una bicicleta a casa hicieron de la tarde un momento especial para las niñas y los niños de la colonia Hidalgo Oriente, Hidalgo Poniente, Benito Juárez, Talleres y Ferrocarrilera. En el parque de este sector, el Gobierno M",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "75549602f792d2e9"
+ },
+ {
+  "titulo": "Sandra Pámanes de MC asegura que Samuel García no debe pedir licencia como gobernador",
+  "liga": "https://abcnoticias.mx/local/2026/12/15/sandra-pamanes-de-mc-asegura-que-samuel-garcia-no-debe-pedir-licencia-como-gobernador-298660.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-15T21:01:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Política y partidos",
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "b39fe24c2fc51dd6"
+ },
+ {
+  "titulo": "Recibe Matamoros reconocimiento histórico por desempeño municipal",
+  "liga": "https://horacero.com.mx/tamaulipas/matamoros-reconocimiento",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-15T21:00:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "El alcalde José Alberto Granados Fávila acudió a Ciudad Victoria para recibir el reconocimiento otorgado a Matamoros por su destacado cumplimiento en la Guía Consultiva de Desempeño Municipal, distinción que obtiene el municipio por primera vez en su historia. The post Recibe Mat",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "d859cf0161e1da8b"
+ },
+ {
+  "titulo": "Ferka vs Marcela Mistral en Ring Royale 2: fecha y detalles",
+  "liga": "https://abcnoticias.mx/show/2026/12/15/ferka-vs-marcela-mistral-en-ring-royale-2-fecha-y-detalles-298661.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-15T20:58:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "5b90c0a6a03ed3f5"
+ },
+ {
+  "titulo": "Rusia y Ucrania intercambian 500 prisioneros cada uno",
+  "liga": "https://horacero.com.mx/internacional/rusia-ucrania-prisioneros",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-15T20:57:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Rusia y Ucrania entregaron 500 prisioneros cada uno en el inicio de un canje a gran escala con mediación de Emiratos Árabes Unidos y Estados Unidos. The post Rusia y Ucrania intercambian 500 prisioneros cada uno appeared first on Hora Cero Web .",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "939d7bbab7d987fe"
+ },
+ {
+  "titulo": "Figuras de la cultura reciben el Premio Nacional de Arte y Literatura",
+  "liga": "https://horacero.com.mx/vida-y-cultura/premio-nacional-bellas-artes",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-15T20:54:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Creadores e investigadores recibieron el Premio Nacional de Arte y Literatura en el Palacio de Bellas Artes con llamados a valorar las raíces y la historia. The post Figuras de la cultura reciben el Premio Nacional de Arte y Literatura appeared first on Hora Cero Web .",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "efe158d21d400977"
+ },
+ {
+  "titulo": "Sheinbaum resalta visión de México para garantizar la soberanía energética en G20 Miami 2026",
+  "liga": "https://horacero.com.mx/nacional/sheinbaum-vision-mexico-g20",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-15T20:53:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "Durante su participación en la sesión sobre Energía de la Cumbre de Líderes del G20 Miami 2026, la Presidenta Claudia Sheinbaum Pardo resaltó la visión de México para garantizar la soberanía energética con eficiencia para mantener el desarrollo con bienestar cumpliendo con los co",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "ef6d79669d069efc"
+ },
+ {
+  "titulo": "Sorteo de la Siembra Cultural: Fundación UANL lanza su edición 46 con premios de gran valor",
+  "liga": "https://www.posta.com.mx/nuevo-leon/sorteo-de-la-siembra-cultural-fundacion-uanl-lanza-su-edicion-46-con-premios-de-gran-valor/vl2291446",
+  "medio": "Posta",
+  "publicada": "2026-12-15T20:51:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Educación"
+  ],
+  "local": true,
+  "id": "c62d6b42ac51bead"
+ },
+ {
+  "titulo": "Clínica de Salud Mental García: inauguración de un espacio vital para la comunidad",
+  "liga": "https://www.posta.com.mx/nuevo-leon/clinica-de-salud-mental-garcia-inauguracion-de-un-espacio-vital-para-la-comunidad/vl2291447",
+  "medio": "Posta",
+  "publicada": "2026-12-15T20:50:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "d4177540350f45c2"
+ },
+ {
+  "titulo": "Celebran misa a familia tras tragedia en avenida Aztlán; esto pasará con el negocio de hamburguesas",
+  "liga": "https://www.posta.com.mx/nuevo-leon/celebran-misa-a-familia-tras-tragedia-en-avenida-aztlan-esto-pasara-con-el-negocio-de-hamburguesas/vl2291434",
+  "medio": "Posta",
+  "publicada": "2026-12-15T20:49:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "29187c4aaa1f261b"
+ },
+ {
+  "titulo": "Britney Spears estaría muy afectada por documental de Timberlake",
+  "liga": "https://horacero.com.mx/espectaculos/britney-spears-afectada",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-15T20:44:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "El estreno de la docuserie sobre Justin Timberlake volvió a colocar en el debate público su antigua relación con Britney Spears y las versiones sobre su ruptura. The post Britney Spears estaría muy afectada por documental de Timberlake appeared first on Hora Cero Web .",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "d0396150b0218b5b"
+ },
+ {
+  "titulo": "Profeco logra reducción de 41% en contratos de adhesión",
+  "liga": "https://horacero.com.mx/nacional/profeco-reduccion-contratos",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-15T20:41:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "La Profeco acordó con ocho empresas de telecomunicaciones reducir en 41% la extensión de sus contratos de adhesión y mejorar los derechos de los usuarios. The post Profeco logra reducción de 41% en contratos de adhesión appeared first on Hora Cero Web .",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "238e8ddaed60fe7b"
+ },
+ {
+  "titulo": "Gloria Trevi, la primera artista confirmada para Domo Care 2027 ¿Cuándo salen a la venta los boletos?",
+  "liga": "https://www.posta.com.mx/nuevo-leon/gloria-trevi-la-primera-artista-confirmada-para-domo-care-2027-cuando-salen-a-la-venta-los-boletos/vl2291415",
+  "medio": "Posta",
+  "publicada": "2026-12-15T20:40:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "9b5c0c727036cdbf"
+ },
+ {
+  "titulo": "De Dolly Parton a Pedro Torres, personalidades que fallecieron en 2026",
+  "liga": "https://horacero.com.mx/espectaculos/personalidades-que-fallecieron",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-15T20:38:22-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "El mundo del espectáculo despidió en 2026 a reconocidas figuras de la música, el cine y la televisión de México y el extranjero. The post De Dolly Parton a Pedro Torres, personalidades que fallecieron en 2026 appeared first on Hora Cero Web .",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "833e2cbb5ceb3f44"
+ },
+ {
+  "titulo": "¿Y tú, qué harás con tu aguinaldo? No todos reciben esta prestación",
+  "liga": "https://www.posta.com.mx/nuevo-leon/y-tu-que-haras-con-tu-aguinaldo-no-todos-reciben-esta-prestacion/v-vl2291433",
+  "medio": "Posta",
+  "publicada": "2026-12-15T20:32:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "500751357823f32e"
+ },
+ {
+  "titulo": "Confirman segundo caso de estomatitis bovina en Sonora",
+  "liga": "https://horacero.com.mx/nacional/segundo-caso-estomatitis",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-15T20:29:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "El Senasica confirmó un segundo caso de estomatitis papular bovina en Agua Prieta, Sonora, y descartó enfermedades exóticas en el ganado. The post Confirman segundo caso de estomatitis bovina en Sonora appeared first on Hora Cero Web .",
+  "temas": [
+   "Agua",
+   "Salud"
+  ],
+  "local": false,
+  "id": "c0769a5e9c3869b9"
+ },
+ {
+  "titulo": "Solteros en Monterrey: estas son las actividades que prepara la Parroquia de Fátima",
+  "liga": "https://www.posta.com.mx/nuevo-leon/solteros-en-monterrey-estas-son-las-actividades-que-prepara-la-parroquia-de-fatima/vl2291345",
+  "medio": "Posta",
+  "publicada": "2026-12-15T20:28:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "55159aa2f34e2bb4"
+ },
+ {
+  "titulo": "Mariana Rodríguez defiende su precandidatura a la gubernatura de Nuevo León ante críticas",
+  "liga": "https://www.posta.com.mx/nuevo-leon/mariana-rodriguez-defiende-su-precandidatura-a-la-gubernatura-de-nuevo-leon-ante-criticas/vl2291431",
+  "medio": "Posta",
+  "publicada": "2026-12-15T20:27:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "e83cb0ffe2b46931"
+ },
+ {
+  "titulo": "Alimentos y exámenes: triangulación de recursos señalada por la ASF",
+  "liga": "https://horacero.com.mx/nacional/asf-triangulacion-recursos",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-15T20:20:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "La ASF expuso esquemas de presunta triangulación de recursos públicos en Nuevo León, Sinaloa y la UNAM que involucran empresas, funcionarios y despachos. The post Alimentos y exámenes: triangulación de recursos señalada por la ASF appeared first on Hora Cero Web .",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "55ab27d60ad6cc82"
+ },
+ {
+  "titulo": "Esta calle en Monterrey es ideal para encontrar regalos económicos por menos de 200 pesos",
+  "liga": "https://www.posta.com.mx/nuevo-leon/esta-calle-en-monterrey-es-ideal-para-encontrar-regalos-economicos-por-menos-de-200-pesos/vl2291259",
+  "medio": "Posta",
+  "publicada": "2026-12-15T20:13:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "c36fcdb067d161a7"
+ },
+ {
+  "titulo": "Cuba rechaza ruptura diplomática con Colombia y acusa sumisión a EU",
+  "liga": "https://abcnoticias.mx/global/2026/12/15/cuba-rechaza-ruptura-diplomatica-con-colombia-y-acusa-sumision-a-eu-298659.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-15T20:10:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "51de125dc9e0121d"
+ },
+ {
+  "titulo": "Club Duendes entrega donativo de $350 mil a Casa Simón de Betania",
+  "liga": "https://abcnoticias.mx/deportes/2026/12/15/club-duendes-entrega-donativo-de-350-mil-a-casa-simon-de-betania-298658.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-15T20:07:50-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "62e37271aa20f715"
+ },
+ {
+  "titulo": "Choque Frontal Deja un Muerto y Dos Heridos de Gravedad en Pesquería, Nuevo León",
+  "liga": "https://www.nmas.com.mx/nuevo-leon/seguridad/accidentes/choque-frontal-deja-un-muerto-y-dos-heridos-de-gravedad-en-pesqueria-nuevo-leon/",
+  "medio": "N+ Monterrey",
+  "publicada": "2026-12-15T19:58:22-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Accidentes",
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "c8da3bc9c5f449b8"
+ },
+ {
+  "titulo": "¡Sigue por los cielos! El tomate en Nuevo León golpea el bolsillo navideño",
+  "liga": "https://www.posta.com.mx/nuevo-leon/sigue-por-los-cielos-el-tomate-en-nuevo-leon-golpea-el-bolsillo-navideno/vl2291310",
+  "medio": "Posta",
+  "publicada": "2026-12-15T19:53:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T05:44:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "0f8237ee519c8274"
+ },
+ {
   "titulo": "Vázquez Ahued señala intención política en señalamiento de la ASF para afectar al gobernador de Nuevo León y a MC",
   "liga": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNck9DbkkxaW9Vb2VReVR6NjA2Qk9JMFdQcmt1bzlEdERJNTkxU2FVWVRzelpLbFlVdUYtSWsyTzJNLVlSV1dNTWNpdExBTG9MbVZvOU1fZl9HQXJEdnZmMWc3WDFFWjBXUGcxU1daUnRNdjE4TjZrVFJ6aURNRFNiX2o1V1dzSnFWTHRWQmhjUjREdk1wbFpuSHJQUWdKd1NFdjBQb2oyYk5XOTljZ2VpM3hLLWp4b0tjcFIwTjYtSkJVbXQ4cEJnNlBiQ3JKNUdMUDJSR0o5TFkyd09jMWZObQ?oc=5",
   "medio": "Talla Politica",
