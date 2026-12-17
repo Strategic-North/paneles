@@ -1,5 +1,608 @@
 [
  {
+  "titulo": "Refuerzan el operativo Diciembre Seguro",
+  "liga": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQzhHWV9lQVZnM0xNWFJwTXpMMWxwcWhuUXh5QVljUEhiUlBmbXJZWWxQaDJuc09HZ2ZzTmliUG5PcGszMVlYcWJma1lLOWZHTlB5ZVRQOUNkMENseXVTZWVCM21vOU9wdEdQSmZNNHR5NmhlVlprRW5JY0tmSDhnVmpjUU9GV2JkaWxBdTNqR1R6RnZy?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-16T23:50:03-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Refuerzan el operativo Diciembre Seguro AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "04b2e3a7b040e927"
+ },
+ {
+  "titulo": "Policías de Tijuana reclaman pagos pendientes y desmienten a la SSPCM",
+  "liga": "https://zetatijuana.com/2026/12/policias-de-tijuana-reclaman-pagos-pendientes-y-desmienten-a-la-sspcm/?utm_source=rss&utm_medium=rss&utm_campaign=policias-de-tijuana-reclaman-pagos-pendientes-y-desmienten-a-la-sspcm",
+  "medio": "Zeta Tijuana",
+  "publicada": "2026-12-16T23:42:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Alrededor de 250 elementos, activos y retirados, se manifestaron en Palacio Municipal y aseguraron que los adeudos no han sido cubiertos en su totalidad, pese al comunicado de la SSPCM, que informó sobre su liquidación.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "27ad7001409a2041"
+ },
+ {
+  "titulo": "Acuerda la UABC cooperación con Chile para proyectos de acuicultura",
+  "liga": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUkl2OENEaVhQWE9QRWNhbnRzU3lCRFFJRm4wUkQtdUxId2pOdDhEUzZwMVY3UWpOdEg4dWtBNF9PaF93WkdfdWp0SUJRZXY1N1daRS1BYnlGVzRtNmFLdWlDSE8xN3hOZ2l0VmtMVW9TMG5IVW5IMjZEN1lVMkJPbGx4MFQ4WlMxWjI5MXI4SDNPdXdqZ1dJazFxU3RTZUlkdXg1WUVnQjZ4RjRqVjMyXzNpX0Y5SzhJVlE?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-16T23:40:15-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Acuerda la UABC cooperación con Chile para proyectos de acuicultura AFN",
+  "temas": [
+   "Educación"
+  ],
+  "local": false,
+  "id": "faca4cf74f14492c"
+ },
+ {
+  "titulo": "Estado y municipios de la zona metropolitana revisan protocolos ante el fenómeno de El Niño",
+  "liga": "https://elportavoznoticias.com.mx/estado-y-municipios-de-la-zona-metropolitana-revisan-protocolos-ante-el-fenomeno-de-el-nino-2/",
+  "medio": "El Portavoz",
+  "publicada": "2026-12-16T23:32:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Autoridades estatales y municipales evaluaron los protocolos de actuación y las medidas preventivas ante posibles lluvias relacionadas con el fenómeno de El Niño, durante una reunión encabezada por el coordinador de Gabinete... La entrada Estado y municipios de la zona metropolit",
+  "temas": [
+   "Gobierno municipal",
+   "Movilidad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "6d31eba27dce4604"
+ },
+ {
+  "titulo": "Asesinan a aspirante de Somos a alcaldía de Puente de Ixtla",
+  "liga": "https://jornadabc.com.mx/principales/asesinan-a-aspirante-de-somos-a-alcaldia-de-puente-de-ixtla/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T23:29:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "El asesinato de Castañeda Barrera pone en entredicho el alcance de los compromisos de seguridad en Morelos La entrada Asesinan a aspirante de Somos a alcaldía de Puente de Ixtla se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "6004deed5c41fe52"
+ },
+ {
+  "titulo": "A 2 Semanas de Fuertes Lluvias que Afectaron Tijuana, Sigue Búsqueda de Desaparecido | En Punto | VIDEO",
+  "liga": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmxobzFZdmlqNU45TlhTcm1FbkNqeWo0YVFwQm5zS2tJUWk1RzZoWWlaX2NkVzh2VW4yRi1zNVplZVRKdFRzczNlbVpQRnBjUHdTaXBkRDVfZUVwdTJxWGthNUJsNllOX0prZWZfczJWUEZ1RG1UelQ3UmhYTTgtZXFqVVB5bkMwT0ZpblRyS3ZHejBjMDhjRjIyU1ZKSHNhaWtCaVJMVEpGVlN0TFFaLTRRT3F3U2RFZWxrSUNzQXNPTlVjS0pIZEp6SUs1aDZHLXFldTl0Uk5hdTVqZXc?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-16T23:10:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "A 2 Semanas de Fuertes Lluvias que Afectaron Tijuana, Sigue Búsqueda de Desaparecido | En Punto | VIDEO N+",
+  "temas": [
+   "Seguridad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "ec99fa4a0a273bd7"
+ },
+ {
+  "titulo": "Ensenada recibe 61 millones 500 mil pesos para pagar al IMSS y liberar sus cuentas",
+  "liga": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1o0cmxOZDIzOThCdUlEbnZoeUIxNXNPNmhPRXBDcDNyU25Ld1R2Z0s3MTVDSjhnckNvMFJEY1RkLUNhR3pMYy12b24zR3lDRzhqUm5lajF0eFMxRGRRRGRLZkRnT3dUOVV5UG9jWC1sVkxtMFZHejdEaERZdXdvNGlGMUxGb0xwOFd2cHJGNmxUdTlDZkZxZV8tMXZVNnd0dUhuUjNnNHJVZEVlRU8yNmhNb0lveWdZelBKSA?oc=5",
+  "medio": "PoderMX",
+  "publicada": "2026-12-16T23:00:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Ensenada recibe 61 millones 500 mil pesos para pagar al IMSS y liberar sus cuentas PoderMX",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "5d41f97d0430e63d"
+ },
+ {
+  "titulo": "Desde Popotla, Rosarito participó en el arranque del operativo «Diciembre seguro»",
+  "liga": "https://jornadabc.com.mx/bajacalifornia/desde-popotla-rosarito-participo-en-el-arranque-del-operativo-diciembre-seguro/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T22:58:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Más de 2 mil 500 elementos de seguridad, motociclistas, equipos de rescate y unidades de emergencia forman parte de la estrategia estatal, que concluirá el 6 de enero de 2027 La entrada Desde Popotla, Rosarito participó en el arranque del operativo «Diciembre seguro» se publicó p",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "3c331021c4c56bba"
+ },
+ {
+  "titulo": "Reino Unido cobrará una cuota de televisión a todos los hogares, aunque no vean la BBC",
+  "liga": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVEVVMWtUY2l1QVR5Q0ZOdWdzUHJ0eDQ4OWQxQWp3ZGFHTVpqRVBHYk9oMjB1ZXJIWlNVWVp2eEt5cGlMSnN3ajBDU05iZHVyVVlCb0VYa0s3dzN4cTNOTnBmeURGb2EzNVRKSFVzMXpwbDNTQ0tUTmM5TU5Dc1ZEazJaQzZMcnV0b3JFbWRqSWNBMUVGTG9veWtlTENIbDNXeE1wV0dheVlIUXpHeHViTmdwaTdBbnhUcVphMFNnMEVFSDg?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T22:58:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Reino Unido cobrará una cuota de televisión a todos los hogares, aunque no vean la BBC Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "9753838a81553d73"
+ },
+ {
+  "titulo": "Sheinbaum confirma solicitud de extradición de EU contra vocero de la Luz del Mundo",
+  "liga": "https://jornadabc.com.mx/principales/sheinbaum-confirma-solicitud-de-extradicion-de-eu-contra-vocero-de-la-luz-del-mundo/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T22:54:03-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Consideró que tanto la fiscalía de Veracruz como la FGR deben dar mayores detalles sobre la aprehensión de este individuo La entrada Sheinbaum confirma solicitud de extradición de EU contra vocero de la Luz del Mundo se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "ce06528cab72f816"
+ },
+ {
+  "titulo": "Matan a Vicente Landín, Activista Ambiental; Un Día Antes Denunció Extracción de Arena en Tecate",
+  "liga": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSnEwRzlManp0aHJoaC16TlpQck9WTHlLZ1Nua1RyZnVOVzM2eDg1OWVvSHZyaDl1dkh6c0xaNjl0OThMemx4cFFhRnVGRGVjS0plZHNnTFVheFptUTh6dGRHX0pja0cwWG9POEU1WkVyZWd5U2dHaHJqUVpEa3NZcVBYN0FzTDhaV2FjTl9LRlVLbFQxRDl1bU0yRVNjQkN3LVdXV045Q2p1WFk2aExCV3A4bHNwaHRwdW5PaWdnak0zM2s5STJhTkY1b3VBSHVQRGR4X0lIUEhhaWxwSVE?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-16T22:51:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Matan a Vicente Landín, Activista Ambiental; Un Día Antes Denunció Extracción de Arena en Tecate N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "655c053d36c9ce6c"
+ },
+ {
+  "titulo": "Trump presume acercamiento con Venezuela tras anuncio de indulto a más de mil personas",
+  "liga": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVU1qd3VvdzFXSC1nZGtiaXA2TFRUNTk2WGF6VzNzUy1zbzB1aUt2MG44Q2tkcFlGVl9uUFptSWVqRGltVDBOQWkxUlJtRnRzdlNFSVduNktoeWRTaE9ORUpobFZ2V1UySlFOZVBRQjBEZGZSbER1UERvNjlZcDNTUEdiVmpYXzZMdFpxM0JBVHN6aWFKS1hCY2ZfbGlGS3I0R0pNbnRHa0lHNDVfWFUteHItSl9SWmJiaERuZkM3SDZOdTFp?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T22:42:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Trump presume acercamiento con Venezuela tras anuncio de indulto a más de mil personas Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "516a70f7cec5593f"
+ },
+ {
+  "titulo": "Limpian pluviales en el Cañón de la Piedrera y La Morita para prevenir inundaciones por “El Niño”",
+  "liga": "https://puntonorte.info/2026/12/16/limpian-pluviales-en-el-canon-de-la-piedrera-y-la-morita-para-prevenir-inundaciones-por-el-nino/",
+  "medio": "Punto Norte",
+  "publicada": "2026-12-16T22:33:53-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Tijuana.- El Ayuntamiento de Tijuana llevó a cabo jornadas de limpieza y mantenimiento de canales pluviales en las colonias Cañón de la Piedrera, en la delegación Centro, y La Morita, en La Presa Este. A las jornadas que se realizaron hoy miércoles 16 de diciembre, se sumó el alc",
+  "temas": [
+   "Gobierno municipal",
+   "Agua",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "a8e16ef1540129d8"
+ },
+ {
+  "titulo": "UABC impulsa proyecto binacional con Chile ra fortalecer la acuicultura sostenible",
+  "liga": "https://jornadabc.com.mx/bajacalifornia/uabc-impulsa-proyecto-binacional-con-chile-ra-fortalecer-la-acuicultura-sostenible/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T22:20:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Empresas de San Felipe y San Quintín participan en la iniciativa que impactará principalmente a programas en pequeña escala; el rector Luis Enrique Palafox y el embajador chileno presentaron el programa La entrada UABC impulsa proyecto binacional con Chile ra fortalecer la acuicu",
+  "temas": [
+   "Economía y empleo",
+   "Educación"
+  ],
+  "local": true,
+  "id": "3d87fd5216c25243"
+ },
+ {
+  "titulo": "Supervisan limpieza y desazolve de la canalización del Río Tijuana ante posibles lluvias",
+  "liga": "https://elportavoznoticias.com.mx/supervisan-limpieza-y-desazolve-de-la-canalizacion-del-rio-tijuana-ante-posibles-lluvias/",
+  "medio": "El Portavoz",
+  "publicada": "2026-12-16T22:19:22-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "El Gobierno de Baja California supervisó los trabajos de limpieza y desazolve en la canalización del Río Tijuana, a la altura de la Vía Rápida Poniente, con el objetivo de reducir riesgos... La entrada Supervisan limpieza y desazolve de la canalización del Río Tijuana ante posibl",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "e9de2b0a9f4871c7"
+ },
+ {
+  "titulo": "Del Mundial a Peso Pluma: los temas que despertaron curiosidad entre los usuarios hispanos en 2026",
+  "liga": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQXzZkWHpONGx3ZmdmWHhKb1ZNN0FhSDdNeXZ1dDV6czhSaHNQSWlsVUVCSm9xTkgxR2VZQ2RWdU5mV09VRDFtUEcwa3lNcGRoZEJFdDN0dFBBNmd6R0t6c1MyTXVldW5IVHZBZG52bXI5RGgwVVhXR2dJWkNHZWJkbUprRVJaR0w0bXFXOWZBRE82NmFYeU1ZQzdwX0ttM1ZIQWp6S2NIV0twUzU3aWQ4UEJoZHlNeWtXSWlzUTRGelhfbUJKeWRVbVdMVzRVV1FwaG1JLTZn?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T22:16:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Del Mundial a Peso Pluma: los temas que despertaron curiosidad entre los usuarios hispanos en 2026 Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "7e98aff0171cfe50"
+ },
+ {
+  "titulo": "Cumplimentan segunda orden de captura contra alcaldesa de Malinalco",
+  "liga": "https://jornadabc.com.mx/principales/cumplimentan-segunda-orden-de-captura-contra-alcaldesa-de-malinalco/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T22:12:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "La fiscalía recalcó que se indagan otros señalamientos por la probable participación de Marlen “N” en otros hechos delictivos La entrada Cumplimentan segunda orden de captura contra alcaldesa de Malinalco se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Seguridad",
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "025025a4f86bc7c4"
+ },
+ {
+  "titulo": "PVEM designa coordinadoras; irá por cuenta propia en municipios de BC",
+  "liga": "https://zetatijuana.com/2026/12/pvem-designa-coordinadoras-ira-por-cuenta-propia-en-municipios-de-bc/?utm_source=rss&utm_medium=rss&utm_campaign=pvem-designa-coordinadoras-ira-por-cuenta-propia-en-municipios-de-bc",
+  "medio": "Zeta Tijuana",
+  "publicada": "2026-12-16T22:03:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "La expriista Adriana López Quintero y la expetista Giselle Gómez asumen coordinaciones en San Felipe y San Quintín",
+  "temas": [
+   "Política y partidos",
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "992d9d3dbb02751c"
+ },
+ {
+  "titulo": "Refuerza gobierno de Baja California y ayuntamientos operativo diciembre seguro para salvaguardar a las familias",
+  "liga": "https://www.uniradioinforma.com/gobierno/refuerza-gobierno-baja-california-ayuntamientos-operativo-diciembre-seguro-salvaguardar-familias-n920047",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T22:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Más de 2 mil elementos y 700 unidades participan en el despliegue coordinado en los siete municipios",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "3deb8c350818571a"
+ },
+ {
+  "titulo": "Empresa de ex secretario de Salud de BC que era proveedora del Issste está bajo investigación federal",
+  "liga": "https://puntonorte.info/2026/12/16/empresa-de-ex-secretario-de-salud-de-bc-que-era-proveedora-del-issste-esta-bajo-investigacion-federal/",
+  "medio": "Punto Norte",
+  "publicada": "2026-12-16T21:55:22-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Tijuana.- Luego de que se le relacionara como el ex secretario de Salud de una entidad federativa con cuentas bloqueadas por la Unidad de Inteligencia Financiera (UIF) y a una empresa suya como la única persona moral de Baja California incluida en la última lista de personas mora",
+  "temas": [
+   "Gobierno del estado",
+   "Salud",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "7aec2ad2a86c208c"
+ },
+ {
+  "titulo": "Gobernadora supervisa limpieza del Río Tijuana previo a El Niño",
+  "liga": "https://jornadabc.com.mx/bajacalifornia/gobernadora-supervisa-limpieza-del-rio-tijuana-previo-a-el-nino/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T21:46:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "\"La prioridad es anticipar riesgos y proteger a las familias bajacalifornianas\", señala el comunicado oficial La entrada Gobernadora supervisa limpieza del Río Tijuana previo a El Niño se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "d01c256d33fa5dd6"
+ },
+ {
+  "titulo": "Cubren pagos pendientes por comisiones a policías municipales de Tijuana",
+  "liga": "https://jornadabc.com.mx/02_secundarias/cubren-pagos-pendientes-por-comisiones-a-policias-municipales-de-tijuana/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T21:40:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "La retribución por una comisión de servicio es extraordinaria y se otorga únicamente durante el periodo de la comisión La entrada Cubren pagos pendientes por comisiones a policías municipales de Tijuana se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "31c347c361cc8b37"
+ },
+ {
+  "titulo": "Adriana López Quintero va por el Verde en San Felipe",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmFjMmZsWW5pWEVSMGx6ZHgtM0k0SzlLb216cDJYaHhsUmhMV256VU1VQTJfdlJfLWZyT1Q4VUxkMGoxaGVKdWFrU1lUVkpCLWlTcU5WemVVMzRrYzU2aVlqOEVNcUVzaGd1YTlLLV9SNmlmV0UxV0JEQVlQc1duenNBTkg0d09FWTJaSDJ6Nkw0Z3hqcFhzYUtZTHo1ZjNoQ3psTlhB?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-16T21:36:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Adriana López Quintero va por el Verde en San Felipe AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "0858e35ba89c9f8a"
+ },
+ {
+  "titulo": "Secretaría de Seguridad de Tijuana desplegará 800 elementos en Operativo Diciembre Seguro",
+  "liga": "https://puntonorte.info/2026/12/16/secretaria-de-seguridad-de-tijuana-desplegara-800-elementos-en-operativo-diciembre-seguro/",
+  "medio": "Punto Norte",
+  "publicada": "2026-12-16T21:34:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Tijuana.- La Secretaria de Seguridad y Protección Ciudadana (SSPCM) de Tijuana desplegará 800 agentes de la Policía Municipal y 200 patrullas, como parte de Operativo Diciembre Seguro, la estrategia estatal de acciones preventivas en la temporada decembrina. Así lo dio a conocer ",
+  "temas": [
+   "Seguridad",
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "76dd8012836978d2"
+ },
+ {
+  "titulo": "Ha detenido guardia costera 67 indocumentados en dos semanas",
+  "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40dU54eEpuQzdpSGh6Wk4zeThhWjdzQzFQNnR0RE5wdmNCVkV5bkY3NUhyd3NvX0pSN1hULXFTYVdsTmpIb21wNkdrUldaRkhzTGIwUVpPNnZIa2s?oc=5",
+  "medio": "Ensenada.net",
+  "publicada": "2026-12-16T21:33:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Ha detenido guardia costera 67 indocumentados en dos semanas Ensenada.Net",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "4d79879543426972"
+ },
+ {
+  "titulo": "Bad Bunny supera los 470 millones de dólares y encabeza las giras latinas de 2026",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0JjeFVyRndrejhjS2Nkc1pZYW9TZGlKRmgxMEo2bGNLT1M4OE9DWlZTbmlhbWlMc1FkQ0VWY3IzNWpqSjhaQjVkY211dDRpN09pdGVIVjB4M2xvLU4wQWV3Sk44NzRkV0JTX2FFdGhjd0ZsTURTbUxNQ04xLTFjVEFVNHlYRmtpd2N5T1QwQk9oaFg0dUNMM0N1bUtQMWdqVUk5Z3NGdHZxR3BJSTBTZW1tRHVTektiZWdkOFFydzY?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T21:12:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Bad Bunny supera los 470 millones de dólares y encabeza las giras latinas de 2026 Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "80ca7e8ecc618f27"
+ },
+ {
+  "titulo": "Apuestas por captura de Maduro ponen a militar estadounidense ante posible condena federal",
+  "liga": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOEY0TzF0RTZaRVVFZjQ0bThXN1FNNE42WXdqN3BCVkttWE1ZdlVOeFpVNzIybGtkSFh1QndoVEwxSERuTERnQTVOLURkc1FTUzEwT3ZMOVpZZG1tSWRjb0xUNXdrUDUtWmsxallDTGR5N3JJLXFOcVhVNGlvdEhJU1N0VTJ1NTEwTTFWYU5LT1dqME1ZRzQ5R2pTUmE0V2VkRDJsVE9CQ25rUzRfOVpLVlFNMWxiUGs5ZDJPeWl4THBKSE1iSDJENzVn?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T21:12:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Apuestas por captura de Maduro ponen a militar estadounidense ante posible condena federal Baja News",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "db630ac2d4512b2d"
+ },
+ {
+  "titulo": "Avanzan trabajos para declarar La Lagunita como Área Natural Protegida",
+  "liga": "https://www.uniradioinforma.com/gobierno/avanzan-trabajos-declarar-lagunita-como-area-natural-protegida-n920132",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T21:11:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Autoridad estatal y ciudadanos establecieron acuerdos para frenar el deterioro del ecosistema.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "b44a4c3ee7f05e78"
+ },
+ {
+  "titulo": "SIDURT anuncia cierre temporal del retorno a la altura de Plaza Oasis, en el Corredor 2000",
+  "liga": "https://www.uniradioinforma.com/gobierno/sidurt-anuncia-cierre-temporal-retorno-altura-plaza-oasis-corredor-2000-n920130",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T21:08:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "La medida aplicará a partir de mañana jueves 17 de diciembre a las 8:00 horas y concluirá el viernes 18 a las 12:00 horas; como ruta alterna se habilitará el retorno ubicado debajo del Puente Superior Vehicular, cerca de farmacia La + Barata y el salón de eventos Nova.",
+  "temas": [
+   "Servicios públicos"
+  ],
+  "local": true,
+  "id": "1dc0dc21c280ab3c"
+ },
+ {
+  "titulo": "Exigen justicia para Yahir, chofer de Uber asesinado durante asalto",
+  "liga": "https://jornadabc.com.mx/principales/exigen-justicia-para-yahir-chofer-de-uber-asesinado-durante-asalto/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T21:01:11-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Entre las zonas conflictivas mencionaron Sánchez Taboada, Villas del Campo, Cañadas del Florido, Mariano Matamoros y el área del bulevar 2000 La entrada Exigen justicia para Yahir, chofer de Uber asesinado durante asalto se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "72417ffdd87e8035"
+ },
+ {
+  "titulo": "Capturan en Zapopan a presunto operador financiero del CJNG",
+  "liga": "https://www.uniradioinforma.com/sociedad/capturan-zapopan-presunto-operador-financiero-cjng-n920128",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T20:53:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "\"El Ruso\" es señalado de coordinar operaciones internacionales.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a97bf07192c3f866"
+ },
+ {
+  "titulo": "Ramírez y Adame sostienen encuentro para mejorar la organización en Rosarito",
+  "liga": "https://jornadabc.com.mx/02_secundarias/ramirez-y-adame-sostienen-encuentro-para-mejorar-la-organizacion-en-rosarito/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T20:49:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Dialogaron sobre la importancia de mantener la cercanía con las comunidades, fortalecer la unidad y promover la participación La entrada Ramírez y Adame sostienen encuentro para mejorar la organización en Rosarito se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "160a64b2bc07ebfd"
+ },
+ {
+  "titulo": "Robert Downey Jr. recibe su estrella en Hollywood junto a las figuras de Avengers",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYVpoX3hkWTZTQVdKZDVHaWFnTVNmM1A2eFRqVmg2SWJhSV9OYlRMNnpYdDEwYko4ald3N0lMLTYzcVJLTVh4cjFLU1I3cTc3V054RmdaYWFndnBjQktFSWd0OXNNay1XZjRMbHR2NXBUdFo0UnZtcU9qX2p1dm5UZTM2enJXdkdGVkZ1Ym5EMnJya0hDTlFiTFRhaEFiNmtQWVh5dU8yYkdER21PdXJBTHNGQ2FJNzRDR2hZVGFpOVk?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T20:49:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Robert Downey Jr. recibe su estrella en Hollywood junto a las figuras de Avengers Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "778e06d070302ab1"
+ },
+ {
+  "titulo": "Realiza jornadas de 20 horas para recolección de basura en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SbHhVQ1Y3ZjNMX3k3QmUwQVVCT3pZb2pDQkZ1ZU93Uk94ekxIcTZfV3JKazFNSW5zSDJWYWR2bnFYM1VON2RvUFBEVDZMRDVrRzFFWi1lMVFRS0E?oc=5",
+  "medio": "Ensenada.net",
+  "publicada": "2026-12-16T20:33:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Realiza jornadas de 20 horas para recolección de basura en Ensenada Ensenada.Net",
+  "temas": [
+   "Servicios públicos"
+  ],
+  "local": true,
+  "id": "a5fba70ba49b2e44"
+ },
+ {
+  "titulo": "INVITA AGATON A APROVECHAR LAS VENTAJAS DEL SIGME PARA PLANEAR E INVERTIR EN ENSENADA",
+  "liga": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1p4aVFXZ0VQRjFsZHVjWXF1d2tiY2RzVlZtbUFqRk5Pc3kzMmhIRXFyUUNISWN2YmJ6eFA5ZzViQlAwazFYalIzRWEtRHNpbHVScjRMMzZ4U3BYOTVLV1NCME9vVElFbXdLaXBZanBET3F5c3pIS3ZNdnZzTGVMTktQYjdsa1N5dEdxdzdaSWtCd2U0eVVmMnJxRDlMT29MZi1PYUJBZnJQeFRuTXdCYnRrOUNDdkM0OXpoclNxVmJkU0U?oc=5",
+  "medio": "radar tecate news",
+  "publicada": "2026-12-16T20:32:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "INVITA AGATON A APROVECHAR LAS VENTAJAS DEL SIGME PARA PLANEAR E INVERTIR EN ENSENADA radar tecate news",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "6803f5b0727ef7d9"
+ },
+ {
+  "titulo": "Samsung dejará de fabricar hornos en Tijuana, Kurt dice que ahora la empresa contratará más personal",
+  "liga": "https://puntonorte.info/2026/12/16/samsung-dejara-de-fabricar-hornos-en-tijuana-kurt-dice-que-ahora-la-empresa-contratara-mas-personal/",
+  "medio": "Punto Norte",
+  "publicada": "2026-12-16T20:29:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Tijuana.- El secretario de Economía e Innovación de Baja California, Kurt Ignacio Honold Morales, negó que el cierre de producción de la línea de hornos de Samsung, en Tijuana, genere pérdida de empleos. El funcionario estatal fue cuestionado sobre el anuncio por parte del presid",
+  "temas": [
+   "Gobierno del estado",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "889f0f2bca701715"
+ },
+ {
+  "titulo": "Promueven reforma con perspectiva de género a Conciliación Laboral en BC",
+  "liga": "https://jornadabc.com.mx/bajacalifornia/promueven-reforma-con-perspectiva-de-genero-a-conciliacion-laboral-en-bc/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T20:25:53-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "El diputado Lara Arregui propuso modificar la ley en la materia para garantizar el acceso a la justicia en condiciones de igualdad y prevenir situaciones de discriminación y violencia hacia las personas trabajadoras La entrada Promueven reforma con perspectiva de género a Concili",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "66c3fc52849b18d5"
+ },
+ {
+  "titulo": "Michel Sánchez agradece respaldo de diputados de Morena ante nueva encomienda en Mexicali",
+  "liga": "https://elportavoznoticias.com.mx/michel-sanchez-agradece-respaldo-de-diputados-de-morena-ante-nueva-encomienda-en-mexicali/",
+  "medio": "El Portavoz",
+  "publicada": "2026-12-16T20:25:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Michel Sánchez Allende agradeció el respaldo y reconocimiento expresado por las diputadas y los diputados del Grupo Parlamentario de Morena en la XXV Legislatura del Congreso de Baja California, ante la responsabilidad... La entrada Michel Sánchez agradece respaldo de diputados d",
+  "temas": [
+   "Política y partidos",
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "8a7a4bfcea3a0ba4"
+ },
+ {
+  "titulo": "Continúan cruces marítimos irregulares de migrantes hacia San Diego",
+  "liga": "https://zetatijuana.com/2026/12/continuan-cruces-maritimos-irregulares-de-migrantes-hacia-san-diego/?utm_source=rss&utm_medium=rss&utm_campaign=continuan-cruces-maritimos-irregulares-de-migrantes-hacia-san-diego",
+  "medio": "Zeta Tijuana",
+  "publicada": "2026-12-16T20:20:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Una embarcación con 19 migrantes a bordo intentó pasar desapercibida al mezclarse con un desfile acuático navideño en San Diego, pero fue interceptada por autoridades estadounidenses el domingo 13 de diciembre",
+  "temas": [
+   "Migración"
+  ],
+  "local": true,
+  "id": "2ea510079bbb8de4"
+ },
+ {
+  "titulo": "Luis Cessa llega a Toros de Tijuana",
+  "liga": "https://zetatijuana.com/2026/12/luis-cessa-llega-a-toros-de-tijuana/?utm_source=rss&utm_medium=rss&utm_campaign=luis-cessa-llega-a-toros-de-tijuana",
+  "medio": "Zeta Tijuana",
+  "publicada": "2026-12-16T20:18:11-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Con experiencia en Grandes Ligas, Clásico Mundial y los principales circuitos profesionales de México, Cessa aportará profundidad y experiencia al cuerpo de lanzadores de los campeones Toros de Tijuana.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "2d004601deda2630"
+ },
+ {
+  "titulo": "Navidad no siempre es felicidad; alertan sobre la depresión decembrina",
+  "liga": "https://www.uniradioinforma.com/salud/navidad-siempre-felicidad-alertan-sobre-depresion-decembrina-n920125",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T20:10:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "La falta de luz y la soledad pueden afectar el ánimo.",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "a0be1872d5d72694"
+ },
+ {
+  "titulo": "Sismo muy débil mag. 1.8 - 38 km ENE of Ensenada, B.C., MX, Wednesday 16 Dec 2026 a las 18:02 (GMT -8)",
+  "liga": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWHNsM3YtR3FsZHh4Q2FuaFQyZVdscWxsLVRnanMyNmVpV3hBZkZfb1Zvd3l0NmxkZjhhdk5HQlBjTENxTk9NNjk1bjlQVkV5cDE2MzVJZ1NYRENlNHhlcFFXZm1pVi1yeTlGbWdaM3BrS19aWWI5MzlINlFXMGlIbWJIWlFBQ005eHpZbHRhVHI4a2dDNVU3NE13UzhoWU5ZZFVMTzVXVDk4dzZQdUZkMF9ad3Mwdw?oc=5",
+  "medio": "Volcano Discovery",
+  "publicada": "2026-12-16T20:09:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Sismo muy débil mag. 1.8 - 38 km ENE of Ensenada, B.C., MX, Wednesday 16 Dec 2026 a las 18:02 (GMT -8) Volcano Discovery",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "e24f3ca421f13e60"
+ },
+ {
   "titulo": "Vinculan a hombre por presunto fraude con terrenos en Cajeme",
   "liga": "https://www.uniradioinforma.com/policiaca/vinculan-hombre-presunto-fraude-terrenos-cajeme-n920122",
   "medio": "Uniradio Informa",
@@ -128,6 +731,20 @@
   ],
   "local": true,
   "id": "76c102393a1eb575"
+ },
+ {
+  "titulo": "Homero Palomo Jr. conducía el ‘Rayo McQueen’ que terminó destrozado en Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRlkxR1JJV1FEOTRaa2ZTTkFaU0JranBlWGlPcXhoMjdLQUpjSjBLal9lUmxxcTRqVm9Hd250RUV1dmJ3VnlQLW5oU2hhakRZNzZ4cnBHTG90QUlMMUlYSFctNHkwbHMzc29UakZweHZhZ3pqVHAtM3hKME9YaE1iMExCMmJhUi0wMUVjb2NxM1VaY0w5TVZGTDZYS0tzTDFSSm1kcmtJc2lTSjZzTVk2U05BMnZzQ3pETkdBUg?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T19:21:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "Homero Palomo Jr. conducía el ‘Rayo McQueen’ que terminó destrozado en Monterrey Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "ebb06ed1c39b8383"
  },
  {
   "titulo": "Participaciones anticipadas para que IMSS libere cuentas a Ensenada",
@@ -355,6 +972,20 @@
   "id": "eaf9e5e0ce4083e4"
  },
  {
+  "titulo": "Montserrat Caballero irá otra vez por Tijuana, ahora con Movimiento Ciudadano",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/montserrat-caballero-ira-otra-vez-por-tijuana-ahora-con-movimiento-ciudadano-33635750",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T18:48:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "‘‘Con la frente en alto y la convicción intacta, asumimos la responsabilidad de construir un nuevo rumbo para nuestra ciudad, sin alianzas que condicionen su futuro ni intereses políticos que nos aten las manos’’",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "175e078f9dbd010a"
+ },
+ {
   "titulo": "Baja California Sur",
   "liga": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hRlMwa0VkeXBZTFo5WGlPamplb05mY2VRZi10QnExMENJS0N4MHktOUJoY2d5U2JVWTEzYnZpMjF1MHNaZ0ZiX1JjbTY2SXhlTDJYbXF5d3FyT1pIQlNQNHA3cE1UeHc3YjQta3R0Y3UtcWVLNGc?oc=5",
   "medio": "N+ Baja California",
@@ -396,6 +1027,20 @@
   ],
   "local": false,
   "id": "bd303e3f8402aceb"
+ },
+ {
+  "titulo": "Tomateros repite la dosis a Águilas",
+  "liga": "https://oem.com.mx/lavozdelafrontera/deportes/tomateros-repite-la-dosis-a-aguilas-33635658",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-16T18:42:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T23:50:03-06:00",
+  "resumen": "El equipo emplumado perdió la serie ante Culiacán tras caer por 2-9 en el segundo juego en territorio sinaloense",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "4790fee48673e376"
  },
  {
   "titulo": "Gobierno de BC adelanta 62 mdp a Ensenada para saldar deudas con IMSS",
