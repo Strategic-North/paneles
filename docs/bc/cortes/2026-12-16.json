@@ -1,5 +1,779 @@
 [
  {
+  "titulo": "Reiteran Llamado a Donar Cobijas para Perros y Gatos en Ensenada, BC",
+  "liga": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmlHTFRaREFvanE1NURsbllTajZsMjFpZUVMWTNFeExBazB5TWFSYnlsOU83eFdMWkpRX2NJY25ZeWZmRUlzNHUwRkIxeEZYVjlpS1ZPbE1fbmZKTDcyOHR1X3JfLU16bmVvUHhzVmlmSVo3YVV0Sy01UXh0c2JDUmowN3RNSUVnSHVNS2VkYVdVZXBNR1NyMXVUb2QybThNd0VOWWVPb25YWGtoNkVJOGQ2ZVlPUGt0?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-16T18:27:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Reiteran Llamado a Donar Cobijas para Perros y Gatos en Ensenada, BC N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a4690e08bdca2ec9"
+ },
+ {
+  "titulo": "Mexicanos aumentan consumo de datos móviles al viajar al extranjero",
+  "liga": "https://www.uniradioinforma.com/ciencia-tecnologia/mexicanos-aumentan-consumo-datos-moviles-viajar-extranjero-n920101",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T18:25:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "La conectividad gana terreno por seguridad y comodidad.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "9ffd8a630bfdbffe"
+ },
+ {
+  "titulo": "Más de mil casas en Tijuana quedaron con daños por las últimas lluvias",
+  "liga": "https://puntonorte.info/2026/12/16/mas-de-mil-casas-en-tijuana-quedaron-con-danos-por-las-ultimas-lluvias/",
+  "medio": "Punto Norte",
+  "publicada": "2026-12-16T18:20:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Tijuana.- Más de mil viviendas en Tijuana resultaron con daños graves por las intensas lluvias del 1 de diciembre, las cuales dejaron inundaciones y deslaves, entr otras afectaciones estructurales, dio a conocer la Coordinación de Protección Civil de Baja California. “Casas etiqu",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "168cf6d2446f1f22"
+ },
+ {
+  "titulo": "Avalan servicios médicos y farmacia del ITAMA Hermosillo 1",
+  "liga": "https://www.uniradioinforma.com/sociedad/avalan-servicios-medicos-farmacia-itama-hermosillo-1-n920098",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T18:17:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Coesprisson concluyó la revisión sin observaciones.",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "7af32b8e5da9aab4"
+ },
+ {
+  "titulo": "Un palo contiene fuga del tanque en Loma Blanca; CESPT desestima peligro",
+  "liga": "https://zetatijuana.com/2026/12/un-palo-contiene-fuga-del-tanque-en-loma-blanca-cespt-desestima-peligro/?utm_source=rss&utm_medium=rss&utm_campaign=un-palo-contiene-fuga-del-tanque-en-loma-blanca-cespt-desestima-peligro",
+  "medio": "Zeta Tijuana",
+  "publicada": "2026-12-16T18:15:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Los vecinos advirtieron que la fuga de agua se encuentra en una zona alta y ha provocado un deslave que agrava el riesgo para los residentes. Además de un posible colapso del servicio, quienes viven debajo del tanque podrían quedar sepultados en Tijuana.",
+  "temas": [
+   "Agua"
+  ],
+  "local": true,
+  "id": "c96b9619f938a3dd"
+ },
+ {
+  "titulo": "Fortalece Gobierno de Ensenada movilidad inclusiva con distintivos vehiculares para personas con autismo",
+  "liga": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qd01yTkxmSEZUSmxZTW12OHpUUXJ6SW9pVWdrUGh6dnFNRGhFTXB1ZjlPQ1h3RHZ0QkRfR3VhQml3aWsxUHNXeEU2T2w?oc=5",
+  "medio": "XXV Ayuntamiento de Ensenada",
+  "publicada": "2026-12-16T18:10:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Fortalece Gobierno de Ensenada movilidad inclusiva con distintivos vehiculares para personas con autismo XXV Ayuntamiento de Ensenada",
+  "temas": [
+   "Gobierno municipal",
+   "Movilidad"
+  ],
+  "local": true,
+  "id": "47eb2ecf3d2211ea"
+ },
+ {
+  "titulo": "Guardia Costera de EU detiene a 67 migrantes frente a costa de San Diego",
+  "liga": "https://jornadabc.com.mx/principales/guardia-costera-de-eu-detiene-a-67-migrantes-frente-a-costa-de-san-diego/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T18:05:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Según la dependencia, el 1 de diciembre dos personas fueron detenidas en el agua mientras intentaban llegar nadando a la costa La entrada Guardia Costera de EU detiene a 67 migrantes frente a costa de San Diego se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Seguridad",
+   "Migración",
+   "Agua"
+  ],
+  "local": true,
+  "id": "86219c1eddc05bc2"
+ },
+ {
+  "titulo": "Migrantes usaron un barco del Desfile Navideño de San Diego para entrar ilegalmente a EU",
+  "liga": "https://puntonorte.info/2026/12/16/migrantes-usaron-un-barco-del-desfile-navideno-de-san-diego-para-entrar-ilegalmente-a-eu/",
+  "medio": "Punto Norte",
+  "publicada": "2026-12-16T18:02:04-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "San Diego.- Una embarcación de 40 pies, decorada con luces navideñas, fue utilizada por un grupo de migrantes para intentar ingresar ilegalmente a Estados Unidos, al tratar de pasar desapercibida entre los barcos que participarían en el tradicional Desfile Navideño de San Diego. ",
+  "temas": [
+   "Migración",
+   "Cultura y tradiciones"
+  ],
+  "local": true,
+  "id": "d6007a280c77fe56"
+ },
+ {
+  "titulo": "Reforzará la DSPM vigilancia en planteles educativos con el Operativo Escuela Segura",
+  "liga": "https://www.uniradioinforma.com/gobierno/reforzara-dspm-vigilancia-planteles-educativos-operativo-escuela-segura-n920094",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T17:54:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Se intensificarán los recorridos preventivos durante el periodo vacacional decembrino, priorizando las zonas de mayor vulnerabilidad e incidencia delictiva.",
+  "temas": [
+   "Educación"
+  ],
+  "local": true,
+  "id": "f1ddfedca4319e51"
+ },
+ {
+  "titulo": "ENSENADA: Expropian a Hutchison dos terrenos contiguos al Puerto de Colonet",
+  "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPck52Mk9raXduREFaQmZkVEJPREJnelVoNWFiT0xXWElYc3dFNXVtYnY5d0c5QXFCY2RaVldicDhFUjZLcDZVdm8taEJmTDNDLTVlU0laVGZNTk5xOC1aeUY1RzhRbE5LYzluUWJ1bmp1azFGRThDMGdtbDJ5X0xmVE9WNm40RFNGQk9vd3BzeXBjWDBnVk1JWTRPWlpUcGhzQTU0T1hUTmo5a2Z0REJJ?oc=5",
+  "medio": "Baja News",
+  "publicada": "2026-12-16T17:53:50-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "ENSENADA: Expropian a Hutchison dos terrenos contiguos al Puerto de Colonet Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "c87d20dce2e46d6e"
+ },
+ {
+  "titulo": "Arrancó operativo Diciembre Seguro en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zdElLYTBTRERxb2ctbkVEcmROeHVsLW9QSkg0dDFNYVlxVE41ZjlYNnZ4SHpqRU1MZjBFbnZXbEpTdVdMX1hLUlh1RlVGaWRqenFxV1BYODViZGs?oc=5",
+  "medio": "Ensenada.net",
+  "publicada": "2026-12-16T17:53:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Arrancó operativo Diciembre Seguro en Ensenada Ensenada.Net",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "0571e6121503738b"
+ },
+ {
+  "titulo": "Garantizan preservación del CEART Ensenada como espacio cultural",
+  "liga": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdmxOMURjWEFwa1JRdXJPT2hQN0JfQl9GeDdVazA5bXd0TVR5cXVGNWQyMFliWjBfTGlCM3ZhR0RvT3V2LWJaX2RjYjlxdVhIVmxrU3hqVmZHZlpkZXdxYW9mUzhCSmJiUHZRQ2JqMXNmYkFkN3BoSXFPQlpZYlpqVGc2Q0tlcXhHV3B3?oc=5",
+  "medio": "NDT Noticias de Tijuana",
+  "publicada": "2026-12-16T17:51:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Garantizan preservación del CEART Ensenada como espacio cultural NDT Noticias de Tijuana",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "d6d4399a1eadbb76"
+ },
+ {
+  "titulo": "Realizan Festival Navideño en el Parque Los Encinos de Tecate",
+  "liga": "https://elportavoznoticias.com.mx/realizan-festival-navideno-en-el-parque-los-encinos-de-tecate/",
+  "medio": "El Portavoz",
+  "publicada": "2026-12-16T17:46:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "El Sistema Municipal de Parques Temáticos de Tecate (SIMPATE) realizó el Festival Navideño en el Parque Los Encinos, donde familias disfrutaron de una jornada de convivencia y actividades alusivas a la temporada... La entrada Realizan Festival Navideño en el Parque Los Encinos de",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "b4bc4cd1b5880d4d"
+ },
+ {
+  "titulo": "El Costeño sufre aparatoso accidente en su casa",
+  "liga": "https://www.uniradioinforma.com/fama/el-costeno-sufre-aparatoso-accidente-su-casa-n920090",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T17:46:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "¿Cuál es el estado de salud del comediante?",
+  "temas": [
+   "Accidentes",
+   "Salud"
+  ],
+  "local": true,
+  "id": "3a47659c920e22d8"
+ },
+ {
+  "titulo": "California asegura fondos para convertir el antiguo hipódromo Golden Gate Fields en un parque público",
+  "liga": "https://www.uniradioinforma.com/gobierno/california-asegura-fondos-convertir-antiguo-hipodromo-golden-gate-fields-parque-publico-n920085",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T17:44:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "La propiedad de 161 acres, ubicada en la bahía de San Francisco, será transformada en un parque regional; además, el estado presentó una ruta de trabajo para crear tres nuevos parques estatales en el Valle Central.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "975bef31aacc57df"
+ },
+ {
+  "titulo": "Ensenada recibe adelanto de 61.5 millones de pesos para destrabar cuentas bloqueadas por el IMSS",
+  "liga": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ3BCMktBY3ZEeXUxRkk2SFhkcEFCQlBXbExHcnRLNi1wajlpZUxtWHJJT01qTlJGUG1lZTFxYjNVVTRRMzgybXJ0TlVXVUEyX01sS1ROVGIyU1MzQlJNRE03WVVVV195d0x0NENXRWV1bmo4cUx6MnlHb3BKUG9JcDR2WjRUeDh5Zzl2SG9PcmNlRmFtRGFjZEg3WWxyeFpsR08wRzNiRWNDdUgzbjVkR1ZjQUlnbGpMV2hlWmhMX0JrUjJwU3hRdXN1QjQ?oc=5",
+  "medio": "Baja News",
+  "publicada": "2026-12-16T17:42:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Ensenada recibe adelanto de 61.5 millones de pesos para destrabar cuentas bloqueadas por el IMSS Baja News",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "7baeee5a97d99afb"
+ },
+ {
+  "titulo": "Arrestan elementos de la SSPCM a un hombre por presunto allanamiento de morada y amenazas",
+  "liga": "https://www.uniradioinforma.com/policiaca/arrestan-elementos-sspcm-hombre-presunto-allanamiento-morada-amenazas-n920083",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T17:42:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Una mujer solicitó apoyo policial tras denunciar que un hombre ingresó sin autorización a su domicilio.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "8443b18c91b45d28"
+ },
+ {
+  "titulo": "Ensenada recibirá anticipo de 61.5 millones para pagar deuda con el IMSS",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1RkRFlhV01rWjdMSFRiajN1Y3N3b21hdTdKYmsyTXhwYnhsajZxcUVwOFNYQnZmRldMa251UFhZQ0EzQUpkWUdTZ0ZvLUFjb2RwUk02NW1rR0Z1YmFtZUtYMldudnpoWHVCM1daSmZXa195VlRDeFRtNVBWajJLbktQazFJa2hTTDdNRWVhUGF2U2VwaU9xcHNHY0dLVVkzWjJITVpmcEgzYTdT?oc=5",
+  "medio": "Punto Norte",
+  "publicada": "2026-12-16T17:41:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Ensenada recibirá anticipo de 61.5 millones para pagar deuda con el IMSS Punto Norte",
+  "temas": [
+   "Gobierno del estado",
+   "Salud"
+  ],
+  "local": true,
+  "id": "2f1ad5ee2486b75c"
+ },
+ {
+  "titulo": "Casi 2 de cada 10 jóvenes en México no estudian ni trabajan: OCDE",
+  "liga": "https://www.uniradioinforma.com/sociedad/casi-2-cada-10-jovenes-mexico-estudian-ni-trabajan-ocde-n920081",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T17:41:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Chiapas encabeza la lista nacional, con 34.1%.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a43b5b05b27ae618"
+ },
+ {
+  "titulo": "Sostiene síndica reunión con ASF y presidente de Concanaco para impulsar Kioskos Digitales Anticorrupción",
+  "liga": "https://www.uniradioinforma.com/gobierno/sostiene-sindica-reunion-asf-presidente-concanaco-impulsar-kioskos-digitales-anticorrupcion-n920078",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T17:39:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Tijuana busca ampliar la instalación de kioscos en comercios para facilitar la presentación de denuncias anónimas o identificadas por posibles actos de corrupción y extorsión.",
+  "temas": [
+   "Seguridad",
+   "Gobierno municipal",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "2a791bfc5d749061"
+ },
+ {
+  "titulo": "Unidos por Tijuana pide limpieza integral de infraestructura hídrica; podría presentar amparo ante nula respuesta de autoridades",
+  "liga": "https://zetatijuana.com/2026/12/unidos-por-tijuana-pide-limpieza-integral-de-infraestructura-hidrica-podria-presentar-amparo-ante-nula-respuesta-de-autoridades/?utm_source=rss&utm_medium=rss&utm_campaign=unidos-por-tijuana-pide-limpieza-integral-de-infraestructura-hidrica-podria-presentar-amparo-ante-nula-respuesta-de-autoridades",
+  "medio": "Zeta Tijuana",
+  "publicada": "2026-12-16T17:34:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Estiman que hacer las obras hídricas que requiere la ciudad conllevaría una inversión de 10 mil millones de pesos",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "43805aa260919d47"
+ },
+ {
+  "titulo": "No descartan que agente K9 \"Bertho\" esté en manos de delincuentes",
+  "liga": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk1jU0pWNzNidllFZHMyTTFWaTdKMUJfUmpvSFRtd3U4c2YwdTFkZU1fZXVZRkpPX0lGeVFzU3JRY1lwOVE4VXZLcHhpbV8xWDl5YkZVQ010ZnMxZjFmRk5XYkgzeG45aGxJc1dabFhzdTNubkJYbEhEdUV6NXBMQkRyV3VjQS15ejNlMlBqcXdvOGRBR0RKMnhqWkpFejR0bjVkcTVDSHp1YmNEM3BlZl9lNkI?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-16T17:31:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "No descartan que agente K9 \"Bertho\" esté en manos de delincuentes AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "8cd20d0325948883"
+ },
+ {
+  "titulo": "Detiene Guardia Costera de EU a 67 migrantes en aguas de San Diego",
+  "liga": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmxpc3NmT2pORUZkdHUwN0pCOFlFbTVqOUFLVGtVY2VWZDNiWjBQMEZlRGFoMFdSUWxuS2QwQ0FScVloRmdYTkx5ZGtQXzJjaHBXVHlLVENVTVNrX1g2ck9tbHk1elFsRnNnMGNHdHhrQTVUZ2doZVNMY1pOa3JjTG5yVEIwVzhSbzV4Q2k2dzBMRC02TnBieDZCR2pkVG9Nd1JxekdoX1lKNjNES0VmbFl3MDV3bWo3?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-16T17:31:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Detiene Guardia Costera de EU a 67 migrantes en aguas de San Diego AFN",
+  "temas": [
+   "Seguridad",
+   "Migración"
+  ],
+  "local": false,
+  "id": "4a0df68669872646"
+ },
+ {
+  "titulo": "ENSENADA: Blindan terreno del Cearte para uso exclusivo de actividades artísticas y culturales",
+  "liga": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRHJWV2NZSVJLSVpWcWc2R2JmZk9MLThDVXpIUEsxenJsTEwzUnBKVC1UMjRuX3U2UXdmMFBRd3J0UUlOb3N2Wk1mX1VKZnJJemkyVGtWbEdUdnZpSkt4X2F6M3Y5bTlTNWI2WUo1aFJSMnd0UkZlN2RWaERJRDNvOHh6YWpHQWZnOTFpN2ZUSk53aFhZQ0M2UmY4UHk5elhBUUJVX3RvVHVoRG1ZY0tmSS1HVHZOTFFiVmY3OVZzbG1aWjBBdnVJNA?oc=5",
+  "medio": "Baja News",
+  "publicada": "2026-12-16T17:31:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "ENSENADA: Blindan terreno del Cearte para uso exclusivo de actividades artísticas y culturales Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "c5bc958781245a3f"
+ },
+ {
+  "titulo": "Abre Unison inscripciones para Talleres Libres de Arte",
+  "liga": "https://www.uniradioinforma.com/sociedad/abre-unison-inscripciones-talleres-libres-arte-n920076",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T17:27:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "La oferta incluye música, danza, teatro y artes plásticas.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "2292d7b7c78fd14c"
+ },
+ {
+  "titulo": "Detenido con un arma tras intentar cometer un asalto",
+  "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qWGFueDVqc2V6cm5yU2p2Z1hoNHdoYTA3SktZWW5yNVRHX0hBR003eW8wejgtNE85OFMzY2NFUVhfcVpscEtYYzNkUHUtWk9nenE2VkFWRTczTFU?oc=5",
+  "medio": "Ensenada.Net",
+  "publicada": "2026-12-16T17:14:03-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Detenido con un arma tras intentar cometer un asalto Ensenada.Net",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "ce21eef11a16ccaf"
+ },
+ {
+  "titulo": "Competitividad de las MiPyMEs, clave para el crecimiento económico de México en 2027",
+  "liga": "https://www.uniradioinforma.com/sociedad/competitividad-mipymes-clave-crecimiento-economico-mexico-2027-n920074",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T17:14:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Especialistas señalaron que la profesionalización, digitalización y formalización de las pequeñas y medianas empresas serán fundamentales para fortalecer su integración a las cadenas de valor y aprovechar las oportunidades de inversión.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "df8816117cf52e89"
+ },
+ {
+  "titulo": "COBACH BC llena de magia y alegría la Navidad de niñas, niños y adolescentes de albergues",
+  "liga": "https://www.uniradioinforma.com/gobierno/cobach-bc-llena-magia-alegria-navidad-ninas-ninos-adolescentes-albergues-n920072",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T17:13:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "A través del evento \"Juntos hacemos magia\", la institución ofreció una celebración navideña con música, regalos, actividades recreativas y momentos de convivencia para niñas, niños y adolescentes de los albergues del Sistema DIF Baja California y de la Casa Hogar \"Bajo sus alas\".",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "218ccb1fc0cd862d"
+ },
+ {
+  "titulo": "FBI incluye a “El Tarjetas” del CJNG, entre sus 10 fugitivos más buscados por fraude",
+  "liga": "https://zetatijuana.com/2026/12/fbi-incluye-a-el-tarjetas-del-cjng-entre-sus-10-fugitivos-mas-buscados-por-fraude/?utm_source=rss&utm_medium=rss&utm_campaign=fbi-incluye-a-el-tarjetas-del-cjng-entre-sus-10-fugitivos-mas-buscados-por-fraude",
+  "medio": "Zeta Tijuana",
+  "publicada": "2026-12-16T17:12:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "El Departamento del Tesoro sancionó a Montero Pinzón y a empresas vinculadas al fraude, con bloqueo de bienes en EE.UU.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "2f233460247f8ded"
+ },
+ {
+  "titulo": "Llevará Gobierno de Ensenada agua potable gratuita a colonias Morelos 1 y Popular 1989",
+  "liga": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVjVYNHB6cWRDbzBmUmlkNWJXcHZ6VzNjSEtYMU5qWHlmQjVzekdIaElvbUlvZjZUZUt1aXgwd0FLclBNRXgxdG9UY3FwdER6aDNscUtTTlgtdlBNX1M1UTRxblhYVFUySEUycGFON1cxdjJiQXNfQ0JQUVBvZmgzRHJzdjFpM1hqaUpwSGJFSDBSUUNFdVh6R2ktVHVSZTIyMUdGZmgtSFl3TUdsSEVaSHVIcjZ3N1N4a0xsUDNtQ1JuNUdKU3o40gHMAUFVX3lxTE1rU3JRWU1ZYkIzaFFFS1ZKbnVPaXluMmdLNnJTbjJyOENhS3doSExscEFKNWNObXNBcUx0c2lHMnhaVWhsS1RrcVZBdlZ6SVRKX08yOXRBd1d4Vk9aMmplV25nV1JKdHVrU1R1elpjdURUaU9HNVoyMzd2alFsV2t5SktFcEExRUdpaEFFdHJsdjlvbmlEX09PSU5SM0Vrc3ZIZnc3MVBkNUNzZDV4aU1BSUdSU3dpbElyb0ZTQlA1T2I5MVlwVFNGaFNUbA?oc=5",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T17:12:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Llevará Gobierno de Ensenada agua potable gratuita a colonias Morelos 1 y Popular 1989 Uniradio Informa",
+  "temas": [
+   "Gobierno municipal",
+   "Agua"
+  ],
+  "local": true,
+  "id": "51aaf45415b17c90"
+ },
+ {
+  "titulo": "Desplegarán más de 2 mil 500 elementos durante operativo Diciembre Seguro en BC",
+  "liga": "https://jornadabc.com.mx/principales/desplegaran-mas-de-2-mil-500-elementos-durante-operativo-diciembre-seguro-en-bc/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T16:58:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "En el operativo participarán las policías municipales, así como elementos de la Defensa, Secretaría de Marina, Guardia Nacional La entrada Desplegarán más de 2 mil 500 elementos durante operativo Diciembre Seguro en BC se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Seguridad",
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "e17e563cdae7a2e3"
+ },
+ {
+  "titulo": "Alarma intento de estrangulamiento entre alumnos de secundaria",
+  "liga": "https://www.uniradioinforma.com/sociedad/alarma-intento-estrangulamiento-alumnos-secundaria-n920064",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T16:52:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Padres de familia piden reforzar la prevención de la violencia escolar.",
+  "temas": [
+   "Seguridad",
+   "Educación"
+  ],
+  "local": true,
+  "id": "a958c288a82ae601"
+ },
+ {
+  "titulo": "Aleks Syntek asegura que tuvo un encuentro con arcángeles",
+  "liga": "https://www.uniradioinforma.com/fama/aleks-syntek-asegura-tuvo-encuentro-arcangeles-n920062",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T16:50:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "El cantante relató cómo tuvo una \"experiencia espiritual\".",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "557ba3236fca45b0"
+ },
+ {
+  "titulo": "Se registra conato de incendio en nave industrial de colonia Linda Vista",
+  "liga": "https://jornadabc.com.mx/02_secundarias/se-registra-conato-de-incendio-en-nave-industrial-de-colonia-linda-vista/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T16:49:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Los bomberos inspeccionaron el interior del inmueble para identificar el origen del humo y descartar riesgos mayores La entrada Se registra conato de incendio en nave industrial de colonia Linda Vista se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Economía y empleo",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "63c288238094cd57"
+ },
+ {
+  "titulo": "Alcaldesa de Malinalco queda en prisión preventiva por presunto secuestro y extorsión",
+  "liga": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdUVJM05rOFEwZFNmc0VkQUowZVUya3I1YS1IMnFZN2pacXluOTE1RWNLOWxHanlhOWp4aHJ4eC1zTDVBUFFIbTFQUVNmNHJBd2NMR1FiRWp1cm9URjNxY0s3UkhYTWRNdXMwNXlSMzFTcFBFWGp2X0xRVEVzbk9Ud0Nrdm9JLUZIQy1MMWppZWVUNWdldFJsOTNYcl9wSHcxaVkyRWJnNFhsY1FjakpVR055Q0VnY215bGM0bw?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T16:48:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Alcaldesa de Malinalco queda en prisión preventiva por presunto secuestro y extorsión Baja News",
+  "temas": [
+   "Seguridad",
+   "Gobierno municipal"
+  ],
+  "local": false,
+  "id": "6ce781812c5c7ee0"
+ },
+ {
+  "titulo": "Aguas Negras Afectan a Vecinos de la Colonia Libertad en Tijuana, BC",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGliY2U0TzNyd19UNExUWDlueWJWYzBtSzNHZk1tby1MN0R5M0tzci1MWW1vek1ZT1ZFcDJqZ0VNb0RkWU9NSHA3OUNSdzRETXQwcWpZeFQ5ZEZqVFd5T0dSN3ZmTUtFTnNjclZVYUZyV0toSmFHVHJubVBodXlEbURWNkcxTkhBWTF1RTM1WHAwNlA5b3FLMU9WcVpkMTBzcmdISlBBYXJWdi1mV0ttRVo1WVhyTFduX1kzSXJmd2I?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-16T16:44:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Aguas Negras Afectan a Vecinos de la Colonia Libertad en Tijuana, BC N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "bf5094a35418fa52"
+ },
+ {
+  "titulo": "Maquiladoras de Mexicali Registran Pérdida de 9 Mil Empleos: INDEX",
+  "liga": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYl9GMG4weXhwbmVJLXl6ZzJZUFp3eVBQMy1SVDJOZExidlJqUWsydnNWT0NuVFRyRXJsaHdkNW5KaUI5VTVZNXVRRGJ3VGx3b2MtN0w2VDB3d2dRWTJCVWZEMHRfZnluMUo2NTBZeXdxSkh1ZFVaSnlQOUMxa1l5cFhsUmJFem1Nc1QyR2xpMjRtR2dBdzBCbUhUQnB0VmlLTXRWU0VrbWI1SG9wTW5zRU91VXFzekRhMEQwYl9n?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-16T16:41:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Maquiladoras de Mexicali Registran Pérdida de 9 Mil Empleos: INDEX N+",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "79d900db8d1d705c"
+ },
+ {
+  "titulo": "Refuerzan Operativos de Seguridad Durante Fiestas Decembrinas en Mexicali, BC",
+  "liga": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYTVUYkVFcmtLTmQ5eVFhZmxIa1VyRVJZTE53ekJydjZidWJVTmpJa1kzb0lEMWZhQVNtRFBjUVZLbHkxcERuWFQyOFdXN1NNWlZtM2JnTjFUU1NjX2pSTkppVEJHR0RNLTdjc3VtY3RuRWtuTnVPY25oZkR3dnFkLWl4V0dhYjFBejVUWU43SGE5UFVOVTZlc1E4NkEwVGloR3RBcnh5c3JnbTZNeXFKcEFJX2MySzB2M2hYYnBNZTRjRHVkWjRtckVvQnJiZw?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-16T16:39:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Refuerzan Operativos de Seguridad Durante Fiestas Decembrinas en Mexicali, BC N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "8899727b1b2719d2"
+ },
+ {
+  "titulo": "TIJUANA: Moviliza a Bomberos conato de incendio en nave industrial de Linda Vista",
+  "liga": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONlhQeFM3M0k4T1RjZi0zMW1fb1RvMi1sQko2RmpuTTFJRjZnR19KZjVJNkxjNi1HM2JwQWV6blo4U2JwUmZKYWFGWDRjMVFwbWliQTg0bDY0MndkZzJKZy00WjJkWkpjd05OaFBDdVYxeTNfMmhQQkQ4N1lxbXM0NENnQ0llMnFrc3FoRnlfcG53VzVMZUVIOWdubVRvU0J4UUU1alM1QmRpUU00LUpKMnJWUFo5bGM?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T16:37:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "TIJUANA: Moviliza a Bomberos conato de incendio en nave industrial de Linda Vista Baja News",
+  "temas": [
+   "Economía y empleo",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "c9cca7ab60fbeec2"
+ },
+ {
+  "titulo": "Refuerzan vigilancia en Mexicali con \"Operativo Diciembre Seguro\"",
+  "liga": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUQ4Zjk4LTJ6T1EyMUhTU2VvbjVITWdvMS1ZMVN6WU1ScVFLUXhrQ05yOFZJSUw4MDNvMHRGQVlCQjk1T1VCeE9RbDNoeDR4UXkxODdDYVRTU3YyR2RfZDd0dFhLY3B1Q3lmenh5VTlTSlczOEFNQXNBMUw0Wkk2MDlVS3dpR0lBOXpXellzSjVnODVVQWMtNnVxUy13VWMxSHR1TVVkbThzSkV4eUFLSDdmNGY?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-16T16:34:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Refuerzan vigilancia en Mexicali con \"Operativo Diciembre Seguro\" AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a0e1d095b98fddaa"
+ },
+ {
+  "titulo": "Estado y municipios de la zona metropolitana revisan protocolos ante el fenómeno de El Niño",
+  "liga": "https://elportavoznoticias.com.mx/estado-y-municipios-de-la-zona-metropolitana-revisan-protocolos-ante-el-fenomeno-de-el-nino/",
+  "medio": "El Portavoz",
+  "publicada": "2026-12-16T16:28:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Autoridades estatales y municipales realizaron una reunión de evaluación y seguimiento para revisar los protocolos de actuación ante posibles lluvias relacionadas con el fenómeno de El Niño, así como las condiciones de... La entrada Estado y municipios de la zona metropolitana re",
+  "temas": [
+   "Gobierno municipal",
+   "Movilidad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "6d31eba27dce4604"
+ },
+ {
+  "titulo": "Defiende Marina a la alcaldesa por caso Mendívil: \"Confiamos en quien no debemos\", dice",
+  "liga": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV1EwRlg2cGJNclE2WElBMTJlNmpVTi0yUGJPOFJnOWxQaDF5bHBpc01FbUtpNm1LZEJWeTBmT2p0cS1sYlM3Z1hiOVZucUN1cVNoalBXNjFCZU42N29JRjEyT2h3SUxjTGE4Tk52UU9yVVJPZkVCVUVYNDhWcFJOWDlObnZ0Ym9XMWlsVVNuOG9uUFJESEE3VjJVQTh1NWlSX19JSVM3UjFjdUFBZ0dZNUVqb2lKMkRPT2NsU09MV0x6alh5SEJsQndzZWFzR3M?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-16T16:25:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Defiende Marina a la alcaldesa por caso Mendívil: \"Confiamos en quien no debemos\", dice AFN",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": false,
+  "id": "313c65c75e79d17b"
+ },
+ {
+  "titulo": "Así convirtió Coca-Cola a Santa Claus en un ícono de la Navidad",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUTdmalZzbXJjOU5RZkFKb3Y2UlhnaFhhNlJGbHJ4YWZLTFdPa05oUWNVN3RuZVdSOFozNVZaODE3NVlQbmEyNWdkenpNNmxNUFV5dDE0LXBJUWxfekVVclN0S3RoMldMRnVYTHc0ZXVhdVNVeXh5M2llb0FWa1ItaURLZlVvTHVvR2RQR0tjSnJOYmNBNmFKUXRpUGcwQXE1MWs3ZXln?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T16:23:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Así convirtió Coca-Cola a Santa Claus en un ícono de la Navidad Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "47bf1aa06e197525"
+ },
+ {
+  "titulo": "PROTESTAN CON UN ESQUELETO POR FALTA DE OBRAS",
+  "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVJtNTVkVFdUQzhONFR6NlJSNlFLMjd5MUJjZmRyRmpSLUlvRTVLemJ0UXlBUWJXV3NqOW1aVk5HR1JHU0NsUWt6QldEd0h0eEpIM2xIcjZpVHQtQkFKNlZGRXA5eHJOQklwOUIyYV80TnREd1RoSXJCTzF1M1loVjdqUjEzcXJndUJlckFnX0xsemRNMmlMcmp3Q3VyRUw1bEE?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-16T16:23:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "PROTESTAN CON UN ESQUELETO POR FALTA DE OBRAS El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b084c921d9701ac7"
+ },
+ {
+  "titulo": "Garantiza Gobierno de Baja California preservación del CEART Ensenada como espacio cultural permanente",
+  "liga": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNWYwQkpQN1VUWVY0Sm9TOXpmU3d3Qjg5YnFtd25tRXFKODZ6Y3Jla19lQS1saG8yMkF6ZUhGWDA3M1hIMG5DTUF5VzRDV2ttTnZUQjE1OVdGbFkyNU1ORHQydTlnUlg5enFjR2pCOTA0UmRIQ19BMTdkazdReTZ0V0tiRDROQWhDa1NSd1ZLaGpiQ21HMlpBNDRXTzZhQVpiU1gtS2pyNHYwWjJLU0VEbmM1azNZNTZodjdMMVNjLUo5Wl9NQVdnc29ULVpVMnJuRDMtM21aZFlvYnM?oc=5",
+  "medio": "- Pregonero Baja",
+  "publicada": "2026-12-16T16:18:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Garantiza Gobierno de Baja California preservación del CEART Ensenada como espacio cultural permanente - Pregonero Baja",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "e6b6f5e168a67f73"
+ },
+ {
+  "titulo": "Gobierno de BC adelanta 60 mdp al ayuntamiento de Ensenada para 'descongelar' cuentas bancarias",
+  "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzFIWFc3enl2NDh2ZWdlQ0xMVTlldVhGMlp5QkJSQXMyRndETXlsWmwwdEFoTXB6TGtaUTZqY25oOXFsd204VENobG9iYkNQOUNfbGdOR2E4SFZnd3FVQ0tLSk9qblUzbmxMMkJPeFVtb2NWRVV5T3BJV0xxUXFWYkNabk90UjM1dzNFMGZFbnB1NUlmamUyMktLNkgxV2tpQWfSAaIBQVVfeXFMTnl0Q1BUMUxYYXRUV1BVTktoUy1YY0hSMm9JOFdsb2ZfTmNNRE9nQ3FUekJUTWt0enFtUFlLYXBqUWU5YXM0cHY2SnZac3YzR05NRlhlZmtGSjN2SkdZeW1ZR1dPbTdTSHU1VExxMm1adkllNmYzVjR2cWxsYnkyMkpwVGhPYnVHZ2htWUQ0RV9wWHIweWdCdkpVbnJaRTE0Vm5B?oc=5",
+  "medio": "Milenio",
+  "publicada": "2026-12-16T16:18:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Gobierno de BC adelanta 60 mdp al ayuntamiento de Ensenada para 'descongelar' cuentas bancarias MILENIO",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "efcfecc70fb2e018"
+ },
+ {
+  "titulo": "Buscan a Rene Guillermo Rodríguez Melgoza de Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01VzEybTZjZXhZUGNpb1U2WXh3U082UVNkdWJtWVZvbm1RdUc2RVdvd0Iwd0FhRjFTLWc4bkhjdVV0NVZvY09pNHF0RHZZanZrcW9fMlhmTlByUWM?oc=5",
+  "medio": "Ensenada.net",
+  "publicada": "2026-12-16T16:15:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Buscan a Rene Guillermo Rodríguez Melgoza de Ensenada Ensenada.Net",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "5cb6031dec4b01e0"
+ },
+ {
+  "titulo": "Mario Marín ‘el góber precioso’ podría salir en seis meses",
+  "liga": "https://jornadabc.com.mx/principales/mario-marin-el-gober-precioso-podria-salir-en-seis-meses/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-16T16:08:03-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Un juez federal con sede en Quintana Roo decretó también que el ex gobernador poblano deberá cubrir una multa La entrada Mario Marín ‘el góber precioso’ podría salir en seis meses se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Gobierno del estado",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "7e4a51a93c64fad7"
+ },
+ {
+  "titulo": "Reabren la Biblioteca Pública Estatal de Mexicali",
+  "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdzJ6RzFubGpCUmNFSmtObTh4c3F0YVRDRC11c3ZQRERxMjBuU0gyV1BKejFMYTJ4LVN0Q3NHS0t6X0xOazgwLUx1eHl4TmVGdUVRMUt0dEVXUE9KaDhaa1RnNGJiQkZsQkR0T1dsOXREcmowRHplME9sOW82U0Y5WnFRQzNiMTdIVmpjalNWM01rajVxSkFNOU4zOF9Ud1V0aFE?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-16T16:06:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Reabren la Biblioteca Pública Estatal de Mexicali AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "3da845092a0f567c"
+ },
+ {
+  "titulo": "Ensenada reforzará vigilancia en bancos por pago de aguinaldos",
+  "liga": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVDUtSXBOdTQzOWJNRVd5eEc3SjhoeDVvVlZONnJpeDdxUmNNd1JzQzJjaTI0bXotUFl2d1UyaE5TTldpZFVtTk40SDQzRTR6WmVoaWk3T2dUdk0yZHpSX1hmcVR3d2YteEYwbFBhQTZpdFlmclVHMzR2bHVpUV9RTThsYWhhSUhwd2xJakJTaTZ2R1NnUEgzOHpSSVQwalpHVVkxT1ZmME0yRkxCWTZITU82WDlMZ9IB0AFBVV95cUxPU3lNQnB5WU5JcXViTmtaRjJsVFI1aVVzWEZ4WW5HZ1hnbTd4X1lxcHBMQTlnQU00RWtyc3pZUjIwbnFIMkotbHFYbGNXMG5odGl4RHZ4dF9mNFVWYmg3ekhfRkxHRlR5RVdvamJiS2t1VlBuSW1PcHhlaENpMHFwVzZBZjJpZjVvcXRYZWRuV0NZOWlTYkMwbUZCOHFtdnVOMlJKbjB2OHdrclJOVVdSVWZFekphU0ZkWkp1eVV5UDBfX3dVZ0ptMHI5TVVHZzcx?oc=5",
+  "medio": "El Imparcial",
+  "publicada": "2026-12-16T16:02:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Ensenada reforzará vigilancia en bancos por pago de aguinaldos El Imparcial",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "2ef517bc47af1643"
+ },
+ {
+  "titulo": "Cuelgan \"narcomanta\" y amenazan a un mando de la AEI",
+  "liga": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZV9hSUpUQU1fMEhtZkF1X25rZm9neWRac203NDlHOC1keVJmdGY5SF9FbUpyNDhQeF9DWVQ5ejdMN0J5SHl0N2lmYV9DU1BUSEhCaXA5LVdUVGh4Vjl5RkFrd00zb2treVVPdHpRNWRFdEViWkl2eVhhTDhpa2hGTWU5bjgwdF83MF82ZTF3ZGlVTUd4alE?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-16T16:01:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Cuelgan \"narcomanta\" y amenazan a un mando de la AEI AFN",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "ed177c488bbd81b6"
+ },
+ {
+  "titulo": "DSPM gestiona recuperar uniformes asegurados tras detención de exsubdirector",
+  "liga": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWXlDdmduUXdCcEtwWTBSVUtXY2hvcUF2cGZ0MFFma3lkR20wR1hPQVB1cTBIeWhrNVF5ZU5aQm1ydmJkWjE0cXdmX2FmTWxoNEVVcmJmRFBGWEFQUFd4SjFYdGNSSkNDdUstbS1YUDdNN2k4QVBKdVNQNWpVY1pFTS1Oek9pYVZKTjZDck9qbk16ZVFZZVkyWVJ0STlMUW43eWVKWUFFbmVRSTlQQkJ5VkRPLTQ2V3UxR3Y1cHJuYmprWDAyM25SRtIB4wFBVV95cUxNaTFtamhqQTMwZUVhWTI0RVdKMVEtbXZYMWFZMHMzSGRUUW53LTZXR3RrQnB4UENPR0JIeEdzM0lSbTZUQnJlV05reVA5amRMUTgtODUwZDBldjNkdjFWMGJsbW9HcUFCVnEtV0U2VnlCZ3h4YzJSVFFDOXB2ZURfQTVVMXExaGZHblBSVHA0TGw5TU9UQjlUVUFyTVVzUzlEVjdYUkV3MkhIX1BBTlRxQVJ0TDJ1WHNjcGtpbUFMb0JMRU8zRmZUTzRvTzgxZ180dGtWNjc3Zl9yYzRtZnNkbDRLVQ?oc=5",
+  "medio": "El Imparcial",
+  "publicada": "2026-12-16T15:58:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "DSPM gestiona recuperar uniformes asegurados tras detención de exsubdirector El Imparcial",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "58279727d0d6ea77"
+ },
+ {
+  "titulo": "Tecate se suma al operativo “Diciembre Seguro” para reforzar la prevención y seguridad",
+  "liga": "https://elportavoznoticias.com.mx/tecate-se-suma-al-operativo-diciembre-seguro-para-reforzar-la-prevencion-y-seguridad/",
+  "medio": "El Portavoz",
+  "publicada": "2026-12-16T15:52:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "El Gobierno de Tecate se sumó al operativo “Diciembre Seguro”, estrategia estatal que busca fortalecer las acciones de prevención, vigilancia y seguridad durante la temporada decembrina. El arranque fue encabezado por la... La entrada Tecate se suma al operativo “Diciembre Seguro",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "9b8c341d8724cba4"
+ },
+ {
+  "titulo": "Tres colonias concentran la mayor cantidad de llamadas al 911 en Hermosillo",
+  "liga": "https://www.uniradioinforma.com/gobierno/tres-colonias-concentran-mayor-cantidad-llamadas-911-hermosillo-n920023",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T15:41:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Entre los motivos de las llamadas destacan la música a alto volumen, los siniestros viales y los vehículos mal estacionados.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "d8f3fa023f11154c"
+ },
+ {
   "titulo": "Piden programa de emergencia para atender daños por lluvias en Tijuana",
   "liga": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNckhrN2V5a0d4SW9mZlFSWkRaM1VPcm9JRndpWkpEUndzS2cxQ1NsWG9mdGVFVk5VSTYwRTFHQ3ZlZ3dyMF9rOHZFTVZ2aFdhcVJpVzBLNXdBU3lscXlkcFBWME5QMUlQMjM3c3pRWTl2djNGMHE1T25sY3VLbkxnSXFtZC1qTGNsdXZiRi1USXhtTmlhZkF4QTMzaGNSeDF0a0U0MmFDWUdiVnBQU0lkaDFGTWVLQjFqV19FLWZR?oc=5",
   "medio": "AFN",
@@ -12,6 +786,34 @@
   ],
   "local": true,
   "id": "74d2c1dfdb6df81a"
+ },
+ {
+  "titulo": "Confirman permanencia y rehabilitación de alberca y fosa olímpicas en el CUM",
+  "liga": "https://www.uniradioinforma.com/gobierno/confirman-permanencia-rehabilitacion-alberca-fosa-olimpicas-cum-n920015",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-16T15:37:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "La alberca pasará de ocho a diez carriles y tendrá mayor profundidad.",
+  "temas": [
+   "Servicios públicos"
+  ],
+  "local": true,
+  "id": "6168768fd46eb35b"
+ },
+ {
+  "titulo": "Aseguran 11 reactores, 15 condensadores y 449 costales tras cateo en Puebla",
+  "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMmFXX3VlU0NIbU8wZVE5SGlFV0dXcWZDZnd0UTlQbDFEYjhmcGYzUWlkckdJT3hNZDBRSTVmX0l5VnZFdUJ3a0tmMXlNN2o3eWdpZUJUSzEwTEZPcXJZMXBxYURNLU1jdlV6OUVzTGxaaUdJb0RBQndwZ2hBb0NGMkdjVlJOeXRkTjFwT1RKOGdmWUVRWnFKOFBrTE5LUdIBngFBVV95cUxQUnIwM2htQWNQZkEtYm1CblR4dzNGV0RPclVnUDJTdngyQUZPQ0RSY296OTRVUGhpakNSb1ZERHYxa0RweEhIeml3TWcxMnM1Qm5SRklkdkV0LUxjSEZPMWF2OXczbGdnY0FVYUlBR2JXeklqUnFyTWpVQl9UWHFLaFRLNnFtbUJiZUFDMTJsM0c0dWVycWVDQjVCTUc1QQ?oc=5",
+  "medio": "Milenio",
+  "publicada": "2026-12-16T15:31:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Aseguran 11 reactores, 15 condensadores y 449 costales tras cateo en Puebla MILENIO",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "d57442a56dc05d6c"
  },
  {
   "titulo": "Proyecto de estudiante del ITH podría convertirse en patrullas para Hermosillo y Nogales",
@@ -84,6 +886,20 @@
   "id": "cdeb433f54971081"
  },
  {
+  "titulo": "Ensenada: una luminaria mató a Osmar Santillán y el juicio sigue sin fecha pública",
+  "liga": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMVdQR2IwZl9fS1pGbVRKQVNEaVFHUk9fUkd6d2FNM3czX1ZYUjN0bjlZdDVtbDhiVVdva1FmenVkOTRMNi1NRUhDSXU5dTM0cGFxY0szbURPVDVGZXhBWVdrc2NXY21jTHZ0czk2RDRZX0xsQm4tSkxsZ3Q2M09oVFk0dnY2ZGNxM29PdzBPNVFvU182M0ppUF9xME9feGN1OTVSMGRwUmNaQ1BoT240amNoNTZaU1I0cVpxQTRiMkJES0R6WEFJTFF6MGo3QjlXQW5kSmFyZHBaV1EtV1hN0gHuAUFVX3lxTE5LUHlmZ0VIRVJfN3ZISlV3WjNEaTVRTFNVNkZpQlBZQnVJS1FPLV9qeTBqalpQTG4tcGZOT3oweS1NLWpkRWU4N1VWSjlYazh0bDd4SktEUF95SW5KbXZLVnk4Ti1CWmVEVUJZN1RhcjJyR1RMWFl2c1ZrOXhZT1FDemVpcFNiVkdIa2JibzQtSWlrOFdsMXV6bjJnVk5lTUhiMlVBczd1WllkWFp5TXIxRURQODVXeW8tRjV1aGQtdGJ5akoxSjJwUmlNYTB6eHZJYkZrMU9BUnkzNVg4VmxTbk5UcF9oUTZfcHZjNVE?oc=5",
+  "medio": "Primera Página",
+  "publicada": "2026-12-16T15:16:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Ensenada: una luminaria mató a Osmar Santillán y el juicio sigue sin fecha pública Primera Página",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "059fa72fe3362611"
+ },
+ {
   "titulo": "Renuevan Luminarias LED Frente a Preparatoria Cecyte Bellavista en Mexicali, BC",
   "liga": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR1VnYlhKdXdPT3EtTDZsRnBTQXUyWFl2aGdiY1RfOHZLMHYwOEprNmVhcVlWQzJJVTBpTjQ4NDQtWDNDdmV1amk5cDQ0b2hXWkF0NGVVR3ZJN3hnbUgtdnE4NTcwWThBNDFEd2hpQ1FTZVhmSmFLd3ZMTWNKeTYxelFJUDlhcnJmTGxydE1zZjJrTDU4T2ZqTWl2ckd0LWc5YzJyTzdFQUFUOWtRY2R3TXFGNWZwZ3FoWjVMSGY3elkybnhKZ2ZjeWtzWi1aVmtR?oc=5",
   "medio": "N+ Baja California",
@@ -126,6 +942,20 @@
   "id": "80e68fcd8e8f7760"
  },
  {
+  "titulo": "Investigación contra Adrián Medina Amarillas es un asunto personal: Marina del Pilar",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/investigacion-contra-adrian-medina-amarillas-es-un-asunto-personal-marina-del-pilar-33633921",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T15:13:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "La ASF solicitó a la UIF el bloqueo de cuentas bancarias empresariales del exfuncionario por un posible conflicto de interés y detectó presuntas irregularidades financieras.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "17ca32b36f71f395"
+ },
+ {
   "titulo": "Reforzarán alcoholímetros durante diciembre en Baja California",
   "liga": "https://zetatijuana.com/2026/12/reforzaran-alcoholimetros-durante-diciembre-en-baja-california/?utm_source=rss&utm_medium=rss&utm_campaign=reforzaran-alcoholimetros-durante-diciembre-en-baja-california",
   "medio": "Zeta Tijuana",
@@ -154,6 +984,20 @@
   ],
   "local": true,
   "id": "2c1fd97eb462ff1d"
+ },
+ {
+  "titulo": "ENSENADA: Despliegan 400 agentes en operativo decembrino",
+  "liga": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNczdYWGlscmlBaFNSUE8wbm9FRmxrY1pfWS1OdE1OLTJfV1licE1OdElIVUNNcDhVYUtrZnpvZnJlaG5wTEpwMkVOc3NwcXFKWF9WUms0VWVtck0xdU1UN2JoM2UwTlh5SUg3QXRfeWg5UVphejJGeE1wb0M4NVVYWHZJeml4SmdpZEw3Vi1SNEtxaWt1T1E?oc=5",
+  "medio": "Baja News",
+  "publicada": "2026-12-16T15:08:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "ENSENADA: Despliegan 400 agentes en operativo decembrino Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "2f44501c98cfecbb"
  },
  {
   "titulo": "¡Fresh Market Ley llega a Hermosillo! Abre su primera sucursal en la ciudad",
@@ -186,6 +1030,20 @@
   "id": "6f7bc4ec7b5364c6"
  },
  {
+  "titulo": "Construyen Escultura en Apoyo a Personas Deportadas en El Chaparral en Tijuana, BC",
+  "liga": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMVl0eGo0OUt2TURyQmhBUUlMNzhHd1VENGtzMk1JMmNxWHJfd21OWmliS0I5Q0pGTXpLakVZcGhGbHpra0Z1eEtaRmNCX3pjdFBxMDMxeE10QnQ2UVduVS03RllaUlM1bTUyakQ2VXVCMGhmc0loajZvMlViY3otRW5PcVY5NGZUa3ZOblNrRGxBRWJnZmEyYkVTWlBWUzdyMTZES3NCbTc2X0FwM2JlU3U2bkEtOTUxazgybGV1WlBzZ1d1RjNUNkxtSGlxd09DdXRJ?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-16T15:05:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Construyen Escultura en Apoyo a Personas Deportadas en El Chaparral en Tijuana, BC N+",
+  "temas": [
+   "Migración"
+  ],
+  "local": true,
+  "id": "375b3ecedead1544"
+ },
+ {
   "titulo": "\"Avengers: Doomsday\" recibe críticas mixtas",
   "liga": "https://www.uniradioinforma.com/fama/avengers-doomsday-recibe-criticas-mixtas-n920003",
   "medio": "Uniradio Informa",
@@ -212,6 +1070,21 @@
   ],
   "local": true,
   "id": "9e0d52635144ce55"
+ },
+ {
+  "titulo": "Guillermo Rivera presidirá Coparmex Mexicali en 2027-2028",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/guillermo-rivera-presidira-coparmex-mexicali-en-2027-2028-33633288",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-16T14:57:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Salud, educación y pensiones, temas a analizar.",
+  "temas": [
+   "Salud",
+   "Educación"
+  ],
+  "local": true,
+  "id": "db2474afd5895cdc"
  },
  {
   "titulo": "Investigan causa de incendio de 10 locales; hallan residuos de veladora",
@@ -357,6 +1230,36 @@
   "id": "2442b67ba339c52b"
  },
  {
+  "titulo": "Samsung no despedirá a sus trabajadores tras cerrar línea de hornos en Tijuana: Canacintra y Secretaría de Economía",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/samsung-no-despedira-a-sus-trabajadores-tras-cerrar-linea-de-hornos-en-tijuana-canacintra-y-secretaria-de-economia-33633536",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T14:31:26-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Los empleados serán reubicados en el ensamblaje de televisores, debido a la baja venta de estufas y la alta demanda de pantallas",
+  "temas": [
+   "Gobierno del estado",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "19e84e9433b74557"
+ },
+ {
+  "titulo": "Fiscalía mantiene abiertas varias líneas de investigación por asesinato de Vicente Landín",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/fiscalia-mantiene-abiertas-varias-lineas-de-investigacion-por-asesinato-de-vicente-landin-33633384",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T14:31:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Las autoridades también investigan posibles conflictos relacionados con predios y problemas familiares, informó el secretario de Seguridad Ciudadana estatal.",
+  "temas": [
+   "Seguridad",
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "aa603207e62f7ad0"
+ },
+ {
   "titulo": "Acompaña Ismael Burgueño a la gobernadora de Baja California al arranque del Operativo Diciembre Seguro",
   "liga": "https://www.uniradioinforma.com/gobierno/acompana-ismael-burgueno-gobernadora-baja-california-arranque-operativo-diciembre-seguro-n919985",
   "medio": "Uniradio Informa",
@@ -415,6 +1318,48 @@
   "id": "989054f4388d1d6d"
  },
  {
+  "titulo": "Estados Unidos prevé enviar más soldados a Guantánamo en medio de tensiones con Cuba",
+  "liga": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUVlYc1hZMlhIbHlnTFAzNmNJMnNVU3ZJcTdaZm1zZFpVZlNIY1BGVzh1QmdxZVRDLUY4R09RWkc0bl95VUhfQm0wQWlMSHVzbEcxa3hMUUlSVDlnUGFvZGNsVWRqNml6eTVYY1Z5WUxQWmtUU3dWZjM4eHNnejdJd0pNRXBOUzM1cGpkd3pxdFdxSVJ1SG9sZ2pISVdJVE5HSGxBc244bWdCREtqS3RzeTZ6WkhmMmRsNDRRZmZpWGs3Zw?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T14:21:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Estados Unidos prevé enviar más soldados a Guantánamo en medio de tensiones con Cuba Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "a372fb4314942a25"
+ },
+ {
+  "titulo": "Entregan Cenas Navideñas a Personas en Situación de Calle en Tijuana, BC",
+  "liga": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTmZXNVV2TGZFUW4tQkhrS0ZBSW9SOHV0NExuS0dBc2VaMU5YWGVDSzVIVDVLaVlhcU1oMzZZZGdjRWV3OUlxYnkweUJ4cmx6SE5KcV9hekxYMjh6U1FuR25IaUk5QjJOeGZJVE5qVDk1d0g3cDV4ZWdKNnpzVGlQd3YyM3REOGZvSlpHOU0zOTB4TnU3U0pTZkNjRFpBVUpra2w0LVA4MGNYRlVFYWtLWjVFY0VpbHhFNTJLOFBHS0tZaUJRb2c?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-16T14:13:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Entregan Cenas Navideñas a Personas en Situación de Calle en Tijuana, BC N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "991bb86dcf0c4a5f"
+ },
+ {
+  "titulo": "Baja California Sur",
+  "liga": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4emh4MlNXV1dnMkh2VDJaYWpqY25aRzY0QXd4alV1TWZ0aTgxQ19TcXRIZEVJbERnVkpmQ2ZEQVZERFlsVmpZcW1UQl9BUEtDZXZQanoxenZNQ1BGTmViVTh1bHBzc2hTNDFTT1JUQzNsdGc?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-16T14:13:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Baja California Sur N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "827fb4f402260df8"
+ },
+ {
   "titulo": "Ensenada recibirá anticipo de 61.5 millones de pesos para regularizar adeudo histórico con el IMSS",
   "liga": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUGMyTzZWbHoyT1FTOUc1MmdYUTB1VjF5eTdaeGJYM09mYWtYTzNFenRQM2ZvbWtNTDBXVHZVcnkzVmF5OVlMSlN3NmYzci1wV1dwZFN3ckdLQ1NHaVZNMjZZcGZndDlCOVNMbV9mWjRGVllGOVZHejlGTjQzelQxNlUxVVg4ZWRKcEJUSHlRRnhNVTVhUDBHQXNVUFZ6MndXM0tZOE04RmREc0FqSi14N0pJbURkdjlXMW9pNkRDcEJ3QQ?oc=5",
   "medio": "VerazInforma.com",
@@ -471,6 +1416,34 @@
   "id": "a96e8ef7d0452630"
  },
  {
+  "titulo": "Llevan atención médica y vacunas a colonias mexicalenses",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/llevan-atencion-medica-y-vacunas-a-colonias-mexicalenses-33632887",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-16T14:04:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "A través de las Caravanas de la Salud se busca llegar a más ciudadanos que no pueden acudir a los centros de salud de la ciudad; también llegarán a Tijuana y San Quintín",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "7f94b128c4c886a3"
+ },
+ {
+  "titulo": "Identificaciones se piden en todos los trámites de apoyo: Molina García",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/identificaciones-se-piden-en-todos-los-tramites-de-apoyo-molina-garcia-33632508",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-16T14:02:29-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Saben perfectamente que para llenar una mamila se requieren de mil 200 a mil 300 pesos, pero pretendían hacer llegar el apoyo a más personas",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "cdb030e4caea2c2e"
+ },
+ {
   "titulo": "Invitan a Sumarse a Campaña de Apoyo Invernal de Cruz Roja Mexicali, BC",
   "liga": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTnRkVktLU1VUa3FmS29USzdWZWhTT2gwRjZuZkVZZDFNRnNMZmE1RVJaLWJqaGxkaW9KT0VFS1pldVB3bzdSUE5wMGVsSDdKaTJCeHh0NXF5T1pCTFJXUTNPU09EVU9YNWZQVjlyNjloTW9WeDhRYUIyU1RyY1pKTWNRZVVJQ01aZVVsVmdrMVV2WkVVQUJheFZ1R2hrS3ZFbHVFRzlWUjlLMWZUWGcwWGdmUm1wN0pqQ0xQWFN3M3BOdHJJ?oc=5",
   "medio": "N+ Baja California",
@@ -483,6 +1456,20 @@
   ],
   "local": true,
   "id": "33854d8f34c8a959"
+ },
+ {
+  "titulo": "Jitomate se vende al menos en 90 pesos el kilo en Mexicali",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/jitomate-se-vende-al-menos-en-90-pesos-el-kilo-en-mexicali-33632839",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-16T14:00:35-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Derivado de la inflación anual del jitomate que llega a 99.79% en Mexicali",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "a20b81f7799fac26"
  },
  {
   "titulo": "En Tijuana no se están haciendo bien las cosas: Caballero, abanderada hoy por MC",
@@ -527,6 +1514,20 @@
   "id": "ba66ec6bcc67fa28"
  },
  {
+  "titulo": "Rescatan recetas de pueblos originarios en muestra gastronómica de Conalep",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/rescatan-recetas-de-pueblos-originarios-en-muestra-gastronomica-de-conalep-33632947",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T13:44:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Café de chícharo y pozole de cinco granos, entre los platillos de la muestra gastronómica de pueblos originarios de Baja California",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "96f6b06b94e61341"
+ },
+ {
   "titulo": "Fun88 Casino en México: reseña honesta de tragamonedas, bonos y pagos",
   "liga": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oQUUzcHU1RjhTY3JIU0JsdDBfLVROX3RSU0pmc0w0a0g3ZGhQM0hUWEZBT21EcUdlRW9rTkppUFN0MnhRVzRQWDZ3OGFwckY3b09hYlFHbklBWDRZcXB0MENR?oc=5",
   "medio": "Ensenada.net",
@@ -553,6 +1554,21 @@
   ],
   "local": true,
   "id": "e4685139db06f829"
+ },
+ {
+  "titulo": "Empresarios y emprendedores regalarán más de 8 mil productos en la Feria de Durango",
+  "liga": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbnBUc3RMVVVXS3NVeTljQllkdnNJUnBvOVBOeEhxak5yXy1HZzJqOXlRblMwcXFkUTkxRHlQYko2ZWdTbG1QbFBzel9fMkNROU1ISG90ellIRlJSenp0TWhLS0NjVmVMSHRVN3pjWllUa29CaHdxcHNOZ2YtZ1lNSTV4VmVsWURZUUlxSXcya25vVnd6NktpRzJKRTNPaURBbW1oLWU2d25hSFpHQW9IZTZ1dTJUbHZ3NFE?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T13:38:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Empresarios y emprendedores regalarán más de 8 mil productos en la Feria de Durango Baja News",
+  "temas": [
+   "Cultura y tradiciones",
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "0a941b991199659b"
  },
  {
   "titulo": "Reclaman policías por adeudos y prestaciones; van a la \"mañanera\" en busca de Burgueño",
@@ -715,6 +1731,49 @@
   "id": "723c92c88488cee6"
  },
  {
+  "titulo": "Montserrat Caballero recibe constancia de MC para buscar alcaldía de Tijuana",
+  "liga": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdmRkRFd4UC1FcWFoazNxLTlhSW94c3JySG5Cc29CSTFRdEZ3aUY4b0l4MTJTZXBCYmhpOEk0QmFyMU5XaTF0M1JIVnNwbHpENmNaU25hODA5Y2puaDlxclROV1dZaXJ6VXNrTHhQSG1HYWtiS3MyZkpEYUFMUEpUSkJKZHhqcVdOZ0x0eWN6NmxQR2d0UThNVlpQbElRN2lGVVFfQ2RpLVhQNWkwaWRvazd3?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T13:04:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Montserrat Caballero recibe constancia de MC para buscar alcaldía de Tijuana Baja News",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "f3fbff56eb12e41a"
+ },
+ {
+  "titulo": "Senadora Margarita Valdez urge mejorar los servicios de salud en Durango",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamdsbWZUM2M1Ml9hN3B3Y1J1WXhaRWx4OUtqczYyWXNTQldtb2g5UURxT3RyZjRfVzIxOHdfRDhZeGpWSk5SdlBNR290MUZwZ2M5UWxNZndlXzVzTEF3cUViYVIyTFJvTDhCWUp1bWQyQVY0OVJROEI0X3dlLWtrMy1LeTR0QldzVXlENXBQMjdPempuMVJSaW1CMzBjRS1pU05Yb21EQ1JQa0E?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T13:02:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Senadora Margarita Valdez urge mejorar los servicios de salud en Durango Baja News",
+  "temas": [
+   "Política y partidos",
+   "Salud"
+  ],
+  "local": false,
+  "id": "85d0db956007749c"
+ },
+ {
+  "titulo": "Raúl ‘Pantera’ Zuñiga será Xoloitzcuintle para el clausura 2027",
+  "liga": "https://oem.com.mx/elsoldetijuana/deportes/raul-pantera-zuniga-sera-xoloitzcuintle-para-el-clausura-2027-33630061",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T12:57:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "El futbolista colombiano regresa después de su tiempo en el Club América.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "44fcb2ad0f82d587"
+ },
+ {
   "titulo": "Gobierno de BC adelanta 62 mdp a Ensenada para saldar deudas con IMSS",
   "liga": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZEZaSTQ2N2JtM2EyTjdpWWQtSXhCSWdRSXgwZ1hNX2thX2d4V28xc0tjcG9XcDNSU0NvS05OUTZ0dFIwNHh1cnBOTzU5NmZrczJwcmFXM0k3c1hUMmtnWGF6YU1OSG5BeUFTaTNneHJyUnA0NVM1cVdONDFoaVY5RGt1VXNfc2dhVEdjYWtfWGNONGpLUzk4U3VPa0p1N2ZmZTZHRXU5T2w1YTlBLU9jZlB6dl9TemkzdWc?oc=5",
   "medio": "El Sol de México",
@@ -772,6 +1831,20 @@
   "id": "1cc5d3bdb7605923"
  },
  {
+  "titulo": "VIDEO.- Estado adelanta 61.5 mdp a Ensenada para pagar al IMSS y desbloquear sus cuentas bancarias",
+  "liga": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWENXajIweDBlY3lOYWR0d3FXQWVBOWhyeENpaGxJb2dKcTJjQWpFdHljYmRIRkNIYWpBMG5zQkFSN0JKcVN1MzN0MU1zUmlILVdNd1RDazliSGR2VnBwVXZPcHFxUmozY1YtekJsN2ZPdmNWcEF4cHVvQTlxdUVXNHk4QXA5VnBIZVN0dUdpWDdPMk40R3VPSTVYZUZQU0tlanctWkVDMDZMMFdOdW1EUlhUWXZvOTlOVDYwaVM5aTgwX1gwMUMtSdIBzgFBVV95cUxNeXdldTBZcDNQellkWXV6QkRaYjRHdEdGbm1SZnhndnY2M1Q4RFlZRHZ6OHk1MFNaRC1sZ3pJTm1lNWZ1NzI3a3BMRVVLdGlJUWROWXJUak9QcHdGNjhITTBpRmF6VjRsM1BaN2RVYzI0NTFvU0lGaDg3NnRVdDVZc0hSTjZQWGpGeWN0UWw3SXFpcmZYWlRLcGw2ckNHVXotMWpfeHRBMlhfV3o0UjJGSl9jYnhIWkhEeVhoamYyWEtrX24tNFd4NnZBTTZaUQ?oc=5",
+  "medio": "Uniradio Informa Baja California",
+  "publicada": "2026-12-16T12:40:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "VIDEO.- Estado adelanta 61.5 mdp a Ensenada para pagar al IMSS y desbloquear sus cuentas bancarias Uniradio Informa Baja California",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "d01ae5f1881e402f"
+ },
+ {
   "titulo": "Activan Alerta Amber para Localizar a Niña de 3 Años Desaparecida en Ensenada, BC",
   "liga": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUWJpZ0hNamV5SUV3c1NtVlRWWWdmMVhFWUNLQURoV21wTXU3MkVhT2ZFdzRVWmdCaDlxT0tEMGhKdGtCN20wNXZJMktJRjg5dlJTdjhYQjdpVzBXOHBiUHFHOHhHVHJFVklNbzRzQTBGM0J2UWRyN1pVdVlMVG9qSEt6VmVDc3NCazVTMURvdk5CU2JSZVplRmUwMFVjOVo3UWUxMkFId0c5RVBwQzBuQ0k5cUFVZFhTN0syVlU4a0dRMTZJRTN3NDVSTEdlb19zMHFUMmVjbDg4ZnZENmc?oc=5",
   "medio": "N+ Baja California",
@@ -801,6 +1874,35 @@
   "id": "2b8ab64b5e4ac07f"
  },
  {
+  "titulo": "CETYS reconoce a sus estudiantes atletas",
+  "liga": "https://oem.com.mx/lavozdelafrontera/deportes/cetys-reconoce-a-sus-estudiantes-atletas-33631857",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-16T12:38:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Se realizó la entrega de reconocimiento a los deportistas destacados en CONADEIP y futbol americano",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "509393a624b7694e"
+ },
+ {
+  "titulo": "Guardia Costera detiene a 67 presuntos migrantes en operativos frente a la costa de California",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/guardia-costera-detiene-a-67-presuntos-migrantes-en-operativos-frente-a-la-costa-de-california-33631806",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T12:35:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Uno de los operativos interceptó una embarcación con luces navideñas que intentaba confundirse entre un desfile en San Diego",
+  "temas": [
+   "Seguridad",
+   "Migración"
+  ],
+  "local": true,
+  "id": "096adabe63024c50"
+ },
+ {
   "titulo": "Luis Miguel anuncia séptimo concierto en Ciudad de México",
   "liga": "https://www.uniradioinforma.com/fama/luis-miguel-anuncia-septimo-concierto-ciudad-mexico-n919945",
   "medio": "Uniradio Informa",
@@ -813,6 +1915,20 @@
   ],
   "local": true,
   "id": "69024e406dadeb7a"
+ },
+ {
+  "titulo": "Va Adrián Alcalá por la gubernatura por Movimiento Ciudadano",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/va-adrian-alcala-por-la-gubernatura-por-movimiento-ciudadano-33631544",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-16T12:29:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Jaime Díaz Ochoa buscará su tercer periodo de la alcaldía de Mexicali por MC",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "de2f716a653a2aa0"
  },
  {
   "titulo": "Pagan comisiones pendientes a policías municipales",
@@ -886,6 +2002,63 @@
   "id": "6de2d7499010246a"
  },
  {
+  "titulo": "Tijuana Zonkeys cierra el 2026 preparando la temporada 2027 de CIBACOPA",
+  "liga": "https://oem.com.mx/elsoldetijuana/deportes/tijuana-zonkeys-cierra-el-2026-preparando-la-temporada-2027-de-cibacopa-33631084",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T12:15:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "La campaña iniciará el 19 de febrero con el regreso del clásico regional ante Soles de Mexicali, campeones de la LNBP",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "c492c3063e1f5d20"
+ },
+ {
+  "titulo": "Crucial jamás dejar amarradas a mascotas en fiestas decembrinas",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/crucial-jamas-dejar-amarradas-a-mascotas-en-fiestas-decembrinas-33631271",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-16T12:09:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "La asociación civil Gente por los Animales realizó recomendaciones para prevenir que los animales de compañía no se escapen al escuchar la detonación de cohetes",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "1f0d5676fc17159e"
+ },
+ {
+  "titulo": "IMSS incorporará 355 equipos médicos para detectar y tratar el cáncer en 2027 y 2028",
+  "liga": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS1l4eDg1TnhvU2hFZmE2WnJXQ3N4R094elZta3o2TEt2OG5xZ0ltd0Y5WDRCR3dPdVpuMHAyallWZjhPYmp1SjVZdjBpRkItX1JOa3ZHTjFRSGV3V1FFVTNDUHl5YXZ6dzVKcUhsd1NudW0xTHkzcFA3NTU4MENxMlNuN2Y4VENOdW05UEhSUGZqRllDalBLbW12MlkxOTlJRHdGTkdDdktlXzBvVlVGMFpMWjRKTDFCUmpr?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T12:06:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "IMSS incorporará 355 equipos médicos para detectar y tratar el cáncer en 2027 y 2028 Baja News",
+  "temas": [
+   "Salud"
+  ],
+  "local": false,
+  "id": "ab99a5e650cfcf26"
+ },
+ {
+  "titulo": "Reparan 47 escuelas de Tijuana y Rosarito tras lluvias del 1 de diciembre",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/reparan-47-escuelas-de-tijuana-y-rosarito-tras-lluvias-del-1-de-diciembre-33631162",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T12:05:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Invierte 93 millones de pesos en goteras, caída de bardas perimetrales, limpieza y saneamiento, dijo Martínez Manríquez",
+  "temas": [
+   "Educación",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "e3eb27d5aeb7e6d4"
+ },
+ {
   "titulo": "Repunta extorsión de la FESC contra comerciantes de mariscos en Ensenada",
   "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBoNHlLUlVpVjlsRWd4b1I1bGpQOGNfVTVjN0U0dDFnUHktdXFqMEVzS1d6bXppekNyOE4yM2ZPMWljWi10TUMzX3Fib1FmWVVTMHdNUFo4bzlxeFRiNHpnVGR2LV93MjVNZGMwUWVLcWM5WnZ4SG5YbjZ6LVhOa21jSGFtaHdwOUdmZEhQMndkUG5mekY4R0xpVmloN2J3dkxEUlBFQjg5NThZVDRr?oc=5",
   "medio": "En Contraste News",
@@ -927,6 +2100,20 @@
   ],
   "local": true,
   "id": "1bf0f591d3b09903"
+ },
+ {
+  "titulo": "Sheinbaum niega que Pemex realice fracking en Coahuila; asegura que solo estudian el agua subterránea",
+  "liga": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbFkwamxqSVFGa1VCQURQLWZ5V3RxWXhNTmJ0OXpVenRRY3JLRE1BQWRWYXpzMEdVM0x5aWVVWms5ZkU0NGhyMlBER09pWlRjR2dEVThVTktlUVF0SDlOajFzMHNsUTZwM2xfY3BOUk0xdnFYaG9UbFIwWmpLTmRodU41MG1DMkNVcXVVRnJycnlMWVk4NkZENC1GZklwWEVjdlhvbi12OHRhLUxVUzdmWVd1RU5OWnpuS3BXWHVtLW44MklDYUk5MDB4RGExSDVy?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T11:45:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Sheinbaum niega que Pemex realice fracking en Coahuila; asegura que solo estudian el agua subterránea Baja News",
+  "temas": [
+   "Agua"
+  ],
+  "local": false,
+  "id": "0d2f043f83ed6acc"
  },
  {
   "titulo": "Hallan cadáver con impactos de bala, durante combate a incendio en una casa",
@@ -1069,6 +2256,20 @@
   "id": "93b91ff7eeef24af"
  },
  {
+  "titulo": "Hallan a hombre con impactos de bala dentro de casa incendiada en Tijuana",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkF4bE52Qjd3bzg4RF9RaWVGbERicWx0UTA3SXpMbTY4dEhESGZfejUzaTlWbFU0R29fd0pNYjdjdFQ4eTgyQnRoelNKSWRlOU9BMWk1eE84LTFiejU4aHpUY3p5TjdtS2tDNFVTVkR3elBPSDNSamJHQnFGOGZncGV5VmoxQmVqNXFWT3ZrWUwyNnRZcEdabE5DMGQzY3hQeE44SWkzc1BXa2xaQVE?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T11:25:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Hallan a hombre con impactos de bala dentro de casa incendiada en Tijuana Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a44453effe6e0b82"
+ },
+ {
   "titulo": "Sheinbaum: respeto a las soberanías, base de la cooperación con Brasil y Canadá contra el crimen organizado",
   "liga": "https://jornadabc.com.mx/02_secundarias/sheinbaum-respeto-a-las-soberanias-base-de-la-cooperacion-con-brasil-y-canada-contra-el-crimen-organizado/",
   "medio": "La Jornada Baja California",
@@ -1083,6 +2284,34 @@
   ],
   "local": true,
   "id": "7ba69f2ba42760d6"
+ },
+ {
+  "titulo": "Registran 40 incendios en lo que va diciembre en Mexicali",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/registran-40-incendios-en-lo-que-va-diciembre-en-mexicali-33629952",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-16T11:16:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "El Cuerpo de Bomberos ha registrado un aumento del 5% en incendios en el último mes",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "bb8f342dd08133b6"
+ },
+ {
+  "titulo": "Detienen en Veracruz a exvocero de La Luz del Mundo; Estados Unidos solicita su extradición",
+  "liga": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVVpNMElKcVo1N0duaVdmVVNMY1BVeE44ZVZheGdUUE9vMjVaRkJOeXRHMHljc2o0dnRQTDlxYlRscFI4ZXU5QkpsU2ZjNTJBUGZFNFR3Rm85czI4YkRVUmw2UHlQVWZnZ1RCRmtkU19TSDNwbzNNdTJ2NEwwSlVXd3dzdFE3cjFzb2VmYS10RjhUZXZNdzdHS0lITGlGNFcxZTNEWl8zYkNXM0o0UHZqVmlrUmZTOEdKSlI5bG9nc1Awbk0?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T11:14:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Detienen en Veracruz a exvocero de La Luz del Mundo; Estados Unidos solicita su extradición Baja News",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "63eb9a547897cef3"
  },
  {
   "titulo": "Proponen medidas para frenar abusos de aerolíneas contra viajeros",
@@ -1127,6 +2356,21 @@
   "id": "b97345766f237a56"
  },
  {
+  "titulo": "Protección Civil reporta tres fallecidos y un desaparecido tras lluvias de inicio de diciembre en BC",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/proteccion-civil-reporta-tres-fallecidos-y-un-desaparecido-tras-lluvias-de-inicio-de-diciembre-en-bc-33629901",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T10:56:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Un cuerpo hallado en San Diego está en proceso de verificación, mientras continúan los operativos para localizar a Filiberto Barajas Miranda",
+  "temas": [
+   "Seguridad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "f309c5c0b37db017"
+ },
+ {
   "titulo": "Cines de Tijuana lucen abarrotados por estreno de Avengers: Doomsday",
   "liga": "https://jornadabc.com.mx/principales/cines-de-tijuana-lucen-abarrotados-por-estreno-de-avengers-doomsday/",
   "medio": "La Jornada Baja California",
@@ -1155,6 +2399,20 @@
   "id": "d9bbb53921aae938"
  },
  {
+  "titulo": "Abre sus puertas de nuevo la Biblioteca Estatal",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/abre-sus-puertas-de-nuevo-la-biblioteca-estatal-33629802",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-16T10:40:16-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Se invirtieron 4.5 MDP en la rehabilitación de la red eléctrica y refrigeración",
+  "temas": [
+   "Servicios públicos"
+  ],
+  "local": true,
+  "id": "be11a6e32ee1178b"
+ },
+ {
   "titulo": "Caso Lydia Cacho: FGR busca aumentar condena de Mario Marín",
   "liga": "https://www.uniradioinforma.com/gobierno/caso-lydia-cacho-fgr-busca-aumentar-condena-mario-marin-n919908",
   "medio": "Uniradio Informa",
@@ -1181,6 +2439,20 @@
   ],
   "local": true,
   "id": "d4a49b4ab57f7fd1"
+ },
+ {
+  "titulo": "Choferes de plataformas despiden Yahir Mota, el segundo compañero asesinado este año",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/choferes-de-plataformas-exigen-justicia-por-asesinato-de-companero-durante-servicio-de-uber-33629717",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T10:35:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Uber afirmó que el viaje no fue realizado dentro de su plataforma y FGE tiene una investigación abierta",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "101988b9144752ca"
  },
  {
   "titulo": "Academia de Policía ocupará temporalmente Unidad Deportiva Zacatecas: Alcaldesa",
@@ -1639,6 +2911,20 @@
   "id": "3042b359e00a2aae"
  },
  {
+  "titulo": "Policías retirados e incapacitados se manifestaron en Palacio Municipal",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/policias-retirados-e-incapacitados-se-manifiestan-en-palacio-municipal-33626384",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-16T07:59:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Exigen el pago completo de oficiales comisionados tras recibir un adelanto y la cancelación de una reunión con el secretario municipal",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "126238ab6d68cb4d"
+ },
+ {
   "titulo": "Permiso I-94 2026: Qué es, cuánto cuesta y cómo tramitarlo",
   "liga": "https://oem.com.mx/lavozdelafrontera/tendencias/permiso-i-94-2026-que-es-cuanto-cuesta-y-como-tramitarlo-33079531",
   "medio": "La Voz de la Frontera",
@@ -1806,6 +3092,34 @@
   ],
   "local": true,
   "id": "ec0a2917ac4b43f6"
+ },
+ {
+  "titulo": "Noticias sobre renovacion de abonos",
+  "liga": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YQmdiWnl5NHNYY3RwWXc5UE55REJOS0lPWjBBU0hKSjVVaFg5eUhVQ1VRZm5rd2pZYWVGemhsaXgwQXgxWk1OQVFJV2N0WkhMOEdMM003b3F3djl1SzliUUl1ekhZTEFFUkE?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T05:00:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Noticias sobre renovacion de abonos Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "64fdad4f9691e651"
+ },
+ {
+  "titulo": "Noticias sobre warner bros pictures",
+  "liga": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ib1VYRUJPcFBwNms1Nm5Cd3RvRVU4S1lTdjRqaHBZem5rQ0ZGUGdPNTNidWdjRkJGUFlaTXNETEFCUE9Fd2EtWkNLRE45MkZ1WnltT1pzV0VZZXhiNmhTSjc2akNyQVdqN3c?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-16T05:00:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Noticias sobre warner bros pictures Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "2209481d7ecb9ff6"
  },
  {
   "titulo": "Michel Sánchez solicita licencia definitiva como diputada local para asumir coordinación en Mexicali",
@@ -3078,6 +4392,20 @@
   "id": "902acf7ac2c13a23"
  },
  {
+  "titulo": "Noticias sobre medical examiner",
+  "liga": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBMGZuVmZ1OF9ZbXladnlFeEFNWV9aOVgyVUZMMWl2VVloSVBWTTE1QnBkWHl6cWJya19NVURRZjk5ZGhtRmpGR2JtM0JzT0RsWjJiQ2FaX1RUT29ITnNaUFVZR04?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-15T23:00:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Noticias sobre medical examiner Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "75a289921d226d06"
+ },
+ {
   "titulo": "Noticias sobre moving truck",
   "liga": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VWUZDd2tZX0xGcS1fUjBCNVpTdENNTVllMHhXNkhSemxSZ1NCSldTWExYX20xVE5TNEpKWFBtZUZ6ZTgzU3BCMmtUa21ITmJlOTN3ZC1vUXVIYXlfeGZN?oc=5",
   "medio": "BajaNews",
@@ -3104,6 +4432,20 @@
   ],
   "local": false,
   "id": "312ba2b2f37744f5"
+ },
+ {
+  "titulo": "Noticias sobre departamento de policia",
+  "liga": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjdTVwajdMR0kwcDFTWWotclUxbTJkOUFmMWwwcm9LZDl4R3h1TXo2eUVJUWRmREgyTjk1UkpMcHpTOWRvd1JJZ3JOZnJlaWk2Y2JHMW9pTUxBeVNzcy0yVUNUa0NjTGtmcUdPNWJB?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-15T23:00:29-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Noticias sobre departamento de policia Baja News",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "0fa9c8ce7b9ddb3d"
  },
  {
   "titulo": "Se incorporan cinco nuevos policías a la corporación municipal de Tecate",
@@ -3162,6 +4504,20 @@
   ],
   "local": true,
   "id": "f3a843d797b02064"
+ },
+ {
+  "titulo": "Remains of 28 people found inside abandoned truck in Torrance, California",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlp3cHo2T1ROTk9oMG52Z1dQdEI0THd3U2FQRlhKRUM3YlRqQnV0c1I2QURHbEE1REgxUnQ1UFJOZERsLWRVMlhRSTd3cmcySUxVdG1aZkZtWDJkdUVHektlOTJlVHRpS1BIUGl1NUM0eXVEckR4N1VqOTlOLVVsZlJsNU1qOGlGXy1jbWlBM0tGb3Z1NF95eDVjeFVOazBQajlqS0NsZG5MUzdD?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-15T22:42:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Remains of 28 people found inside abandoned truck in Torrance, California Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "e2788eafd694515e"
  },
  {
   "titulo": "Perrita y sus dos cachorros que vivían en maltrato son rescatados en Mexicali",
@@ -3279,6 +4635,20 @@
   ],
   "local": true,
   "id": "de24e8c46062dcf1"
+ },
+ {
+  "titulo": "Noticias sobre sudeste asiatico",
+  "liga": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uVFdDNDlBVmxuUUxaMXNpbGxpVVE0cy1ldGx2NFE4RHdNaERaM3BESUY1blBpWVRXR3ZZNUl2amlHR3N5eXNIM0QyTzEyMlQ1NVdkb3BKUUJneGo4YTMxZlhUMXM?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-15T22:00:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Noticias sobre sudeste asiatico Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "8b7627ab36b0a2ec"
  },
  {
   "titulo": "Pronunciamiento del Observatorio de Feminicidios de Ensenada",
@@ -3805,6 +5175,62 @@
   ],
   "local": true,
   "id": "0b95dba09365108e"
+ },
+ {
+  "titulo": "Noticias sobre gastos partidistas",
+  "liga": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9la3BWU1RHZlRkZjlTZjlyOUptNkNiWTJEYnRXcE4xUGJUVElzZTAwQU50QnIyWUs3d0RDSXpfLVZ2d1FBeEc0eE1XdGhpOHpmNVQ0aWFZc0hJa1hkQ05fQ0NkcUtGcEE?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-15T19:00:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Noticias sobre gastos partidistas Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "ad2658a5b2c83748"
+ },
+ {
+  "titulo": "Noticias sobre gala del judo mexicano",
+  "liga": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lRVZEX3RqY0NBeHJKN3BFRjdNRldEZlZlXzlIVzJreXItbUx4bWRsQWdRNEZQQzBfT3RqZGdORTFlY010OEptWm8tSjVGSU5Qemh1MEFER2VYVTM1dnhjQm94a0xGbGYxRkVtUg?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-15T19:00:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Noticias sobre gala del judo mexicano Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "486f2c239980a62b"
+ },
+ {
+  "titulo": "Noticias sobre howe",
+  "liga": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5POU9xMDdnZ0xRRzYxaHRSc19iaHRFMXI5am1RMnk4NUZPLWE4WHFTVjhPWVdzVDQ1dTQ4Wm95dDUzLXYzT1FCVTJBRmtkMFk3T2ZFMw?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-15T19:00:35-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Noticias sobre howe Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "604e78cec4c46a8e"
+ },
+ {
+  "titulo": "Noticias sobre uso de la fuerza",
+  "liga": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RcjZYY0lxcndiWG9lMW9GNVh2ckx4ejEwOGJwV3pZOEV2Z1BWYnJueGY5NGVpUXVBd1RkOW1XZzVaMi1ocFY1ZkNYSHNNUVhMVDEwRFZwWXpsaGc0SFliejQ1YWg?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-15T19:00:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-16T20:17:17-06:00",
+  "resumen": "Noticias sobre uso de la fuerza Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "bf89c7294672369f"
  },
  {
   "titulo": "ISSSTE realiza nueve cirugías de columna en Ensenada para reducir rezago médico",
