@@ -1,12 +1,12 @@
 {
  "panel": "Baja California · Ensenada",
- "actualizado": "2026-12-17T02:49-06:00",
+ "actualizado": "2026-12-17T09:45-06:00",
  "corte": "2026-12-17",
  "ventana": [
   "2026-12-16T18:30-06:00",
   "2026-12-17T18:30-06:00"
  ],
- "total": 144,
+ "total": 189,
  "fuentes": [
   {
    "fuente": "El Vigía",
@@ -36,12 +36,12 @@
   {
    "fuente": "Uniradio Informa",
    "ok": true,
-   "notas": 57
+   "notas": 58
   },
   {
    "fuente": "Punto Norte",
-   "ok": true,
-   "notas": 10
+   "ok": false,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   {
    "fuente": "El Congresista",
@@ -51,7 +51,7 @@
   {
    "fuente": "El Portavoz",
    "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   {
    "fuente": "La Voz de la Frontera",
@@ -86,27 +86,27 @@
   {
    "fuente": "Google News: site:afntijuana.info",
    "ok": true,
-   "notas": 92
+   "notas": 93
   },
   {
    "fuente": "Google News: site:zonanorte.mx",
    "ok": true,
-   "notas": 4
+   "notas": 3
   },
   {
    "fuente": "Google News: site:nmas.com.mx/baja-california",
    "ok": true,
-   "notas": 41
+   "notas": 39
   },
   {
    "fuente": "Google News: site:milenio.com Ensenada",
    "ok": true,
-   "notas": 5
+   "notas": 4
   },
   {
    "fuente": "Google News: site:ensenada.net/noticias",
    "ok": true,
-   "notas": 33
+   "notas": 31
   },
   {
    "fuente": "Google News: site:ensenadahoy.com/noticias",
@@ -121,12 +121,12 @@
   {
    "fuente": "Google News: Ayuntamiento de Ensenada deslinda",
    "ok": true,
-   "notas": 0
+   "notas": 1
   },
   {
    "fuente": "Google News: Ensenada (detenido OR detienen) funcionario",
-   "ok": true,
-   "notas": 2
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ]
 }
