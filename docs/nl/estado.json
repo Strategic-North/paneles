@@ -1,12 +1,12 @@
 {
  "panel": "Nuevo León",
- "actualizado": "2026-12-17T23:07-06:00",
+ "actualizado": "2026-12-17T23:20-06:00",
  "corte": "2026-12-18",
  "ventana": [
   "2026-12-17T18:30-06:00",
   "2026-12-18T18:30-06:00"
  ],
- "total": 123,
+ "total": 142,
  "fuentes": [
   {
    "fuente": "El Norte",
@@ -70,8 +70,8 @@
   },
   {
    "fuente": "Google News: site:elhorizonte.mx",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "notas": 100
   },
   {
    "fuente": "Google News: site:telediario.mx Monterrey",
