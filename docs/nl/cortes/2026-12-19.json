@@ -649,6 +649,20 @@
   "id": "82701a5af6a309de"
  },
  {
+  "titulo": "Deportes",
+  "liga": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80dkVrdmJFeUtnNnNDa3JtQmhwN05RT3hpR3VaYWhXLWljMF9LU2FKeWRuV3l0c3NqQTdtWWhnUjV1ZlRXdHFTSXVaY3RxZlh2LWY0?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-19T16:55:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-21T02:46:05-06:00",
+  "resumen": "Deportes El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "0e92c7c3c9f12118"
+ },
+ {
   "titulo": "Inhabilitan laboratorio de metanfetamina en la sierra de Durango",
   "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVV6cV93NTJlaEs3VVpZajcxVFpmUlhwaE4tMjhVNWhyREdJOGpSYzNOVGIxczVzeFlubFlNWnZ2RDRKS19tRkVoSlFhb3NjR184OU5yTVo5aE5kYkZfMzBta0ZaUEFiZG5Kb1ZVV0NSYjdPeC0zZExRUl81cTFCcXNBa2tuM2tIYW8taGtlZWcyNkRMdnhLUU9MOU8yN1RyX2RyQVVmYkJ5ZktZQWNkUQ?oc=5",
   "medio": "El Horizonte",
@@ -6803,6 +6817,63 @@
   ],
   "local": false,
   "id": "7dac0eac906606e3"
+ },
+ {
+  "titulo": "Congela UIF 1.8 mmdp vinculados con cuatro personas de NL",
+  "liga": "https://www.elporvenir.mx/local/congela-uif-18-mmdp-vinculados-con-cuatro-personas-de-nl/1055113",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-19T02:38:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-21T02:46:05-06:00",
+  "resumen": "Son dos personas físicas y dos morales, relacionadas con presuntas irregularidades en el manejo de recursos públicos.v",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "2125530f4ca72ecb"
+ },
+ {
+  "titulo": "Entregan nuevos vagones para Línea 6",
+  "liga": "https://www.elporvenir.mx/local/entregan-nuevos-vagones-para-linea-6/1055112",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-19T02:37:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-21T02:46:05-06:00",
+  "resumen": "El gobernador Samuel García Sepúlveda entregó ayer el octavo tren de 13 y lo que será la Estación Paseo La Fe, de la Línea 6 del Metro",
+  "temas": [
+   "Gobierno del estado",
+   "Movilidad"
+  ],
+  "local": true,
+  "id": "88368ebbbb6d29b4"
+ },
+ {
+  "titulo": "Suma el IEE cerca de 680 denuncias",
+  "liga": "https://www.elporvenir.mx/local/suma-el-iee-cerca-de-680-denuncias/1055110",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-19T02:35:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-21T02:46:05-06:00",
+  "resumen": "Beatriz Camacho señaló que el volumen de denuncias ha aumentado considerablemente, lo que obliga a reforzar las áreas encargadas de revisar, investigar",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "f8566727ddc631ea"
+ },
+ {
+  "titulo": "Cerrará 2026 como el mejor año en seguridad: Samuel",
+  "liga": "https://www.elporvenir.mx/local/cerrara-2026-como-el-mejor-ano-en-seguridad-samuel/1055108",
+  "medio": "El Porvenir",
+  "publicada": "2026-12-19T02:33:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-21T02:46:05-06:00",
+  "resumen": "Se redujeron en más del 90 por ciento los delitos de alto impacto.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "1606920a22694285"
  },
  {
   "titulo": "Ariadna Montiel cuestiona imparcialidad de juez que favoreció a Samuel García: fue funcionario de su gobierno y abogado de MC",
