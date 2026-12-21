@@ -1,5 +1,1021 @@
 [
  {
+  "titulo": "LMP: Jaguares de Nayarit y Yaquis de Obregón dividen triunfos en doble juego de este domingo",
+  "liga": "https://lineadirectaportal.com/deportes/lmp-jaguares-de-nayarit-y-yaquis-de-obregon-dividen-triunfos-en-doble-juego-de-este-domingo-2026-12-20__1754024",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-20T23:38:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "En el primero del double header, los felinos blanquearon 3-0, pero en el segundo cotejo los sonorenses devolvieron la blanqueada al son de 7-0",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "b08455d84e595000"
+ },
+ {
+  "titulo": "Charros de Jalisco remonta ante Naranjeros de Hermosillo y salva el juego del honor",
+  "liga": "https://lineadirectaportal.com/deportes/charros-de-jalisco-remonta-ante-naranjeros-de-hermosillo-y-salva-el-juego-del-honor-2026-12-20__1754025",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-20T23:36:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Un rally en la octava le dio triunfo de 6-4 a los bicampeones de la Liga Mexicana del Pacífico",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "38251ef6029876b1"
+ },
+ {
+  "titulo": "Alertan por segunda tormenta invernal previo a Navidad",
+  "liga": "https://lado.mx/noticia/22610652/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-20T23:26:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "La segunda tormenta invernal provocará lluvias intensas en Durango, Sinaloa y Nayarit, además de frío, fuertes vientos y nevadas en BC.",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "555f5ad2f1f3335e"
+ },
+ {
+  "titulo": "Detienen a Rodolfo “N”, alias “Rodolfito”, en Mazatlán; es presunto operador financiero de “Los Aquiles”",
+  "liga": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVi1GbF95X01XVWpVYmlSaVRyUDFMaHloU2ctZjBVb1J4OEtHcmthbTBDYVhlMFVBSElQd3RRaGxkX3pWeFRiQnFlM0FQQlVfWDlKQi00YVBHbnBLOWFLWHBTYXl5RjBvOWpYbFo4X1NuYWdpdlE?oc=5",
+  "medio": "UnoTV",
+  "publicada": "2026-12-20T23:25:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Detienen a Rodolfo “N”, alias “Rodolfito”, en Mazatlán; es presunto operador financiero de “Los Aquiles” UnoTV",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "cd1ba24e56d6214f"
+ },
+ {
+  "titulo": "Defensa detiene en Mazatlán a Rodolfo N, presunto operador financiero ligado a Los Aquiles",
+  "liga": "https://www.sinaloahoy.com.mx/portal/rodolfo-operador-financiero-mazatlan-aquiles/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-20T23:10:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Defensa detiene en Mazatlán a Rodolfo N, presunto operador financiero ligado a Los Aquiles Defensa señala a Rodolfo N como presunto operador financiero de Los Aquiles. Fue detenido en Mazatlán y quedó a disposición de la FGR en Culiacán. Sinaloahoy - Noticias de Sinaloa y el mund",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "97ee6f56994de310"
+ },
+ {
+  "titulo": "Detienen en Mazatlán a Rodolfito, señalado como operador de Los Aquiles que conectaba a la facción de Los Mayos con un mando de Los Chapitos",
+  "liga": "https://lado.mx/noticia/22610564/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-20T23:09:28-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "La Defensa lo señala como intermediario con un jefe regional de Los Chapitos para presuntamente lavar dinero mediante inversiones inmobiliarias.",
+  "temas": [
+   "Seguridad",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "a173832eeb9a37cc"
+ },
+ {
+  "titulo": "Rescatan a tres turistas del Estado de México atrapados por una corriente marina en Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVGpIckprRjJwd2dJcFZIcHAwR0RwNk00M09LUzRuYlRIT19WeFByLTRjSUFQRmZRdnE2TV9QMWdQWGVFS0w1blo5QlJUczlZbFFHNHFDXzMxMDBhSmJoaWVZZlZYQTc0Y3NZSnFXY00yVHZDbVdEbmxPVzNwc2U3M0h6QkJYNDdrQWtWT2NWc0dDekFPRENzd192bmpoeXJGb1dVX2RIN1FvUV9JY3R6NUhWbXRpZEhUTXREbFM3R2xLUmxMNFlKRTdBVDBDMlZtbTJIOXp6YUVfNGJ6SzJhX1Fwai1haWFZSzhR?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-20T22:57:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Rescatan a tres turistas del Estado de México atrapados por una corriente marina en Mazatlán Debate",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "012e6b6381e3468b"
+ },
+ {
+  "titulo": "Sinaloa: Detienen al 'Rodolfito', presunto operador de 'Los Aquiles', grupo afín a Los Mayos",
+  "liga": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcGlNRmJ0bFdZb0xrRlVna3NIVDZUUzdBSEJQajJvQjY3RmZRMVl3dWtLTGZPZDU3bTUybUt4N1B6dFNtdmJ6VHJiX3lWX05JQVRxVXBDcjAwb2tkZmlETk1NRHRFMmpLWlBrVmZhZ0dnLUNCdVRaQk9CN05IaF9na3lzczFCcjRtMnhGREhXdHhWLU5IZl9DV3JSdldSX0xieURxc19QMTJIYzhnS1Q5TG9WaUVPRUJkRlJWMWdaVk5UOG1JeHFvcTl4azRzOWlJYWZFd1ZR?oc=5",
+  "medio": "La Jornada",
+  "publicada": "2026-12-20T22:53:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Sinaloa: Detienen al 'Rodolfito', presunto operador de 'Los Aquiles', grupo afín a Los Mayos La Jornada",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "e4f4a70b6042a0f5"
+ },
+ {
+  "titulo": "Muere interno por tuberculosis en penal de Mazatlán; es el segundo caso en dos meses",
+  "liga": "https://lado.mx/noticia/22610541/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-20T22:53:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "De la redacciónEl Buen Tono MAZATLÁN, SIN.— Una persona privada de la libertad falleció este domingo en el Centro Penitenciario de El Castillo, ubicado en el municipio de Mazatlán, Sinaloa, debido a complicaciones de salud relacionadas con tuberculosis pulmonar, informó la Secret",
+  "temas": [
+   "Gobierno municipal",
+   "Salud"
+  ],
+  "local": true,
+  "id": "ea540eb316a7f30b"
+ },
+ {
+  "titulo": "Adulta mayor sufre caída en Olas Altas en Mazatlán; presentó probable fractura",
+  "liga": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORWt0a19JRUg3dEE1QXNCTDJ3M1g0OGg1bXBiV2pRd0ZfN21rZmtfZnNJdFJ3dTVhYzh1R0xIdkQwbm5rSmJjN0xVeVlSbjFncXJ2TUhMdThUSFJDcVFvLUVlMUN3Q3B4bWppNVFRUENlNVdtSUNjLXk0eEdRR0RSczdfMk5UeHFLc3hZWGZ4UTZZYlpMLTF0eHhLMlhYUlBZdzVmN3Y2MGpDc2pKR3poeEdvSG9vQ1gzS0lrUldpSHdyQWFfY0dCZm43XzdXTGlLZk5jMnZ3OA?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-20T22:46:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Adulta mayor sufre caída en Olas Altas en Mazatlán; presentó probable fractura Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "5706ce433527eebc"
+ },
+ {
+  "titulo": "Sorteo Gordo de Navidad ofrecerá 204 millones de pesos como Premio Mayor",
+  "liga": "https://lineadirectaportal.com/mexico/sorteo-gordo-de-navidad-ofrecera-204-millones-de-pesos-como-premio-mayor-2026-12-20__1754005",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-20T22:41:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "La Lotería Nacional realizará su sorteo número 225 el próximo 24 de diciembre, con una bolsa superior a los 430 millones de pesos",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "fb1de09049d0ac6a"
+ },
+ {
+  "titulo": "Salvavidas rescatan a cuatro bañistas en Mazatlán y trasladan a adulta mayor tras caída",
+  "liga": "https://www.sinaloahoy.com.mx/portal/rescate-banistas-mazatlan-salvavidas/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-20T22:40:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Salvavidas rescatan a cuatro bañistas en Mazatlán y trasladan a adulta mayor tras caída Salvavidas rescataron a cuatro bañistas en dos puntos de Mazatlán y atendieron a una adulta mayor que fue trasladada al hospital tras una caída. Sinaloahoy - Noticias de Sinaloa y el mundo Sin",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "c7aa04a959b0a6f2"
+ },
+ {
+  "titulo": "Marina localiza en Culiacán a una menor con reporte de desaparición",
+  "liga": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSEh0S3NqWTlvN0Y4MWZ2Ymg4ZWdYcnRQMDlVaUJRR3liVFh4Nk9GMk1DSXlNekpRVTJHZXRfTnZsTmlsdm1qcU1TZWEzSGttZWFWQ1o4UTlUOTJEaU9ENFNuSzY2bFc4ZGVTc0tzMU5JVUV1aF9qVF93bG5ZWGhJbXZsSXkyMmpiSVlTU2U2LVJGZl9nQ1dzQ2tBSTIydmd2M1phVDBBRGtPTnhGdkhnd25maWhqX2s2bzJVU1AxemtzT0YwSHlfRA?oc=5",
+  "medio": "Debate",
+  "publicada": "2026-12-20T22:40:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Marina localiza en Culiacán a una menor con reporte de desaparición Debate",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "7251df20550403ea"
+ },
+ {
+  "titulo": "Luto en el cine: Lance Henriksen, actor de Aliens y Millennium, fallece a los 86 años",
+  "liga": "https://lineadirectaportal.com/entretenimiento/luto-en-el-cine-lance-henriksen-actor-de-aliens-y-millennium-fallece-a-los-86-anos-2026-12-20__1754017",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-20T22:39:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "El actor estadounidense, recordado por interpretar al androide Bishop en la saga ‘Alien’ y protagonizar la serie ‘Millennium’, falleció el 17 de diciembre. Su familia confirmó la noticia y no reveló la causa de muerte.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "b3e0e33cd8b8df85"
+ },
+ {
+  "titulo": "Lobo marino es avistado en Altata, Navolato, y convive con visitantes",
+  "liga": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSnE0M2p0aTBacEJtbFJEbEtRekR3bHNDRjFvTHNTWGhhUkprX3ppUFJUZm95TzZNWm0wQlBxYlhGclNJeUIyaWFHV3E5TlpoY1ZJVlpZa0lWeTJ5azVDTXlxR3hqeXhqQVNtU01rczZJTVZHa0ZjMjhrYVo5N0QtZGJaMU43X1JEb2k0Zkk1a2dDTlRTY2xNcFlUbFhoYkZsYzVqRlpVWWl1bzk5Wk5kVHBHZHo1NkFqRkVBM3pzLTR1dWVCWkNRV1A0YXVJckpOU3pZcGxDbzF6UQ?oc=5",
+  "medio": "Los Noticieristas",
+  "publicada": "2026-12-20T22:35:26-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Lobo marino es avistado en Altata, Navolato, y convive con visitantes Los Noticieristas",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "d19d3b2c0e864b22"
+ },
+ {
+  "titulo": "Detienen a “Rodolfito” con armamento y drogas en Mazatlán, Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXZDY2tvYzh3NkVSZzluN3ZSeWNEMW1rcktLOFNFSDFvR3BYTnI3YlN6dXZ4MnN2aGlOM2RQUTBGRW05VkpMemhabnVXMk1JdFRLSnJ5dUhvenh0bW8zYU5IUF9jLTVVODRXd2pydi1aY3NOQTE4WlBvck1jby05ZExwbmlDcVNmVkcxSVQ1UGtDajVpam5JQWtGSkc1RlRyRWJzbnVicw?oc=5",
+  "medio": "TV Azteca Sinaloa",
+  "publicada": "2026-12-20T22:33:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Detienen a “Rodolfito” con armamento y drogas en Mazatlán, Sinaloa TV Azteca Sinaloa",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "300ee2016d7b31a0"
+ },
+ {
+  "titulo": "Diego Alonso es el nuevo técnico de los Diablos Rojos del Toluca",
+  "liga": "https://lineadirectaportal.com/deportes/diego-alonso-es-el-nuevo-tecnico-de-los-diablos-rojos-del-toluca-2026-12-20__1754021",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-20T22:31:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "El técnico uruguayo tomará las riendas del infierno para el Clausura 2027 de la Liga MX, tras la salida del “turco” Mohamed",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "7be38caef45e0d3a"
+ },
+ {
+  "titulo": "Reportan segunda muerte de un interno en tres días en el penal de El Castillo, en Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTnJiNE5lS19nV0hWamxZeXlSSGVDYW11RG5GbG53LW1VeEJHNzZXS1J2MEJIRm02M1RRTW1oNUV4WHRhSzNwV2dGMV9VM3Q1bGVwb2ZVdXBHbUw4NUtBcXVsZmxGd0JjdHlxeUhrTHYxR2lUN3ByS2g1NVdsSkZDQkVOOEN2SF9ibEFQVkdfVHVRT2FQRUtQZVpON1JMbVBFYjJ2cUlDeTg4TU9DZE5ScEFVRkgxcE9HN2hyRWZHY3ZVM3J6dHQ2UGRJVmJkSGd4TWdoN1o0SWFKSndnNWFyQjZ0M0Vwd0k?oc=5",
+  "medio": "Debate",
+  "publicada": "2026-12-20T22:30:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Reportan segunda muerte de un interno en tres días en el penal de El Castillo, en Mazatlán Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "736113a0aafca81b"
+ },
+ {
+  "titulo": "Clima: las temperaturas que predominarán este 21 de diciembre en Culiacán Rosales",
+  "liga": "https://lado.mx/noticia/22610460/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-20T22:30:03-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Debido a su ubicación geográfica, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo And nbsp;",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "a9b006ae6020223c"
+ },
+ {
+  "titulo": "¿Cómo estará el clima en Mazatlán este 21 de diciembre?",
+  "liga": "https://lado.mx/noticia/22610459/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-20T22:30:03-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Debido a su ubicación geográfica, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo And nbsp;",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "7278f69dc9a43b7b"
+ },
+ {
+  "titulo": "Cae en Sinaloa ‘Rodolfito’, integrante de ‘Los Aquiles’ y operador financiero de ‘Rana’",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOHY2Y08wSXZ6SU00RjVMNzNNUlBqT0pwVmUzS1pYWTQzdGFnWm5fTnY3WmZRZUhxOEFIbUVxajZSOWd5MXE5b2ZRV1d5ZlJNR1V1SzNVUHJVQmtVSV9FUjZHMkI2UTBNaWRubnR5cFlvdVdIbS1CZlNtZjlPdUdGS3l2LXFWTzBVbFQzb1FyaTgtdUZZbHRfUEhneG52dlRRaVBrNWpFMXrSAa4BQVVfeXFMTWVtSGdCNDQzbk5HVFBRLVBpcldRcktGcW9CNWRXXzZGZmpnd1BoUzExXzc2NjRMaDlDeEI0QWFSNl9XVURaMi03SE9kZHRES25GalhHd0VXR0xscndFSHNjQ1JTekYzQ1B5bFUzdW9rRFlMTy01R2Q0d3U2YkQyaVVJa3lGeE9TbVJrMl92d2lBeG54SHZydlowQ2d1bjhKeW5xX2xJY1NVd3ZaT3hn?oc=5",
+  "medio": "Excélsior",
+  "publicada": "2026-12-20T22:29:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Cae en Sinaloa ‘Rodolfito’, integrante de ‘Los Aquiles’ y operador financiero de ‘Rana’ Excélsior",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "d10c157813247db9"
+ },
+ {
+  "titulo": "Madres Buscadoras de Sonora reporta hallazgo de restos humanos en Mochicahui, El Fuerte",
+  "liga": "https://www.sinaloahoy.com.mx/portal/restos-humanos-mochicahui-fuerte-buscadoras/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-20T22:27:50-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Madres Buscadoras de Sonora reporta hallazgo de restos humanos en Mochicahui, El Fuerte Madres Buscadoras de Sonora informó que localizó restos humanos en Mochicahui, municipio de El Fuerte, y pidió respeto al proceso de identificación. Sinaloahoy - Noticias de Sinaloa y el mundo",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "fed2d8f195a1230a"
+ },
+ {
+  "titulo": "Rescatan a cuatro bañistas con dificultades para salir del mar en Mazatlán",
+  "liga": "https://lineadirectaportal.com/policiaca/rescatan-a-cuatro-banistas-con-dificultades-para-salir-del-mar-en-mazatlan-2026-12-20__1754018",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-20T22:27:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Los salvavidas intervinieron en dos hechos registrados en las playas Sábalo 2 y frente al monumento a los Lobos Marinos",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "b180556f9bd449f5"
+ },
+ {
+  "titulo": "Muere interno del penal de El Castillo, en Mazatlán; señalan tuberculosis como probable causa",
+  "liga": "https://lado.mx/noticia/22610449/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-20T22:27:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "La Secretaría de Seguridad Pública de Sinaloa informó que el hombre se encontraba internado en el área médica del centro penitenciario.",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "34ea59d69da5899f"
+ },
+ {
+  "titulo": "Cae “Rodolfito”, operador financiero de “Los Aquiles” y enlace con jefe de “Los Chapitos”",
+  "liga": "https://lado.mx/noticia/22610443/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-20T22:27:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "El operativo permitió asegurar armamento, droga sintética, un vehículo y un inmueble, que quedaron a disposición de la FGR en CuliacánLa entrada Cae “Rodolfito”, operador financiero de “Los Aquiles” y enlace con jefe de “Los Chapitos” aparece primero en López-Dóriga Digital.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "bc5759a38f3d980c"
+ },
+ {
+  "titulo": "Leyva y Mendoza guían a Mayos ante Cañeros para ganar la serie en el ‘Ciclón’ Echeverría",
+  "liga": "https://lado.mx/noticia/22610440/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-20T22:27:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Los Mayos de Navojoa remontaron en el marcador ante los Cañeros de Los Mochis, para apuntarse su primera serie en el remodelado Manuel And quot;Ciclón And quot; Echeverría",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "6def0fcf23e786eb"
+ },
+ {
+  "titulo": "Detienen a Rodolfo N, alias “Rodolfito”, presunto operador financiero de “Los Aquiles” en Mazatlán",
+  "liga": "https://lado.mx/noticia/22610425/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-20T22:26:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Fuerzas especiales de la Guardia Nacional y del Ejército participaron en la captura de un presunto integrante de Los Aquiles, grupo con presencia en tres estados.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "4378e1de3b85191c"
+ },
+ {
+  "titulo": "Localizan restos humanos en el río de Mochicahui, en El Fuerte; madres buscadoras realizan el hallazgo",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWHkzS0x4WUZSQUhOZGc0cFE5N1EwaHJGQWtwc0RhclNOb3hmekUtMGpPMkNIem0zc3p6NUdVanIyN0o3czRWVWIxMS1PMTc5bGs4R2FHYXBGTmoxNzZPeGdFUDctNWVxTnpYaDNzbmRtR1htUG1tRlVpQW1teUZNcnYtNTN1VDZVM09KYko0aWhKQUNyWFZEcDFOaFdnQWszVG05ZU83V2F0Q2pYZDljcU9vZVZpUUdBaGZoMlZZdTU?oc=5",
+  "medio": "Los Noticieristas",
+  "publicada": "2026-12-20T22:24:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Localizan restos humanos en el río de Mochicahui, en El Fuerte; madres buscadoras realizan el hallazgo Los Noticieristas",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "c83aa19e3045fe73"
+ },
+ {
+  "titulo": "Ofrecen recompensa de 500 mil pesos para localizar a Alejandro, desaparecido en Mazatlán en 2020",
+  "liga": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSlFhVkxwaVpVNVRtcDlLZk1FSWhfNGlfcW1aamVva3Y5UFBIejU1elpKblR4S0VaOUI0aEIyWnhTM3dtMDlpREI4ZjRRSFJOcFJBbHJqeW1ENkw2VzlVRWp2TE9KVjNUV2lBRzhMVmlGZ3JVdUNGV1h0T0JPRDN5aF9uNlFMdXUxcWduMlB1WklGek5pOE9sZjdzMDRUSnROQlJGa0ZjUEpPVVlyRVd5RElRdGVMNjdtX1F4WllIYkpGZ1I2?oc=5",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-20T22:22:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Ofrecen recompensa de 500 mil pesos para localizar a Alejandro, desaparecido en Mazatlán en 2020 Ríodoce",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "de54e329a48fb6a2"
+ },
+ {
+  "titulo": "Ciclista es asesinado a balazos en el fraccionamiento Lomas del Mar en Mazatlán",
+  "liga": "https://lineadirectaportal.com/policiaca/ciclista-es-asesinado-a-balazos-en-el-fraccionamiento-lomas-del-mar-en-mazatlan-2026-12-20__1754015",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-20T22:21:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "La víctima fue localizada sin vida en la banqueta y en el sitio localizaron casquillos de arma de fuego",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "2d6425cee0608974"
+ },
+ {
+  "titulo": "Entrega Sheinbaum 228 viviendas en Los Cabos, BCS: no hay día más feliz",
+  "liga": "https://sinaloa.quadratin.com.mx/entrega-sheinbaum-228-viviendas-en-los-cabos-bcs-no-hay-dia-mas-feliz/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-20T22:18:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Se tiene una meta de 46 mil 930 nuevas casas en la entidad.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "2c2529bb84c62a46"
+ },
+ {
+  "titulo": "Arrastrados por las corrientes, cuatro bañistas son rescatados en playas de Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcVJMYm1xYklhQ1dLMms1YkhrSkF6Nk8yRTYxVHRxWGFUbmpMSTJ1NHhfM3N2WjFJamd5S05zQ2J5ZWpNZ0o4bUNFZkZJcUVyVXF1c1hHNjdmX1ZmT0gxWGZZbHBMQW1aUjRMOEhoUVJUOHlvcDlJcDNQay03RjhUaS1tei1ZQm56RWt0WEZ5aXZOSExvVWhPdzZBc3VMZEJvYTFGWExTWTgzWHpqRW5OQUhlbGxWOWluM3Y3X0pYaw?oc=5",
+  "medio": "Los Noticieristas",
+  "publicada": "2026-12-20T22:12:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Arrastrados por las corrientes, cuatro bañistas son rescatados en playas de Mazatlán Los Noticieristas",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "5bbd3c69eb6161da"
+ },
+ {
+  "titulo": "Lluvia impide desarrollo de juego entre Tomateros de Culiacán y Venados de Mazatlán",
+  "liga": "https://lineadirectaportal.com/deportes/lluvia-impide-desarrollo-de-juego-entre-tomateros-de-culiacan-y-venados-de-mazatlan-2026-12-20__1754013",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-20T22:04:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "El terreno de juego no logró estar en condiciones para efectuarse el tercer compromiso de la serie",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "a38b0d59ec8f9110"
+ },
+ {
+  "titulo": "Deportaciones en Estados Unidos aumentarán en 2027, advierte funcionario de Trump",
+  "liga": "https://lineadirectaportal.com/internacional/deportaciones-en-estados-unidos-aumentaran-en-2027-advierte-funcionario-de-trump-2026-12-20__1754001",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-20T22:01:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Tom Homan anticipó un aumento de las expulsiones y aseguró que las críticas y los obstáculos legales no frenarán las operaciones migratorias",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b889ed33c58db6c1"
+ },
+ {
+  "titulo": "En operativo especial capturan en Mazatlán a “El Rodolfito”, de los “Aquiles”, facción de Los Mayos",
+  "liga": "https://noticieroaltavoz.com/en-operativo-especial-capturan-en-mazatlan-a-el-rodolfito-de-los-aquiles-faccion-de-los-mayos/",
+  "medio": "Noticiero Altavoz",
+  "publicada": "2026-12-20T22:00:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Mazatlán, Sin.- El 19 de diciembre de 2026, mediante trabajos de Inteligencia de la Secretaría de la Defensa Nacional, los “Lobos” de las Fuerzas Especiales de la Guardia Nacional y los “Murciélagos” de las Fuerzas Especiales del Ejército Mexicano en coordinación con la Fiscalía ",
+  "temas": [
+   "Seguridad",
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "ff23713bd4d5a414"
+ },
+ {
+  "titulo": "Cae en Mazatlán ‘Rodolfito’, presunto operador financiero de ‘Los Aquiles’, de la facción ‘Mayos’",
+  "liga": "https://riodoce.mx/2026/12/20/cae-en-mazatlan-rodolfito-presunto-operador-financiero-del-grupo-delictivo-los-aquiles-de-la-faccion-mayos/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-20T21:58:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "d6ecd29b1eff0085"
+ },
+ {
+  "titulo": "Con risas y diversión, Santa Bombero concluye su visita en la Plazuela 27 de Septiembre en Los Mochis",
+  "liga": "https://lineadirectaportal.com/sinaloa/con-risas-y-diversion-santa-bombero-concluye-su-visita-en-la-plazuela-27-de-septiembre-en-los-mochis-2026-12-20__1754008",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-20T21:56:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Las familias comentaron a Línea Directa que el cuerpo de Bomberos debería llevar a cabo este tipo de actividades más seguido",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "155f2b7234f4547c"
+ },
+ {
+  "titulo": "Fuerzas Especiales del Ejército y GN detienen a Rodolfo, operador clave del Cártel de Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObmpJYXFtZlBoOGdHQVc1anMzMWVZcHpvTUUzc3puTUNfXy1sUW1nc1p6SWNLTTU4UHNrdlNsd01lQzZrRG5MVzlhWVJzMFRVSENBSC1GNWZYZzJQUFdhcUswdVBZT3BUWEpxQzdLc05YbC1fd1FlTzJTS0YtNXhRLWIwSWc4Q0dqc09LZHJpSmJQbXRLQ2ZhTDBIOWdUYUZ2azg3TWY4eEs2c0lmMTNRU1AzOE5sOHVsVnoxeDFTTHphY1RlSXlXdjZTc25wRHdHM3Q1eEgzNENzdTRiM2RHbWlB?oc=5",
+  "medio": "Debate",
+  "publicada": "2026-12-20T21:56:28-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Fuerzas Especiales del Ejército y GN detienen a Rodolfo, operador clave del Cártel de Sinaloa Debate",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "16a596e06fb6f16f"
+ },
+ {
+  "titulo": "Detienen en Mazatlán a Rodolfito, presunto operador financiero del grupo delictivo “Los Aquiles”",
+  "liga": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVU9Rd2hoR1BMaVMzY3pKTG5JM19ma1FwSTRWdlMwOVYxcE43bnV6WGNNQ1haVXFoVUNHN0h4LXg0Nkp4aVJnOERDcU1wWU1CMTdla0hGTjRuZjZacVVvLVB0U0pWb2J1dDhBNE5sSFhyN3FKYUN5UkE5dWRwR1JqcDdPb0gzclhjV3gyRl80RzQ4X3pqZWNkTlBqS1g4bmY4aG9PV21xR2laMWRoQllLTnpNRU9RYzBuNzBJbnFfdHZDZnRlSURz?oc=5",
+  "medio": "Los Noticieristas",
+  "publicada": "2026-12-20T21:53:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Detienen en Mazatlán a Rodolfito, presunto operador financiero del grupo delictivo “Los Aquiles” Los Noticieristas",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "643ef4eb621bd3f1"
+ },
+ {
+  "titulo": "Fuerzas federales detienen a “El Rodolfito”, presunto operador financiero del Cártel de Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQY0pSQTg2UjZpUWlTdHVoMy11ZHZtUUxnQmZKQzBlVnhfTVNwMmFpN0dqSEZ4S3RBNDh1cElkeGVxcmlxTHBhSE1NMVFVUnBva1BmVWw2Qk9hSTNBTUVYa2g5RERsXzRwNWRkenk0NTZ6QzVmdDZzdXZ6UEdUczJlaGQzNVFXZjRnMDRuLU1SMm42U3N5WUZrUndzaE5WWVcyU3gtT2cwa3JBX3E5azF6c2NUeFVhR0Y1bVdVZjE2dmVEVHVpMFU3OVpnbVhPYTMzRE12X19YZXh1dks2dmtTczVodHdJMnpJQURIRENNWmljdGgxekQ3ajBPMlg?oc=5",
+  "medio": "Línea Directa Portal",
+  "publicada": "2026-12-20T21:46:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Fuerzas federales detienen a “El Rodolfito”, presunto operador financiero del Cártel de Sinaloa Línea Directa Portal",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "a2fc40b59052d995"
+ },
+ {
+  "titulo": "🔴 #ÚltimaHora | El gobierno federal informó sobre la detención de Rodolfo 'N', alias 'El Rodolfito', señalado como operador del Cártel de Sinaloa e integrante de Los Aquiles, célula afín a la facción de Los Mayos. 📺#MILENIO21h con Alma Paola Wong",
+  "liga": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNGJVdHYycE8waUEwLTVXVzlqOHRBTU9STmVmOC04Vnh3bVN1eWZfRHRVajlXYTJfVkhvbHF5Ykk4VWlETWZia1hJSTBPLTBiMFdlNXBhRk1vcXprTnZjRmhTUFd5RjdGcXVMWnd1bF8tRzRHMEs2WjBkN0xXUk9NMlpvVWNqSWIwbVRvMHZNMWM5aVVGWG0yRTNiZHgwNW5SMDFRSzJrdGNIQmlQZzVFdkRnOHZGalJYc1lUM3B5U2U0VGFuVHhJSkVOaUNGWXJISEV1eDk1bU5aX2VhOUNDQk44VzZjUVhpcmFDWlptNA?oc=5",
+  "medio": "Facebook",
+  "publicada": "2026-12-20T21:44:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "🔴 #ÚltimaHora | El gobierno federal informó sobre la detención de Rodolfo 'N', alias 'El Rodolfito', señalado como operador del Cártel de Sinaloa e integrante de Los Aquiles, célula afín a la facción de Los Mayos. 📺#MILENIO21h con Alma Paola Wong Facebook",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "8fdf53b5a6f3bf88"
+ },
+ {
+  "titulo": "Reforma 70: Vitória",
+  "liga": "https://riodoce.mx/2026/12/20/reforma-70-vitoria/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-20T21:42:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "6628936123848b04"
+ },
+ {
+  "titulo": "Rocha Moya mantiene escolta pagada por gobierno de Sinaloa: El Universal",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGhaMEhNUEU2SXFrVDd0UEN2TE9CUzhfeDg0dEVjdnJWc3o2V2lJdkYxYUZBU1JKMnRoNVc2Zkg5cGRGZl9TZTAwaGYwMGVGX0o0Y2cxQW9LSHNkX3dWc09ZTnhOMEE4VmVQdjRnWmd0bmhxUG1QeVljZmJEcjZaX2FYZVRGTi11dkY3SkVsLWZsYnU5eXN0Mnh1X3JDRXA2c0diblhfTjdIWFRJ?oc=5",
+  "medio": "XEVT",
+  "publicada": "2026-12-20T21:34:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Rocha Moya mantiene escolta pagada por gobierno de Sinaloa: El Universal XEVT",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "4afb887e8e0004d6"
+ },
+ {
+  "titulo": "Policía Municipal y Guardia Nacional supervisan venta de pirotecnia en mercados de Mazatlán",
+  "liga": "https://www.sinaloahoy.com.mx/portal/supervision-pirotecnia-mercados-mazatlan-navidad/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-20T21:33:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Policía Municipal y Guardia Nacional supervisan venta de pirotecnia en mercados de Mazatlán La Policía Municipal y otras corporaciones supervisan los mercados Hidalgo y Pino Suárez para prevenir la venta irregular de pirotecnia antes de Navidad. Sinaloahoy - Noticias de Sinaloa y",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "31c4d36d78be21e6"
+ },
+ {
+  "titulo": "Depresión navideña: estas son las señales de alerta",
+  "liga": "https://www.tusbuenasnoticias.com/noticias/sinaloa/2026/12/20/68597-depresion-navidena-estas-son-las-senales-de-alerta",
+  "medio": "Tus Buenas Noticias",
+  "publicada": "2026-12-20T21:33:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "El cierre de año puede traer la depresión navideña, expertos explican qué cambios podemos observar en nuestros seres queridos",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "433e3184d5821722"
+ },
+ {
+  "titulo": "Detienen a Rodolfo N en Mazatlán; lo señalan como presunto operador financiero de Los Aquiles",
+  "liga": "https://www.sinaloahoy.com.mx/portal/rodolfo-rodolfito-detenido-mazatlan-aquiles/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-20T21:31:29-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Detienen a Rodolfo N en Mazatlán; lo señalan como presunto operador financiero de Los Aquiles Rodolfo N, alias Rodolfito, fue detenido en Mazatlán. Es señalado como presunto operador financiero de Los Aquiles y quedó a disposición de la FGR. Sinaloahoy - Noticias de Sinaloa y el ",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "50abb55be1e0892f"
+ },
+ {
+  "titulo": "Operadora de Playas rescata 1,274 nidos de tortuga en Mazatlán durante las temporadas 2025 y 2026",
+  "liga": "https://www.sinaloahoy.com.mx/portal/nidos-tortuga-mazatlan-rescate-playas/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-20T21:29:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Operadora de Playas rescata 1,274 nidos de tortuga en Mazatlán durante las temporadas 2025 y 2026 La Operadora de Playas reportó 1,274 nidos rescatados en dos temporadas y 91 liberaciones públicas durante 2026 en Mazatlán. Sinaloahoy - Noticias de Sinaloa y el mundo Sinaloahoy",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "6f75a32b2ae5dace"
+ },
+ {
+  "titulo": "Detienen a 'Rodolfito', integrante de Los Aquiles, en Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZEtVTUx5Nm5BaGFqU25OU1JsSjAxQm11Y0s5VXpEUmhUVG95UzhvVVd1ODZHNmhublhpNUhfSU9ZRFNNb0tuUEU0ZWhfV0d3a0tHaG9ZYU96VERTX3E5cGZjVnRIUnFiY2dPb2Y5dmhCNDNsWUFQaEMwaW1veDF0RWo0V1BxaXE4eE9NQ0dBclZmVTk40gGUAUFVX3lxTE83WEJSMk5ldVFTaTZYWi1KZjYzdW0xSTYyQ1A3emhaX05tcEFLdUFhWkdFWWlhXzAwcjhidjR3X21GYlhmb2VVeFZGR3h2M0pCQ3I0SmkwYVVWQlVrVVN4dmt3a2VZY0lGZzJhZ3RsNExlX1hYVmg1TWRrdHNjWFZPd293Zy1UcVo2bXJfcDEzMDFBajc?oc=5",
+  "medio": "MILENIO",
+  "publicada": "2026-12-20T21:28:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Detienen a 'Rodolfito', integrante de Los Aquiles, en Mazatlán MILENIO",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "e547bf08ab7cf29c"
+ },
+ {
+  "titulo": "Asesinan a balazos a ciclista en Lomas del Mar, en Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTRoSWxueTBIMHliaTYzSFNDN1diWWJRdnBZSE9mbG5oWDlsRVNUYVEzYVgzX3RlV1dCMjZKVkJ5WkpKTkYxRlpDWkRpbGZLaXo5RFBDeVY5dWhpeVFmSHBwYWktU083dWNKTDV1eXJadV9PSFlDNUROYVBCUk5QVUtKbTc1NHhnbFdkX1RXYVZRNFVjN0V0alVieUFRUEFWRFBYbDhtSHlEd0Y2VU9adkpnWGFuVHlHamYybDN3?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-20T21:25:13-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Asesinan a balazos a ciclista en Lomas del Mar, en Mazatlán Debate",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "783cbb8c33c6d7a7"
+ },
+ {
+  "titulo": "Deja volcadura 2 fallecidos y 3 lesionados en Galeana, NL",
+  "liga": "https://sinaloa.quadratin.com.mx/deja-volcadura-2-fallecidos-y-3-lesionados-en-galeana-nl/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-20T21:24:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "La corporación informó que las tres personas lesionadas fueron trasladadas a la unidad de shock trauma del municipio de Galeana.",
+  "temas": [
+   "Accidentes",
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "0e5bc49a44442fd7"
+ },
+ {
+  "titulo": "Detienen en Sinaloa a “El Rodolfito”, supuesto operador financiero de “Los Aquiles”, afines a “Los Mayos”",
+  "liga": "https://reflectores.mx/detienen-en-sinaloa-a-el-rodolfito-supuesto-operador-financiero-de-los-aquiles-afines-a-los-mayos/",
+  "medio": "Reflectores",
+  "publicada": "2026-12-20T21:21:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Elementos de las Fuerzas Especiales de la Guardia Nacional y del Ejército Mexicano detuvieron en Mazatlán a Rodolfo “N”, alias “Rodolfito”, identificado como supuesto operador financiero del grupo delictivo “Los Aquiles”, The post Detienen en Sinaloa a “El Rodolfito”, supuesto op",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "e399be29351c83a1"
+ },
+ {
+  "titulo": "Alcantarilla abierta en la avenida Internacional de la colonia Benito Juárez deja herida a una pareja en moto y daña un automóvil",
+  "liga": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOajJ6aDA2MXpJZFJoNzVvWHlubkpwcURON0FoQzNubGhqbmpCajZ3MFdtZGhvZW5qX09QRE5HcENJUGhjSDZtY2hZR3pucDloSkZ4SHZzQloxOGpuQWVET2pEZVZxTGd5V3BOYUlVUGRzSlpyUGtOLUdGU1gydVAxX3lubl81MTgtV2lEVDJUSU1jMzF0S1B4YU1tS085dHMzNk9ta25hNTQxT2JUXy1PamdlRTA5b0YtbmRNUTFZVFZXVmZNZU5FZUdHRkdNQnFZTEdLdGltMVdOZkpKbTh5ZDFGbzJfamJJY1BwVWVmMUZYcVV1SjZ0Y1RHYkxPY2NaUldTVU1wVEwwSER3TFgyNmRhVzdRVTZya2w5ZQ?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-20T21:20:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Alcantarilla abierta en la avenida Internacional de la colonia Benito Juárez deja herida a una pareja en moto y daña un automóvil Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "4650b7fbd7016daa"
+ },
+ {
+  "titulo": "\"Rodolfito\", operador de \"Los Aquiles\", grupo afín a \"Los Mayos\", cae en Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWZPSWxQdHdzOTQxLXpaWGtibS02Z21iRXNHQkQ5c3FQdmZwV0dBTDlEQmY4V3B2NzdvaDJwVmlNaFVuMENwYVNEeTU4SFl0eEg2bV9sb0xlTHBsaWJ6OE9uYVVJSk9SWDc4UlVRMHFGcUJSaXBtLU1wZzU1cDdzZlVId19oMWR1d1J0VnFtQ2hpanMyQzhiMzRWNUZFcWd2YXRWS0xVOEIzUQ?oc=5",
+  "medio": "Sin Embargo",
+  "publicada": "2026-12-20T21:19:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "\"Rodolfito\", operador de \"Los Aquiles\", grupo afín a \"Los Mayos\", cae en Sinaloa Sin Embargo",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "b97add71b6ef80d0"
+ },
+ {
+  "titulo": "Rocha Moya mantiene escoltas pagados por gobierno de Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZEpuVlhoa1ViUjJFVjVuSnh0Yk5XQWl6WXE0RUlWRS1ubTNIWWdrLVc3SmdZMDlsM0R4Nk5XT1JwZTJSZkl5SERSOTlXcF9obUJaMm9WZ3Y0VFh2NTRJQXNGU2MxNER3UzRtVHpzWFZDeF9MVk5TMXdDUWtSMXRaSThJMDlPVFg2Qng5WTVBMmVqQQ?oc=5",
+  "medio": "El Clarinete",
+  "publicada": "2026-12-20T21:14:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Rocha Moya mantiene escoltas pagados por gobierno de Sinaloa El Clarinete",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "bd469149f1cf3843"
+ },
+ {
+  "titulo": "Fallece reo por causas naturales en el área médica del Penal de El Castillo, en Mazatlán, dice SSP",
+  "liga": "https://riodoce.mx/2026/12/20/fallece-reo-por-causas-naturales-en-el-area-medica-del-penal-de-el-castillo-en-mazatlan-dice-ssp/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-20T21:13:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "8921d7d8904fa4cf"
+ },
+ {
+  "titulo": "Capturan a \"Rodolfito\", operador financiero y hombre de confianza de los hermanos Arzate García en Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYnN4aTloajloajdPT0NkNFV6WVZ2MXVGdks0UG1QZ3ZtY3pPb0loVHZVTmhaeVNjcDh1dHNRREVwb2kwNFl0RGVrbF9VbXpnalpHYlFjNGsxSXNveXduSG10djRKOFNtbmdwRkxQX3Y3aUpMUGxNMEFqNHFXZU1zYllfYzAwajhmd09XelM1TUVzVU4yUGRaWS13aVhrdjR0a2hSSHQ5ckJONmdsbUtkRGVJRmk4UmozNWlrUjlzT2JXcWl0X2JPMEJ2UFhKanJNcVhHR0I4aTc0ZC1PMkI0TdIB-wFBVV95cUxObkFaVGtmSkFjdWpETnpMX3JRdHZmNng0UUFGUmpKMkhRYWdLU0ZmMENvTWlBUDQyYTBOMU5Bd0JFdHBJTEhwbUw2QWttUUhHeURPTURkVmRxOG8ya0RBM2NUT1p6T0txVFRvZ0I5TzhQeDRzd2JNTE44N1dnV1RzMGZrLWd5ZmpUX3RGV3RLLW4zRnJROHpMWFdWUEtVbzBHdUlFVjh5Q2laSHdsZW1xdVRlOUhNVGFhQVRuYURFZGpldTZteXdONzdGR0hRZGhhMFRoLXhUMl91RzluRngzSklQM0FGVGxwWFlQZENTeEZGSnFNV2NrN1pHSQ?oc=5",
+  "medio": "Infobae",
+  "publicada": "2026-12-20T21:13:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Capturan a \"Rodolfito\", operador financiero y hombre de confianza de los hermanos Arzate García en Mazatlán Infobae",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "ab095bfe902083cd"
+ },
+ {
+  "titulo": "Detienen a ‘Rodolfito’, Presunto Operador Financiero de Los Aquiles, en Mazatlán, Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR1NVZlBxdTd4Y0lNUFFaQ0dYeXQyUVJTeWd1X2QybTZ0YmJJYWt6ZEtYc3RXNWd6NVRFRzNWMEthcWxCZi1yR3liZXpZZFNhODB2VEdvelR6am15QW9keFlZSWdEdk9HQktrdE9ScFBMNVZERzVNUXZoLXlKek45UVBBUWs0bTJ0M3h6VG90WnViSWJ0RElOVUVrZFJtZEcwdEJFVmZvOWdRVGJJbjJVb212M0hrc3JCNjg0SHdhSzNNR1ZWR3lDd0p1T2ZyZw?oc=5",
+  "medio": "N+",
+  "publicada": "2026-12-20T21:12:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Detienen a ‘Rodolfito’, Presunto Operador Financiero de Los Aquiles, en Mazatlán, Sinaloa N+",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "bf6faee4d7a39814"
+ },
+ {
+  "titulo": "LMP 2026: ¡Jonrones de Leyva y la serie es de Mayos de Navojoa ante Cañeros de Los Mochis!",
+  "liga": "https://www.luznoticias.mx/2026-12-20/deportes/lmp-2026-jonrones-de-leyva-y-la-serie-es-de-mayos-de-navojoa-ante-caneros-de-los-mochis/320187",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-20T20:54:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "e4332acdfa575171"
+ },
+ {
+  "titulo": "Operativo Centella en Guasave cumple un mes: comercio y ciudadanía buscan paz",
+  "liga": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR3QtY1Vjam1CWVJydWZ3ZkctOVFzMmo4NFhEY0tKSElFVVlKVHNvTnQwN1piMklWV1FiSGo0eWQxcVN5ZElHcjVyUjZweEhRdDlnMFBKTzdHU1d6dE1qWkVubC1GdGVhRFI3NjZVQU5meVBWZEE3RjR5d1hOWnBKdHAzUy13ZTBjNERVcnV0TEZRdWhGOXV1YzZidWNPeEdwendOb241Z0F2VXlWcll3TV9wOGM4Q1hFQk1BdFEtdHBKM3hVYkFLQmdQOE1kZ1ZlU19Xdw?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-20T20:52:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Operativo Centella en Guasave cumple un mes: comercio y ciudadanía buscan paz Debate",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "868e3eb517ba70d6"
+ },
+ {
+  "titulo": "Lluvias muy Fuertes a Intensas Amenazan Durango, Sinaloa y Nayarit Esta Noche",
+  "liga": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcmRUY0JQR1ZFN3J5bG5tWV9WWDBhaWVUZ2RPeUprSkxrR1pXTmRaWkxBQ3pCejhoRWZjOHJuNTlib0c5akJHQWxkN2hCVWdIYzlmR1o0UE1rV3RaTGtwTmc5NzBYTUlVWkx6eGktbTgzQ2pySW5mWFlCYUF3aUZYS1FsclZrZ2tWUmZyQmhvbUctSU0wUHhiY0tlTHpfWmU4cmZaS05QR3cwaEw3djNVNFpMVTIwMTloN19RWkE5a1E3a0tMTUtEbG1IaHI0RE44cnFmRzdtWTk?oc=5",
+  "medio": "N+",
+  "publicada": "2026-12-20T20:52:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Lluvias muy Fuertes a Intensas Amenazan Durango, Sinaloa y Nayarit Esta Noche N+",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "9b79beeaf96bdd3f"
+ },
+ {
+  "titulo": "Mayos remonta ante Cañeros y se queda con la serie en Navojoa",
+  "liga": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXlCWGw5OFJHZTg2TEZfTXpkcGgzeHd6UHJxVldhUE5RX28tb2ZCaHE4WGpEQzlBVXF3M1FweXBWQzdreG5WTlZiZjE1NXYwUFFqM25sOHZ6ZGVYQktlUmpIeWxObjYzRWp0UWtacjNMV05nY0lxNzljdWd4OTk1cXdtZU5feGNpdklrZzNZZkEzbDgxVEFoZmVyc25KeXVNX0tIekNSb3QySlE0WUZtS2g3M28xQQ?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-20T20:51:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Mayos remonta ante Cañeros y se queda con la serie en Navojoa Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b9b9b3fc3413bc17"
+ },
+ {
+  "titulo": "Chonitos saca su mejor futbol y avanza a la final",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeWhudG1ycVdqUDQ5YVhyOXo4VGpuQkZsUGpzQUFXWEo2YnVrdURzZXg5Vk8yV0x4bTFMMlpkcmdnM3NKSnNld000aXlmS0VIdXkyaHVBcTNVN2lVRnVzSjJWcG1YYVVCV0JXdThrNzlfYjNYQ0hiQmRLZ0FmTnNsWWp5a216X2xrTnZlc3ZibzR2QTNCTXltM0VnZmFBNUVtX2tVQkZtdFhDYjdsWHgxdA?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-20T20:46:50-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Chonitos saca su mejor futbol y avanza a la final Debate",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "d09179aaa240670c"
+ },
+ {
+  "titulo": "LMP 2026: ¡Charros de Jalisco remonta y se salva de la escoba ante Naranjeros de Hermosillo!",
+  "liga": "https://www.luznoticias.mx/2026-12-20/deportes/lmp-2026-charros-de-jalisco-remonta-y-se-salva-de-la-escoba-ante-naranjeros-de-hermosillo/320185",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-20T20:46:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "56d61c08e256a99d"
+ },
+ {
+  "titulo": "Autoridades detectan tres envíos de presunta metanfetamina hacia Catar, Italia y España en el aeropuerto de Ciudad de México",
+  "liga": "https://www.sinaloahoy.com.mx/portal/envios-metanfetamina-aeropuerto-ciudad-mexico/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-20T20:39:53-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Autoridades detectan tres envíos de presunta metanfetamina hacia Catar, Italia y España en el aeropuerto de Ciudad de México Tres envíos postales con destino a Catar, Italia y España dieron positivo a metanfetamina durante una revisión en el aeropuerto de Ciudad de México. Sinalo",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "90d81f356037e4cd"
+ },
+ {
+  "titulo": "¿Sales de vacaciones? Toma en cuenta estas recomendaciones",
+  "liga": "https://sinaloa.quadratin.com.mx/sales-de-vacaciones-toma-en-cuenta-estas-recomendaciones/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-20T20:30:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Durante 2025 se registraron 68 mil 369 reportes de incendios en casa habitación, recibidos por los sistemas estatales de emergencia.",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "d973522edf5083cb"
+ },
+ {
+  "titulo": "LMP: Algodoneros de Guasave pierde la serie por limpia y llega a seis derrotas consecutivas ante los Águilas",
+  "liga": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZ1RyeFdsWkNWZ2VtTUFvcUtYRmdMbDRPWXpwYk1GSW1YREJxZHc1bTJra3BTTDJ5bjVZTjY0RE1TZWpObTVrMGhHOWtfWVBILUJaQTI1Sy1ZNHZBaWI1SUhKSFJINWJKSzRhdHRRbWJMd1dMcWtBZkpLbmtGc2hPMW9Eekk4bHBGRWdBbWZOYnpQeEQ1T1BuYmtCTnIzRG85VG1sbVhIeTd4TGIzQUNRZlJxeVpOY3l2NG5NUUQ4b2NGdmVfZU9xNGl3WHpLWWZmWFlIQkZtNDRZQXJ1OHUtZjR6WmEtbUEtMmFCa1pGdzl6NGs?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-20T20:23:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "LMP: Algodoneros de Guasave pierde la serie por limpia y llega a seis derrotas consecutivas ante los Águilas Debate",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "0c17781a3d0a7708"
+ },
+ {
+  "titulo": "Demandan Gobiernos locales de NY a Trump por renombrar el lago Ontario como lago América",
+  "liga": "https://riodoce.mx/2026/12/20/demandan-gobiernos-locales-de-ny-a-trump-por-renombrar-el-lago-ontario-como-lago-america/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-20T20:15:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "7170cf903a5f36a7"
+ },
+ {
+  "titulo": "LMP 2026: Salazar pega jonrón y Águilas de Mexicali saca la escoba ante Algodoneros de Guasave",
+  "liga": "https://www.luznoticias.mx/2026-12-20/deportes/lmp-2026-salazar-pega-jonron-y-aguilas-de-mexicali-saca-la-escoba-ante-algodoneros-de-guasave/320183",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-20T20:13:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "ed60ed1b5eaa3d75"
+ },
+ {
+  "titulo": "LMP 2026: ¡A blanqueada por blanqueada! Robert Dugger y Édgar Torres lanzaron juegos completos de tres imparables en Tepic",
+  "liga": "https://www.luznoticias.mx/2026-12-20/deportes/lmp-2026-a-blanqueada-por-blanqueada-robert-dugger-y-edgar-torres-lanzaron-juegos-completos-de-tres-imparables-en-tepic/320182",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-20T20:11:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "022ab87adb55b826"
+ },
+ {
+  "titulo": "Prevé sector agrícola negociar precios del maíz con la SADER en enero",
+  "liga": "https://vivalanoticia.mx/preve-sector-agricola-negociar-precios-del-maiz-con-la-sader-en-enero/",
+  "medio": "Viva la Noticia",
+  "publicada": "2026-12-20T20:06:15-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Baltazar Valdez Armentía, líder de Campesinos Unidos de Sinaloa, informó que se prevé instalar mesas de trabajo a principios de enero de 2027 para definir los precios del maíz del ciclo otoño-invierno. Explicó que este fue el acuerdo con el gobierno federal, a través de la Secret",
+  "temas": [
+   "Economía y empleo",
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "f543737f0aa9e155"
+ },
+ {
+  "titulo": "Cancelan por lluvia el tercer juego entre Venados y Tomateros en el Teodoro Mariscal",
+  "liga": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS1NwMmZsSHZqMGNqWG5TQXoxLWFGU0hqY3FRdXJHOHhKYy1GdllkdDNrN19KTUpvSms1QVFaM0dOSllTZkJjOW1yUTBtdWU5MnBhTWtXMGR0d0NoTUw5dUQ4eUcwUFRtTkFUck5Lc2pvWVN5TWtXNEs2NlNuMHhaVFY3ZTZsWFhLNDRUMml2ejdwVkpfdG1BcmhKQXFPdlV4V2Nnekw1WmJYOEx5ZTl0WTc2S1dfVzZMVlJCTDJ4czROV1ZFVDNrWWNLMlZKSU5MUjN0cg?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-20T20:04:22-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Cancelan por lluvia el tercer juego entre Venados y Tomateros en el Teodoro Mariscal Debate",
+  "temas": [
+   "Campo y pesca",
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "332bdeab0c679531"
+ },
+ {
+  "titulo": "¡Desfile Navideño “Jesús es la Onda” llena de luz y alegría las calles de Los Mochis!",
+  "liga": "https://noticieroaltavoz.com/desfile-navideno-jesus-es-la-onda-llena-de-luz-y-alegria-las-calles-de-los-mochis/",
+  "medio": "Noticiero Altavoz",
+  "publicada": "2026-12-20T20:00:28-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Los Mochis, Sin.- Entre luces, música, color y un ambiente lleno de unión familiar y de fe, miles de mochitenses se dieron cita en el centro de la ciudad para disfrutar del tradicional desfile navideño “Jesús es la Onda”, que durante dos días llenó de alegría las principales call",
+  "temas": [
+   "Cultura y tradiciones",
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "6aacaacd08c371f3"
+ },
+ {
   "titulo": "Asesinan a Antonio en calles de la colonia Francisco I. Madero, en Mazatlán, Sinaloa",
   "liga": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMVVCb2w5NUoxTmdUcnA5OTgtUms1MHJYbzk0dWg3d1E2ZmQ0MkV4RDh3Q0QzSTFtendnWngwS0hJTjhrRTBmeS1ZcHgtZV9pQ0ZvSVU0MlI1ck5PY1dueVhwS0ZkQkVFU05KUGVpLWZlRFVGcEJVdHdZck9yc2pLTkpveGtqTktFZDFoOEMyNko1Tm5QR2pxb20tVXhrLVQ2VEdoTkRTS3lhbkJ5SERYQ0NWdTBXYWg0Z1J6eWxpeExnSUk?oc=5",
   "medio": "Los Noticieristas",
@@ -28,6 +1044,35 @@
   "id": "9bb9e51ccd2cfa72"
  },
  {
+  "titulo": "Se incendia tráiler en la vía Villahermosa-Frontera en Tabasco",
+  "liga": "https://sinaloa.quadratin.com.mx/se-incendia-trailer-en-la-via-villahermosa-frontera-en-tabasco/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-20T19:54:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "El incendio del tráiler ocurrió a la altura del kilómetro 23 de la carretera Villahermosa-Frontera.",
+  "temas": [
+   "Movilidad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "cedcb73f1788cdea"
+ },
+ {
+  "titulo": "Navidad llega hasta Revolcaderos, Badiraguato; José Paz López lleva regalos y sorpresas a familias en Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNm1KZHVXWFo2YndvVFJmMjE4eDd3dnJKT2NSbXlTWDBnU3lzT1d2T0szVmdlZkRBeG9MdUZmdElZSVU3cVVMSnN1OGZ4YXNWd3JSXzhSdjhrRlhQQ1k0Vm5KUmswSjVlQTdPdWlYTXo2QzVVM1gzOWZIY1BCZjJROWZoNlJPVG13aXREMEt2UzhFMVJJemhQR3lfQTg3NTZp?oc=5",
+  "medio": "La Jornada Estado de México",
+  "publicada": "2026-12-20T19:51:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Navidad llega hasta Revolcaderos, Badiraguato; José Paz López lleva regalos y sorpresas a familias en Sinaloa La Jornada Estado de México",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "1c3b9f72703305af"
+ },
+ {
   "titulo": "Así luce Guasave, Sinaloa, a un mes del operativo Centella tras la detención de \"El Chapo\" Isidro",
   "liga": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNHV1R3BwSHdaTktOQ2ZZMm52Qk1ZWEsxQ3ZLZWliVklxUXlWaDFzaW4zejRTdmhlSzRiVkVaNlItV3FURDBsUHEzOVZmZTdrcGpHcjQ2R0tuVXkwdFpkVUFDY0VFczd4bkJKV2hMV084SW8yWXg5QWp5RkRQN3RBdDRSeWEtQmE0VGtVVUNCYzRWSnhCVktSektZMTVwbTZiS0NWYXlBaEtURmVFYkpJdFh5TFZWX1J1ZXF4N0x5TEIwV1dFNDhYZ1p3alB2RFE?oc=5",
   "medio": "Los Noticieristas",
@@ -42,6 +1087,20 @@
   "id": "c5ebdbd9bff1687e"
  },
  {
+  "titulo": "¿Quién es Jesús Alejandro Dautt? El exfutbolista de Guasave que triunfa en El Salvador con el Inter Santa Tecla",
+  "liga": "https://www.luznoticias.mx/2026-12-20/deportes/quien-es-jesus-alejandro-dautt-el-exfutbolista-de-guasave-que-triunfa-en-el-salvador-con-el-inter-santa-tecla/320181",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-20T19:50:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "cba632373cd050ad"
+ },
+ {
   "titulo": "Choque entre dos autos deja daños por más de 20 mil pesos en el Centro de Los Mochis",
   "liga": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMWVfd3hqTG1KeHFVTDc2ZUdPZnQtN0x0Y1p2bzVVcnN1V3ZEaFZ6OGV6WTFWZkRveWlmYWRVZGl0SlVIaUMtTnNZYnpNZUFrTjhiTnhfa1laTU1SdlFYNWNFTWhkWnNzdm8yeEVHMElKOG5yR201clhITUU4V1ZucGcxbmd3RlR6ZHFFcnpQd2RMTmRPT2hYekRIN2xJWGxoaG4zR2tTbkVQSHJfb0pvX05OZUZZYWxsM3ZFRXJWcFVKaEpHbHFIRTNDeHdlSU04MUwxZlQ1NGN6OVJ5blJqNw?oc=5",
   "medio": "Debate",
@@ -54,6 +1113,34 @@
   ],
   "local": true,
   "id": "35ab4ee30ac102bf"
+ },
+ {
+  "titulo": "¿Cómo estará el clima en Sinaloa? Culiacán llegará a los 30.7 grados este domingo",
+  "liga": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQnBMR2RJOXJjMGV1SEg5UFUyWWxBN2FGQkxkMlU4d2NyU1lZTFBsUUdEWlBKMl9mOGdZZEVWUmU5NkFQaVFBY0l3UHVQTkE2b1lsWTB6cFA0MExEa3o3NTFMeFBiZnpQRVlROHBHbmVnMHNqMkF6MF95ekkyam9BRXdlbmZyUXRLYUt1MUVzNXZXaUZrR3VKT2JvZzBpcGhvcmFyNmRmZENYSXNlSzFEZ1VianFBOFVvalA2S2I2SzhKeXo5ZnRV?oc=5",
+  "medio": "El Sol de México",
+  "publicada": "2026-12-20T19:46:04-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "¿Cómo estará el clima en Sinaloa? Culiacán llegará a los 30.7 grados este domingo El Sol de México",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "3b200046a89623e8"
+ },
+ {
+  "titulo": "En cuatro días han recuperado 17 cuerpos en fosas clandestinas en Mazatlán",
+  "liga": "https://riodoce.mx/2026/12/20/en-cuatro-dias-han-recuperado-17-cuerpos-en-fosas-clandestinas-en-mazatlan/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-20T19:45:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a1ddd0a3e8403c92"
  },
  {
   "titulo": "Luces navideñas causan incendio en una casa en el fraccionamiento San Fernando, Mazatlán",
@@ -113,6 +1200,20 @@
   "id": "92b5f9eb5349eed2"
  },
  {
+  "titulo": "Investiga FGE de Puebla presunto feminicidio en San Diego Manzanilla",
+  "liga": "https://sinaloa.quadratin.com.mx/investiga-fge-de-puebla-presunto-feminicidio-en-san-diego-manzanilla/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-20T19:36:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "De acuerdo con los primeros testimonios, uno de los hijos de Magdalena llamó a su madre para pedirle que no acudiera a la vivienda.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "af5a7c1af61c2fc4"
+ },
+ {
   "titulo": "Dos boxeadores protagonizan un doble nocaut simultáneo; así se definió al ganador | VIDEO",
   "liga": "https://www.luznoticias.mx/2026-12-20/deportes/dos-boxeadores-protagonizan-un-doble-nocaut-simultaneo-asi-se-definio-al-ganador--video/320180",
   "medio": "Luz Noticias",
@@ -153,6 +1254,20 @@
   ],
   "local": true,
   "id": "ddf29b209966b662"
+ },
+ {
+  "titulo": "Arremete Trump contra republicanos que votaron por su destitución",
+  "liga": "https://sinaloa.quadratin.com.mx/arremete-trump-contra-republicanos-que-votaron-por-su-destitucion/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-20T19:18:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "El mandatario también celebró la derrota del excongresista Thomas Massie, de Kentucky.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "fc1302924ded5e77"
  },
  {
   "titulo": "Michael Jackson y su legado: el documental que revivirá su legendario show en el Super Bowl",
@@ -211,6 +1326,20 @@
   "id": "18911cb294793e28"
  },
  {
+  "titulo": "Violencia en Sinaloa: jóvenes sobreviven a un ataque a balazos en Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1NVem51aWtON3NyTVhLVFZMdnFmN1gzSVdOdHZxZ21Vc1BBa1lxNmxjM1RiYzZ4ZkNhUE1HVlM5WDVrdklDWE5NM2Y4RlJhcjNKdkNETGFaZzhuWk44UGJoeXBqSnlxalJKVmtWWWZPWF9tNV9id2FNOXNWekhVaW92SENyVHFLZ2xhWDZKcTZ1dDdTbk81bkNzQ3B1Yk5WVFl3Rjc3azhJSElMTzdESG93dXRqVFNydEhCWFlQb0VnUUdkWHc?oc=5",
+  "medio": "El Siglo de Durango",
+  "publicada": "2026-12-20T19:00:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Violencia en Sinaloa: jóvenes sobreviven a un ataque a balazos en Mazatlán El Siglo de Durango",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "9c40a1ceb99e8d9e"
+ },
+ {
   "titulo": "\\\"El Pirata de Culiacán\\\" insultó al cártel más unido",
   "liga": "https://lado.mx/noticia/22609675/",
   "medio": "Lado.mx",
@@ -237,6 +1366,48 @@
   ],
   "local": true,
   "id": "591c911d4498d27c"
+ },
+ {
+  "titulo": "Firma Sheinbaum decreto para restituir 7 mil hectáreas más al pueblo yaqui",
+  "liga": "https://riodoce.mx/2026/12/20/firma-sheinbaum-decreto-para-restituir-7-mil-hectareas-mas-al-pueblo-yaqui/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-20T19:00:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "15c1f1f71896da89"
+ },
+ {
+  "titulo": "Evaluarán con periodo de prueba si se requieren semáforos en el nuevo malecón margen izquierda",
+  "liga": "https://vivalanoticia.mx/evaluaran-con-periodo-de-prueba-si-se-requieren-semaforos-en-el-nuevo-malecon-margen-izquierda/",
+  "medio": "Viva la Noticia",
+  "publicada": "2026-12-20T19:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "El secretario de Obras Públicas del Gobierno de Sinaloa, José Manuel Acosta Bernal, informó que la dependencia cuenta con el presupuesto y los materiales listos para instalar topes, pasos peatonales a desnivel y boyas en el recién inaugurado malecón margen izquierda, aunque está ",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "74d6f5b5e5f61776"
+ },
+ {
+  "titulo": "Ubican al Zoológico Guadalajara como el mejor de México y Latinoamérica",
+  "liga": "https://sinaloa.quadratin.com.mx/ubican-al-zoologico-guadalajara-como-el-mejor-de-mexico-y-latinoamerica/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-20T19:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "La guía resaltó las distintas experiencias que ofrece el parque a sus visitantes, entre los que figuran el Safari, el teleférico y el acuario.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "58c7d568625970f1"
  },
  {
   "titulo": "Recuperan un vehículo minutos después de haber sido robado en Culiacán",
@@ -337,6 +1508,20 @@
   "id": "654df619122c4c2f"
  },
  {
+  "titulo": "Licitó Isife ocho nuevas preparatorias Margarita Maza de Juárez; proyectan 19 en Sinaloa",
+  "liga": "https://vivalanoticia.mx/licito-isife-ocho-nuevas-preparatorias-margarita-maza-de-juarez-proyectan-19-en-sinaloa/",
+  "medio": "Viva la Noticia",
+  "publicada": "2026-12-20T18:40:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "El director del Instituto Sinaloense de la Infraestructura Física Educativa (Isife), José Cipriano Serrano, informó que Sinaloa contará con 19 preparatorias del programa federal Margarita Maza de Juárez —16 de nueva construcción y tres reconvertidas—, las cuales se proyecta que e",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "89a69d6daf60b2bd"
+ },
+ {
   "titulo": "Presas de Sinaloa acumulan 7 mil 248 millones de metros cúbicos de agua",
   "liga": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMFV2aE9OQXpmUVFCOGNmUGgxeDdfMjV5SzYtSlFuSjNtU1ZVRHlJZ0Zfck9PMVcxT3FhbFRLbm05WlRPY0hBWUo2eE5KTmhCYk5BYUJ4VWhJUnhKM1k2WkdOWVJrc0NPRFkyaDZaODdxVUVjLUFXbmtZQ1JObmJDVW1majUtWHI3TWhKOVZkUVMwMDAzeHZZUnRLSWFjV00tTmZfazJRZnlNNnZqMW4xUW1ZWDJLeF8wOTFLZzZGNElKd9IBxwFBVV95cUxNclk3dnF5eVZ1d0tGdXFnc1U4MXhqR0ZsTFdSRWU1ZXBTWW1CX2cyZzlTR2lkVU5HVkpER1lsc09mWUFGREN0SlZ3WjBLNEFOZWxoRVl0S1htZVRyS1I0azNwRjJvMGFGdFFQLUxpbUxmUER6d3FVSkswZ25iZzhQV0d3cTZLUjJRT1dTYUxveExuRndkdklQY0hkM3Ffa2Z0MExoODZ1TFFYT19pcnBpelFpUGR6eGxDUUdfc2tKVE16cXppZ21J?oc=5",
   "medio": "Luz Noticias",
@@ -350,6 +1535,20 @@
   ],
   "local": true,
   "id": "93df8631f5d3f548"
+ },
+ {
+  "titulo": "Vicerrector de la URCN-UAS realiza reunión para evaluar avances 2026 y proyectar retos 2027",
+  "liga": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ2hCcjVOcXVFVkd2SERyRlJ0bnNZekZxN3pxdGpnb0FybnoyM2dCWXhFdFdnekxSV0tZeHJYYTJMeHJ3SkJrVGVwd1dQSkI1ZnJQUHZlUXYxN0RWdGVlTWdIR2xqVmFIbWFPdjNmN3Q2cWxBeEVUM1U0eVh4QXhCbXo0anQtUWtMYlVyNDY0OGtkV1J5VWQ2U2lkbVUzeTZyZTU1ODY3ZGNuMzVEbjJTYzRjUm1wdGdQblhneXhoRGpCWWZtQWxMaVUyMUhPN3J1OVhrTUpBZFd2SFJTN210TExfdmItWUN1bXc?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-20T18:37:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "Vicerrector de la URCN-UAS realiza reunión para evaluar avances 2026 y proyectar retos 2027 Debate",
+  "temas": [
+   "Educación"
+  ],
+  "local": false,
+  "id": "2e533c53fbd314ff"
  },
  {
   "titulo": "Guerreros Azules plantea diálogo público tras tres días de protesta en Palacio de Gobierno",
@@ -463,5 +1662,21 @@
   ],
   "local": true,
   "id": "536a2a6fb8461da1"
+ },
+ {
+  "titulo": "No se siente como «la casa del pueblo»: reclama sector productivo falta de apertura del Congreso",
+  "liga": "https://vivalanoticia.mx/no-se-siente-como-la-casa-del-pueblo-reclama-sector-productivo-falta-de-apertura-del-congreso/",
+  "medio": "Viva la Noticia",
+  "publicada": "2026-12-20T18:30:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-20T23:37:25-06:00",
+  "resumen": "El presidente de la Alianza para el Desarrollo y la Competitividad de las Empresas, Julio César Silvas Inzunza, cuestionó la falta de disposición al diálogo del Congreso del Estado frente a la iniciativa de Ley de Procedimiento Administrativo presentada por organizaciones civiles",
+  "temas": [
+   "Política y partidos",
+   "Gobierno del estado",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "1c88d8965a108644"
  }
 ]
