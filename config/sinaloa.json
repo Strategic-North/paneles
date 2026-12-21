@@ -29,15 +29,15 @@
   "feeds": [
     {
       "medio": "Noroeste",
-      "feed": "https://www.noroeste.com.mx/rss/culiacan"
+      "feed": "https://www.noroeste.com.mx/rss/culiacan.xml"
     },
     {
       "medio": "Noroeste",
-      "feed": "https://www.noroeste.com.mx/rss/mazatlan"
+      "feed": "https://www.noroeste.com.mx/rss/mazatlan.xml"
     },
     {
       "medio": "Noroeste",
-      "feed": "https://www.noroeste.com.mx/rss/seguridad"
+      "feed": "https://www.noroeste.com.mx/rss/seguridad.xml"
     },
     {
       "medio": "Línea Directa",
@@ -47,10 +47,6 @@
       "medio": "Luz Noticias",
       "feed": "https://www.luznoticias.mx/sitemapnews",
       "tipo": "sitemap"
-    },
-    {
-      "medio": "Los Noticieristas",
-      "feed": "https://losnoticieristas.com/feed/"
     },
     {
       "medio": "Viva la Noticia",
@@ -133,6 +129,11 @@
     },
     {
       "q": "Sinaloa"
+    },
+    {
+      "q": "site:losnoticieristas.com",
+      "medio": "Los Noticieristas",
+      "local": true
     }
   ],
   "temas": {
