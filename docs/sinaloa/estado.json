@@ -1,12 +1,12 @@
 {
  "panel": "Sinaloa",
- "actualizado": "2026-12-23T10:29-06:00",
+ "actualizado": "2026-12-23T15:31-06:00",
  "corte": "2026-12-23",
  "ventana": [
   "2026-12-22T18:30-06:00",
   "2026-12-23T18:30-06:00"
  ],
- "total": 309,
+ "total": 556,
  "fuentes": [
   {
    "fuente": "Noroeste",
@@ -31,7 +31,7 @@
   {
    "fuente": "Luz Noticias",
    "ok": true,
-   "notas": 366
+   "notas": 397
   },
   {
    "fuente": "Los Noticieristas",
@@ -96,7 +96,7 @@
   {
    "fuente": "Lado.mx",
    "ok": true,
-   "notas": 9
+   "notas": 6
   },
   {
    "fuente": "Noticiero Altavoz",
@@ -130,8 +130,8 @@
   },
   {
    "fuente": "Google News: Sinaloa",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "notas": 100
   }
  ]
 }
