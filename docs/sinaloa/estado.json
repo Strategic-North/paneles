@@ -1,12 +1,12 @@
 {
  "panel": "Sinaloa",
- "actualizado": "2026-12-23T19:50-06:00",
+ "actualizado": "2026-12-24T00:00-06:00",
  "corte": "2026-12-24",
  "ventana": [
   "2026-12-23T18:30-06:00",
   "2026-12-24T18:30-06:00"
  ],
- "total": 34,
+ "total": 133,
  "fuentes": [
   {
    "fuente": "Noroeste",
@@ -31,7 +31,7 @@
   {
    "fuente": "Luz Noticias",
    "ok": true,
-   "notas": 434
+   "notas": 451
   },
   {
    "fuente": "Los Noticieristas",
@@ -96,7 +96,7 @@
   {
    "fuente": "Lado.mx",
    "ok": true,
-   "notas": 7
+   "notas": 4
   },
   {
    "fuente": "Noticiero Altavoz",
@@ -115,13 +115,13 @@
   },
   {
    "fuente": "Google News: site:debate.com.mx Culiacán",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "notas": 100
   },
   {
    "fuente": "Google News: site:debate.com.mx Mazatlán",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "notas": 100
   },
   {
    "fuente": "Google News: site:debate.com.mx \"Los Mochis\"",
