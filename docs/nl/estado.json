@@ -1,12 +1,12 @@
 {
  "panel": "Nuevo León",
- "actualizado": "2026-12-25T02:54-06:00",
+ "actualizado": "2026-12-25T10:29-06:00",
  "corte": "2026-12-25",
  "ventana": [
   "2026-12-24T18:30-06:00",
   "2026-12-25T18:30-06:00"
  ],
- "total": 60,
+ "total": 145,
  "fuentes": [
   {
    "fuente": "El Norte",
@@ -21,17 +21,17 @@
   {
    "fuente": "ABC Noticias",
    "ok": true,
-   "notas": 122
+   "notas": 65
   },
   {
    "fuente": "Posta",
    "ok": true,
-   "notas": 100
+   "notas": 97
   },
   {
    "fuente": "N+ Monterrey",
    "ok": true,
-   "notas": 27
+   "notas": 24
   },
   {
    "fuente": "Hora Cero",
