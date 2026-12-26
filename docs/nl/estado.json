@@ -1,12 +1,12 @@
 {
  "panel": "Nuevo León",
- "actualizado": "2026-12-26T13:40-06:00",
+ "actualizado": "2026-12-26T17:36-06:00",
  "corte": "2026-12-26",
  "ventana": [
   "2026-12-25T18:30-06:00",
   "2026-12-26T18:30-06:00"
  ],
- "total": 294,
+ "total": 499,
  "fuentes": [
   {
    "fuente": "El Norte",
@@ -21,17 +21,17 @@
   {
    "fuente": "ABC Noticias",
    "ok": true,
-   "notas": 56
+   "notas": 88
   },
   {
    "fuente": "Posta",
    "ok": true,
-   "notas": 98
+   "notas": 100
   },
   {
    "fuente": "N+ Monterrey",
    "ok": true,
-   "notas": 16
+   "notas": 10
   },
   {
    "fuente": "Hora Cero",
@@ -70,8 +70,8 @@
   },
   {
    "fuente": "Google News: site:elhorizonte.mx",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "notas": 100
   },
   {
    "fuente": "Google News: site:telediario.mx Monterrey",
@@ -81,12 +81,12 @@
   {
    "fuente": "Google News: site:elfinanciero.com.mx Monterrey",
    "ok": true,
-   "notas": 74
+   "notas": 66
   },
   {
    "fuente": "Google News: site:reporteindigo.com Monterrey",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "notas": 100
   }
  ]
 }

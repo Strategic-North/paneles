@@ -1,5 +1,733 @@
 [
  {
+  "titulo": "Vehículo con cinco personas vuelca y cae en la canalización del Alamar",
+  "liga": "https://puntonorte.info/2026/12/26/vehiculo-con-cinco-personas-vuelca-y-cae-en-la-canalizacion-del-alamar/",
+  "medio": "Punto Norte",
+  "publicada": "2026-12-26T17:27:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Tijuana.- El conductor de un vehículo y cuatro pasajeros que transitaban sobre la vía rápida Alamar, volcaron y cayeron a la canalización del río, este sábado 26 de diciembre, a la altura del fraccionamiento El Lago. Alrededor de las 8:30 de la mañana, el vehículo Nissan Rogue gr",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "d03c10123dc76236"
+ },
+ {
+  "titulo": "Exposiciones y conferencias marcan el inicio de año del Archivo Histórico del Estado",
+  "liga": "https://www.uniradioinforma.com/sociedad/exposiciones-conferencias-marcan-inicio-ano-archivo-historico-estado-n921501",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T17:16:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Durante 2026, el recinto atendió a 565 usuarios, realizó 43 actividades y puso en marcha el Centro Estatal de Documentación de las Artes.",
+  "temas": [
+   "Cultura y tradiciones"
+  ],
+  "local": true,
+  "id": "d63bc3ca18634e0a"
+ },
+ {
+  "titulo": "Sentencian a hombre a más de tres años de prisión por robo con violencia a tienda",
+  "liga": "https://www.uniradioinforma.com/policiaca/sentencian-hombre-mas-tres-anos-prision-robo-violencia-tienda-n921499",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T17:14:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Mediante un procedimiento abreviado, recibió una pena de tres años y ocho meses de prisión.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "c16095b2efd1224d"
+ },
+ {
+  "titulo": "Detienen elementos de la SSPCM a un hombre señalado por agredir físicamente a una menor",
+  "liga": "https://www.uniradioinforma.com/policiaca/detienen-elementos-sspcm-hombre-senalado-agredir-fisicamente-una-menor-n921495",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T17:11:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "9881f27ba9fc6810"
+ },
+ {
+  "titulo": "Jesús García Castro fortalece el trabajo territorial y la organización comunitaria en Tijuana",
+  "liga": "https://www.uniradioinforma.com/sociedad/jesus-garcia-castro-fortalece-trabajo-territorial-organizacion-comunitaria-tijuana-n921493",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T17:09:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Con cargo o sin cargo, mantiene su cercanía con la ciudadanía y refrenda su disposición de sumar al proyecto de organización que encabeza Julieta Ramírez.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "3d12d2d173f5c91b"
+ },
+ {
+  "titulo": "Detiene Policía Municipal a hombre con orden de aprehensión activa por pederastia agravada",
+  "liga": "https://www.uniradioinforma.com/policiaca/detiene-policia-municipal-hombre-orden-aprehension-activa-pederastia-agravada-n921491",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T17:08:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "e5ddf65f04c7024e"
+ },
+ {
+  "titulo": "Refuerza Gobierno Municipal de Tijuana llamado a la prevención ante pronóstico de lluvias para fin de año",
+  "liga": "https://www.uniradioinforma.com/policiaca/refuerza-gobierno-municipal-tijuana-llamado-prevencion-pronostico-lluvias-fin-ano-n921489",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T17:05:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "",
+  "temas": [
+   "Clima",
+   "Gobierno municipal",
+   "Emergencias",
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "ceb56fed286560e9"
+ },
+ {
+  "titulo": "Policía municipal fue detenido por violencia familiar y daños en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTE2LWl1VmZ2TGFjLUVjTjlEMld4U3Vid29VQ2NLLU5uU19lakNOQTdQeEFjSmN5V3lhMlpRcFdPOEFJcTZFM25SZ0xqanh5aXlpeGI3dXp3V244Y3BjSkZzcVhXdUxSNmtPM2NiZXVvdVdfTTFhcWtjaDM5ZzlsdV9BOFMxNktaYVpkVXlvZWt6NTc3TGNlZzJyVUhvN1hNOHdzaVF2alJQbGJPdDRtemhRU05DTk5OZXRpa1B1U2FiUWpM0gHfAUFVX3lxTFB0LS1YSDZfVWliZ2ptRF9ydGlSYmdVM3lvaEFLWWtsVXFQZHdfQzRrWEpQSF9naWlaalY3dEFwelhOcVYxYnRIU2tWRnc3alZKQUxtTEpHU0NZVXRVX3NlcWU1Sm9xWVJmc1oxcGRJT25Uc1V4aHpLTkF6M0NnSnlqMDNOUkVFdGc5N25UclhFOWxIV0VMMllyODhfMFRyNkdjalZQU2lmWG9MNTJHVzFucXVuTEN6ZnVXRV9BSEZfeU9CMVBPMzJ2R3ZmVDNPNENjZl8zRXlWb3BORTJaaEU?oc=5",
+  "medio": "El Imparcial",
+  "publicada": "2026-12-26T16:58:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Policía municipal fue detenido por violencia familiar y daños en Ensenada El Imparcial",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "3da7f122fb5d5173"
+ },
+ {
+  "titulo": "Falta trabajo por hacer en seguridad: Flores Campbell",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2pMTS1IOHgxUG1HQ0MwT3JoSW5MeGxaVXZvMnVkNnNJekhXSnhGeWxYRzRvbkpkcXdVdDJmWmgxZDlCdW1iMlJVbENWR2V1UjdxWjBmMjN4cVNSdlhKb1ZUZmRKQzBtM2RwdTFndzNYYmJfRFJKclVMY0dzTmIyc0lGVmVXd0FPODdFYVJwUDRGME9uWFFmRFBpc2RYbmNGOF9pem5B?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-26T16:57:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Falta trabajo por hacer en seguridad: Flores Campbell AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "15a038218ce64481"
+ },
+ {
+  "titulo": "México denuncia dos casos de agresión sexual contra mujeres bajo custodia migratoria de ICE",
+  "liga": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ2d4OXNWYkxIVk4ySlJjZnhkVW1OdXo4QzJnVUhZNTJqYkhDVmc3MW1EcFFFbU1TMmxBb05MYWJ5T1pEeElJbUFHTmxnY2wxYVVGa3RHVFVsTHZrclhiQi1SUTlBLTB0SmNJcGR3UTF2ODhyNlJsT3Q1d185ZW1mSGlYeXhoclhEWjZ3cnZ6aTktSlNGQnVROGMwdWJOUTExdzB3NHVmbm1FSmV3NnJtenNBU2ZpMWdVTzM1UHFRVVB6Q0hmclZXRDRnZw?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-26T16:53:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "México denuncia dos casos de agresión sexual contra mujeres bajo custodia migratoria de ICE Baja News",
+  "temas": [
+   "Seguridad",
+   "Migración"
+  ],
+  "local": false,
+  "id": "fd071712d0e1bd73"
+ },
+ {
+  "titulo": "Inicia obra de entubamiento del Dren Mexicali",
+  "liga": "https://puntonorte.info/2026/12/26/inicia-obra-de-entubamiento-del-dren-mexicali/",
+  "medio": "Punto Norte",
+  "publicada": "2026-12-26T16:47:25-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Mexicali.- El Gobierno del Estado inició los trabajos de entubamiento del Dren Mexicali, ubicado en la colonia Venustiano Carranza, con una inversión de 166 millones de pesos del Bono Verde. Se trata de una primera etapa del proyecto, ejecutado a través de la Comisión Estatal de ",
+  "temas": [
+   "Seguridad",
+   "Gobierno del estado",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "cc43376c50e14a94"
+ },
+ {
+  "titulo": "Disney Wonder visitará ocho veces Ensenada durante enero de 2027",
+  "liga": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOXzI5N1d5OUJQSmM2bFE3RWc1VnVNbXdTZVpCRUdiM2pGREVtLVhxaTFxb0Nyd01sRjE4YTQxR3d2cGVwcWtKZEZTN05fVUdyUlRpc3hQTlNreDdMNjNzYkJLUnBLVHZjQ0UyTTkzSGtXTGYwUklKaTg3YzRQcEV6Y2hkdWx3Y2NrQ1hFR3I1MGozVVA5R0E?oc=5",
+  "medio": "PortalCruceros",
+  "publicada": "2026-12-26T16:37:04-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Disney Wonder visitará ocho veces Ensenada durante enero de 2027 PortalCruceros",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "92292fca31966897"
+ },
+ {
+  "titulo": "México: Puerto de Ensenada programa 39 recaladas de cruceros para enero de 2027",
+  "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEFkd2RoRWs2UzVvNUo4SjBOamlrX0pGQVB3aTgwVnZhU2VwX3lwcDZYbm9JaTdfQzkyZjUtOVVRc2VaejMwNnhWV0UyRnpIcDJFblVfMVhxMkdRMnNPYm9FWjlINmNOeGRHbnhKM2pJVjctZ1prMGdkLUJ3dk51STVPMjg1Unl6WldLNHlkVy1ndmNlMTJPOFVVX0FzTlBTRDViLTBRVGRlZw?oc=5",
+  "medio": "PortalPortuario",
+  "publicada": "2026-12-26T16:30:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "México: Puerto de Ensenada programa 39 recaladas de cruceros para enero de 2027 PortalPortuario",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "fa910c7d90e75228"
+ },
+ {
+  "titulo": "NASA muestra un cúmulo de estrellas que parece un árbol de Navidad en el espacio",
+  "liga": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZjI3ME9KOC1Ka25RU0xiT1BzRzJVNExnWGhwUV9YdXRYYUlNVUczNFBBWDN5UmhLaWUyQkgxSnpWVFlzdWhxVk83QllfLXVBNDR1Mkd6b1RIQ0ZkZlFPUm1uaFdlb29pV3JYNG5zQmRqbEYxX0o0RENyMlpOamlqQXotb0FObm15cEs1UTlyMURZSURrUVFvSXJQRFRCZHpMZFdONzVBM253eUktclZ2Ny1XX0JBdW5FdzduZW5xNGVJTmhQOUE?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-26T16:30:16-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "NASA muestra un cúmulo de estrellas que parece un árbol de Navidad en el espacio Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "73d3a17c6bea43a3"
+ },
+ {
+  "titulo": "Prevén lluvias de hasta 75 milímetros en Ensenada para recibir el Año Nuevo",
+  "liga": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZTI0akRaV3RaSC1tOTd6MjZCeXhzMVBFSnNxQzdWVTlwcVgyOVV1c2tKdThiRTBpTnJjRGdEUGQ5eDhPcGwzcmlfVlRWZGNSdGEyNkkzbVFfNFVSaTJPOS1SeU5SM1lPcXJLX3R6VC1nVWkxZHAxTW1Lc25vR0htX3VWTWtpLXBmM1c5YzU1MFl0NzVnbU9DYXdjb3VRaUF3SnFTbzg4aTZWTzdwVWVrdFBFOTNNWGlhRHFFYXFpaWkweWptVmJ30gHiAUFVX3lxTFBrUzU1bVJZM3ZzZ1ZoUDJaa3Y4NkVnQUtYQjR5Vk9pRnJJZUNlY19idFNjRTdTcEFESVEyLVJyNjd0Q0JwQ0ZNaDN2UTdRYW9tZmdtRWhtZTRtNHZPbVNnYkF0Zk82aHJJUmhmU0dLZVdhWUk0QnlVZTJtQ212dlJtR3o3ZFJrS2hsaV9MSWhRS3Q3d0M0X2ZlRG1oWk1lQ0ItX1lwcDI4SmZrbDNIY2dhUHB6YzhLMGVhOEIzQm1HZElyWGlGSXZ0OGRwNmRHTDZWSzI1bV9VR2UwRDlZSEEtRlE?oc=5",
+  "medio": "El Imparcial",
+  "publicada": "2026-12-26T16:28:03-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Prevén lluvias de hasta 75 milímetros en Ensenada para recibir el Año Nuevo El Imparcial",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "c0a70cd6f58cccdc"
+ },
+ {
+  "titulo": "Productores agrícolas de México y EU amagan con protestas",
+  "liga": "https://www.uniradioinforma.com/sociedad/productores-agricolas-mexico-eu-amagan-protestas-n921487",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T16:28:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Anunciaron movilizaciones en ambos países para el próximo año.",
+  "temas": [
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "ce2e3b8cc3fd9eb2"
+ },
+ {
+  "titulo": "Trabajadoras de IMSS-Bienestar Denuncian Retraso en Pago de Finiquitos en Mexicali, BC",
+  "liga": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNck1iSlBBUlFXblhINU9ULW03Zk0yT00wUjBUdnQ5elR4TW1TSC1IQmJ0T01QU0gxWmVJMUFMTFIzOFpoeTRjTzh2RWJOTzVmT1JpYzVIaElzLUNaYnNOLW0wVk5nNDU1aUhudE01OGQ1OUw2WVdyVENKVlN0UTN3WnEtS0lUaEkwa1pwbW5pZGRVQmltdlFvNDQzSVNjaW9sWlpkZVgtZjE3cGlTQlphbm5TRlBCbEZrWDNNY2U4amlJc3VLUDNxMTlKQVhCWmE0d0JyUkVGa2s?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-26T16:23:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Trabajadoras de IMSS-Bienestar Denuncian Retraso en Pago de Finiquitos en Mexicali, BC N+",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "5ed93884296fdb07"
+ },
+ {
+  "titulo": "Inician entubamiento de 1.5 kilómetros del Dren Mexicali en la colonia Venustiano Carranza",
+  "liga": "https://elportavoznoticias.com.mx/inician-entubamiento-de-1-5-kilometros-del-dren-mexicali-en-la-colonia-venustiano-carranza/",
+  "medio": "El Portavoz",
+  "publicada": "2026-12-26T16:18:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Iniciaron los trabajos de entubamiento del Dren Mexicali, a la altura de la colonia Venustiano Carranza, con un proyecto que contempla la instalación de 1.5 kilómetros de infraestructura. De acuerdo con la... La entrada Inician entubamiento de 1.5 kilómetros del Dren Mexicali en ",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "abcd8ea0a9c5dbd4"
+ },
+ {
+  "titulo": "Reprocha Congreso a Miriam Cano incumplimiento en Ley de Ingresos",
+  "liga": "https://www.elimparcial.com/tij/ensenada/2026/12/26/reprocha-congreso-a-miriam-cano-incumplimiento-en-ley-de-ingresos/",
+  "medio": "El Imparcial",
+  "publicada": "2026-12-26T16:07:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "El Ayuntamiento de San Quintín fue la única autoridad municipal que no presentó sus iniciativas de ingresos para 2027",
+  "temas": [
+   "Gobierno del estado",
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "5c1689d972a07a55"
+ },
+ {
+  "titulo": "Roberto Sandoval, ex gobernador de Nayarit, es sentenciado a 7 años y medio de prisión por lavado de dinero",
+  "liga": "https://jornadabc.com.mx/general/mexico/roberto-sandoval-ex-gobernador-de-nayarit-es-sentenciado-a-7-anos-y-medio-de-prision-por-lavado-de-dinero/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-26T15:58:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "La Fiscalía General de la República (FGR) apelará la sentencia a fin de que se aumente la condena La entrada Roberto Sandoval, ex gobernador de Nayarit, es sentenciado a 7 años y medio de prisión por lavado de dinero se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Seguridad",
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "96abd7b1857eb8c7"
+ },
+ {
+  "titulo": "Alertan por lluvias intensas en Ensenada para Año Nuevo",
+  "liga": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaWJlNlRBZ0NVekxzeUdhS0hlWTRHYnVOdDhIRDNiaGV1dVUzdUlIV2dGQVN4eEhOd2F5NXdJakw3RFBjTmxPZGRQYUl6WTFkUW1fM0ZKekwxQVZIMUloTWZOWmNseG0tSHJmR3IwME1LZnB3YXQwbUpxcl91djhyZGU2aEVqZk0ycXFqUEtMcVl2TG9pZTkzVQ?oc=5",
+  "medio": "En Contraste News",
+  "publicada": "2026-12-26T15:57:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Alertan por lluvias intensas en Ensenada para Año Nuevo En Contraste News",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "34fb00273ecbbca2"
+ },
+ {
+  "titulo": "Alerta Gobierno de Ensenada por lluvias intensas el primer día de 2027",
+  "liga": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tb3NReDl4U0JzVVlKR3oybzkzUjlodzBWUkNjTnJUV1BfdkdzcmowaXlKcFFMSG9CZ3ZiaXdXMkticTJabjlVZHZiVVU?oc=5",
+  "medio": "XXV Ayuntamiento de Ensenada",
+  "publicada": "2026-12-26T15:55:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Alerta Gobierno de Ensenada por lluvias intensas el primer día de 2027 XXV Ayuntamiento de Ensenada",
+  "temas": [
+   "Gobierno municipal",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "3fca7f63db9f4ea2"
+ },
+ {
+  "titulo": "Arrojan artefactos explosivos a restaurante en Mazatlán; reportan daños materiales",
+  "liga": "https://jornadabc.com.mx/region/arrojan-artefactos-explosivos-a-restaurante-en-mazatlan-reportan-danos-materiales/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-26T15:52:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "El grupo Roy´s, que administra el lugar, lamentó los hechos; atribuye el ataque a “actos de vandalismo” La entrada Arrojan artefactos explosivos a restaurante en Mazatlán; reportan daños materiales se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "6d1e5f2f6a2477ad"
+ },
+ {
+  "titulo": "“Nos quedamos en ceros”: familia pierde todo al incendiarse su casa por pirotecnia en Navidad",
+  "liga": "https://puntonorte.info/2026/12/26/nos-quedamos-en-ceros-familia-pierde-todo-al-incendiarse-su-casa-por-pirotecnia-en-navidad/",
+  "medio": "Punto Norte",
+  "publicada": "2026-12-26T15:50:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Tijuana.- Héctor y su esposa Nancy, celebraban la Nochebuena junto a sus cuatro hijas y su nieto, de 8 años de edad, cuando las fuertes llamas de un incendio en la parte superior de su casa, los obligaron a salir para ponerse a salvo. “Aquí vivimos y aquí teníamos una cocina de m",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "8369307dded919d3"
+ },
+ {
+  "titulo": "Morena respalda a Cuba y condena cualquier amenaza militar contra la isla",
+  "liga": "https://jornadabc.com.mx/general/mexico/morena-respalda-a-cuba-y-condena-cualquier-amenaza-militar-contra-la-isla/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-26T15:49:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "En un comunicado emitido este sábado, Morena dijo que la amistad entre México y Cuba “tiene profundas raíces en nuestra historia, nuestra cultura y las luchas que hemos librado por la independencia y la libertad de nuestras naciones” La entrada Morena respalda a Cuba y condena cu",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "df8929c34be1c4af"
+ },
+ {
+  "titulo": "Con pocas palabras, Eva se le va a la yugular a Marina",
+  "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOWRLSUhCdzQ1czBRckZVUm1tQ3pUeTVrNGJhT18ySlpWYWJ0dGJ5R2lBRlBzNUp4NGRydHhIRmFJek9BUzRxU1djM0doc250TUtzUnZVNXpORVFYY0U4bl9vYVEwRzkyZ0U3S0JSbWNwUjV5MUw0MnE0QVlTX1JxSDEzV29aZFNaeUh0VXdTSGRDbjI2R3hFSk0teTJOQQ?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-26T15:46:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Con pocas palabras, Eva se le va a la yugular a Marina AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "5961da3545d6759c"
+ },
+ {
+  "titulo": "Samuel García recibe expediente de investigaciones de la ASF; minimiza indagatoria y acusa “tema político”",
+  "liga": "https://jornadabc.com.mx/region/samuel-garcia-recibe-expediente-de-investigaciones-de-la-asf-minimiza-indagatoria-y-acusa-tema-politico/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2026-12-26T15:45:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "El gobernador de Nuevo León aseguró que es una indagatoria de presunta responsabilidad administrativa que apenas inicia por 14 millones de pesos La entrada Samuel García recibe expediente de investigaciones de la ASF; minimiza indagatoria y acusa “tema político” se publicó primer",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "40bdf3481e245f5b"
+ },
+ {
+  "titulo": "Desarrollan en Cicese una app que detecta indicios de ansiedad y depresión",
+  "liga": "https://www.elimparcial.com/tij/ensenada/2026/12/26/desarrollan-en-cicese-una-app-que-detecta-indicios-de-ansiedad-y-depresion/",
+  "medio": "El Imparcial",
+  "publicada": "2026-12-26T15:43:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "iTACO registra gestos y patrones de interacción con el celular para investigar su posible relación con la salud emocional; actualmente se prueba con estudiantes de posgrado.",
+  "temas": [
+   "Salud",
+   "Educación"
+  ],
+  "local": true,
+  "id": "a4722968e867354e"
+ },
+ {
+  "titulo": "Iniciará Ensenada 2027 con 39 arribos de cruceros",
+  "liga": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdEtrU0MtZWtrNmF5RGJtQVFDOHhCWkhZeHRaLXJHRUNZVlVFVUpxTjhWVWZ0aE9zNHpqMXNtd3I4cUtMTlRCVGRvWjRqUzVkNVZZT0FsckdFX2ZYV2tSdkR0T2ZkaVp5TmRzcndHVnZWclNaZXZDWXdzaVozajNhMDBMQ0d0ZUI4a0hzcmVGZWQ?oc=5",
+  "medio": "En Contraste News",
+  "publicada": "2026-12-26T15:36:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Iniciará Ensenada 2027 con 39 arribos de cruceros En Contraste News",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "e59d91510feed79f"
+ },
+ {
+  "titulo": "MEXICALI: Ayuntamientos deben vigilar las condiciones sanitarias del comercio ambulante: Coepris",
+  "liga": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR3YxaWxQZXRNSUtpd2dONlZOcXJOaE0yY1NwdF9NSmwxV3lEeWtWb0RFUDBTVGhqUzBXQlpyMkNSUnJ5ZXh4bGRrOXZjcHdvQ0xQUlRVS2s2ckJzdWV3WjNIVl9mT01pb3lvN2lpTkV0V0FQM1JhbEJIMjVUVld3TE1sNnZHMHdfVWN6cllxTjVWb2dsaDdrVGZ3WXhZbVZ6R0ZZaUpFSnlqeWRvQ0xZb3ZlQ1RtemNlQzBpd0E4MnZJNTVLWFJhdzZn?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-26T15:33:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "MEXICALI: Ayuntamientos deben vigilar las condiciones sanitarias del comercio ambulante: Coepris Baja News",
+  "temas": [
+   "Gobierno municipal",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "bc5749d0e6ff4f39"
+ },
+ {
+  "titulo": "Mexicali mantiene dos jornadas masivas de recolección de basura al año; preparan la de 2027",
+  "liga": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRVJFaERSVmtPdlJGYlE2M2NPZTNHSE5KdVB2LWMzaHVqQllfQno1dE83UlRFVHZzczFfMFRXMjViWFktakpWUVU2VGswZi1ySVZNYTRFb3JmX0JveWxqbTNzOHBOVThGUnlCd0l0eWpvV21iSzZpZTByMzIyQnVNbHoya1h1MXFGYlBIZHgxR29oTWRrNG5Id19TY3I3TzhzbUZqNVNVQ25VQUp4WG1xVmFCR3FpdC1KOHFhaEFUWWdoaUNR?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-26T15:33:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Mexicali mantiene dos jornadas masivas de recolección de basura al año; preparan la de 2027 Baja News",
+  "temas": [
+   "Servicios públicos"
+  ],
+  "local": true,
+  "id": "7d3099e3075d2265"
+ },
+ {
+  "titulo": "En Mexicali, la Navidad también se celebra con el recalentado familiar",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaXFXSWdKZzNUcW1ZXzRIcVhvNDE5NEJHZWdlMHpqTXRIcE5rbmI5Q0YtQ250VGRJYW02bUxwN0ZaclduYTU4OGt4aTRBVld6TWctcEJBMWtIa0FSdmQyRkpvNDNhM3o2UzJjU0FMYUkxdVRBdEwzNmQyQzctTjRiQTFwS1RvZS1La0EybTJKRHBMbXhRVXgzVU1uWVE3ZnE3dFEtbW9mdWk?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-26T15:26:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "En Mexicali, la Navidad también se celebra con el recalentado familiar Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "d9970b438b53e0da"
+ },
+ {
+  "titulo": "Inicia Gobierno de Marina del Pilar entubamiento del dren Mexicali para mejorar la calidad de vida de las familias tras décadas de espera",
+  "liga": "https://www.uniradioinforma.com/gobierno/inicia-gobierno-marina-pilar-entubamiento-dren-mexicali-mejorar-calidad-vida-familias-tras-decadas-espera-n921482",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T15:25:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "El Gobierno del Agua atiende una demanda histórica de las familias mexicalenses con una obra que beneficiará a cerca de 197 mil habitantes",
+  "temas": [
+   "Agua"
+  ],
+  "local": true,
+  "id": "95ce9b6291b461fb"
+ },
+ {
+  "titulo": "Acuerdos pendientes y obras por definir mantienen el reto de sanear el río Tijuana en 2027",
+  "liga": "https://elportavoznoticias.com.mx/acuerdos-pendientes-y-obras-por-definir-mantienen-el-reto-de-sanear-el-rio-tijuana-en-2027/",
+  "medio": "El Portavoz",
+  "publicada": "2026-12-26T15:09:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "El saneamiento del río Tijuana enfrenta pendientes de coordinación, financiamiento y ejecución de infraestructura, pese a los avances reportados por México y Estados Unidos para reducir la contaminación de aguas residuales en... La entrada Acuerdos pendientes y obras por definir ",
+  "temas": [
+   "Medio ambiente"
+  ],
+  "local": true,
+  "id": "0946eba9803ff068"
+ },
+ {
+  "titulo": "Pareja de motociclistas resultó lesionada en choque múltiple",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV2YwUGZSUWRRelhIUXRpa0c3VzNkcWRtNnJzRTM3SFl6V3FGRV9UeElVUlMyblVpZFNlQ1VrRUU0VE1yRFlBTHIta0J1aGZxU2hwSWNqWjRXZVIxUTM0YlpfbUJvQ0FGMDI3Z3QzbnBSS24zU0M4M24tSDZBMnFFX0ZpSm10MXQyZlJyallub3pLVjU2T0Q3UDBfOU1qTHl6WkJXckgxV3Nqei1pRXh3eg?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-26T15:05:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Pareja de motociclistas resultó lesionada en choque múltiple AFN",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": false,
+  "id": "2002727c62378549"
+ },
+ {
+  "titulo": "Incendio consume colchonera y provoca daños en una vivienda en El Pípila",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOejRWU0o1emhZZUkwQzFQZ0tPOFN0RmxuQ0oyalFsdXd4ajhicWhxY3U5TmZJWlZYTlBBQXlucC00YTQxLTFNXzVQS0Z0UUQxbHJPd1c2WEJ0cGVwQUFTVVBMN1pmTUpMdHR0YzB1dG05MkNJVDBIS0drd0pEUU1yZ3Y1MnpZOE1Id0RZNHZ6MkFXSTFfWWtpdERiSXZJQWEzVEJibHlTRWUwWXlKbW5Ebkl4S2hSYkIxcTlSTFEzNWI?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-26T15:05:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Incendio consume colchonera y provoca daños en una vivienda en El Pípila AFN",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "6f095e42c1c4fcab"
+ },
+ {
+  "titulo": "Suman 818 apoyos a atletas hermosillenses mediante el Fondo Deportivo",
+  "liga": "https://www.uniradioinforma.com/gobierno/suman-818-apoyos-atletas-hermosillenses-mediante-fondo-deportivo-n921480",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T15:05:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "El Comité aprobó 15 nuevas solicitudes por 75 mil pesos para aproximadamente 53 atletas; el monto acumulado asciende a 4.8 millones de pesos.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a3e617189de743d8"
+ },
+ {
+  "titulo": "Sentencian a exgobernador de Nayarit por operaciones con dinero ilícito",
+  "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2Q0ekxta1VDVFdxY0diU19aTGFZd0JJMU9GRXBsMmQyLTdDMVFGRC1FOVhmQm9lS1dJUTl6eUl3cU9nREo1N0tkNjFqdmc5SDNCZ28zck52bHdldHhzb0RNUlRjVDdETEp4VlF0VWgxOEtnZ2taSlRsT2pCTDVRZzc4NUxkek5HTnctWmZMRWR2Qms4eWliTWlUWjc2V0ZZcG52dDZWeWFVZw?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-26T15:04:29-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Sentencian a exgobernador de Nayarit por operaciones con dinero ilícito Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "352ea186e45ade61"
+ },
+ {
+  "titulo": "¿Quiénes participarán en el tradicional concierto de Times Square?",
+  "liga": "https://www.uniradioinforma.com/fama/quienes-participaran-tradicional-concierto-times-square-n921428",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T15:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Times Square recibirá el 2027 con las presentaciones de reconocidos artistas, DJs y figuras de Broadway en una de las celebraciones de Año Nuevo más emblemáticas del mundo.",
+  "temas": [
+   "Cultura y tradiciones",
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "64e491fb1e2970e5"
+ },
+ {
+  "titulo": "Tijuana alista refugios y cierres preventivos ante lluvias pronosticadas para Año Nuevo",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXB5bmFNazlxS1d4Rzg4UHNlcU54Mnd5QUZ4ZnVEN2tDNXRaQWE3UjY0b1JXYVdQN1VpZU1EcW94Zk8zdlJTVE83UGVKal9TN3FrVzY2ZXh4ejZuQWFkazZuYk5KUElXT1VwZFNNajFjakprX25pWkFHdzlnQTRvaTRWVzJoeTNjWUdtNDB1RkVQYzB3cmhpbTJHUlJjYl95ZEtlOExnT2ZBNk9DNHNBNGJ1Y005Z3V4ZElUd3cwcXE?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-26T14:56:53-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Tijuana alista refugios y cierres preventivos ante lluvias pronosticadas para Año Nuevo Baja News",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "f6ed65b2fd56d3ff"
+ },
+ {
+  "titulo": "Bomberos Atienden Cinco Incendios y a Menor Herido por Pirotecnia en Tijuana, BC",
+  "liga": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeTBFbDUwQW03QW5FYlBfVGRzVkRKaUFMc0U5X2g5Q0szQVdwWXVwS0pSZ1FUcmhuSklROXVOZ3NuMmtZT2ZHalJCb0RiSVVWNEpnaWdrZ1NDR19TVUVYd3ZuVmhmbVlOWjhib01KeXpFazc3QV9pNVY0ZzdZYXFLVzdJMDFaejNtRUl5Nk9YQl81T0MxaXlBUWRsR1M2Qlc0TS1aZVVGTGpFa1lRTzVGanNVcjFraFZYTFBDV3pGNnF0czRpQmluSlZ0N1A1SkV6Zk1sQ3RFVE0?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2026-12-26T14:43:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Bomberos Atienden Cinco Incendios y a Menor Herido por Pirotecnia en Tijuana, BC N+",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "4231600e3f28eb0d"
+ },
+ {
+  "titulo": "ENSENADA: Programan 39 arribos de cruceros durante enero",
+  "liga": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcmNyNkg0Q0NJU1lPTDZKVXlUZDBmY2tFdHJ3bnNlRk5nNi1TSkZfMkJWNTBXeEUxZE9GQ01YUl9IbEUxdzZCcGdtbnlZczRoV0szYkpTY1l5MDA4ZGUtdFNsV2FocURWUk9Yd0l3Y25aRXphZGJVRVJGZDBLUy0zWHJmaHJ3eW95bDllcDN4dTR5QXpYb0E?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-26T14:40:25-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "ENSENADA: Programan 39 arribos de cruceros durante enero Baja News",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "a80246217b05bafe"
+ },
+ {
+  "titulo": "Preparan las unidades deportiva Reforma y Salvatierra como albergues para las lluvias",
+  "liga": "https://puntonorte.info/2026/12/26/preparan-las-unidades-deportiva-reforma-y-salvatierra-como-albergues-para-las-lluvias/",
+  "medio": "Punto Norte",
+  "publicada": "2026-12-26T14:38:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Tijuana.- El presidente municipal, Ismael Burgueño Ruiz, presidió hoy, la Decimonovena Reunión de la Mesa Permanente de Preparación y Respuesta ante las Lluvias, con el objetivo de reforzar las estrategias y acciones preventivas debido a las precipitaciones pronosticadas para los",
+  "temas": [
+   "Gobierno municipal",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "8035b99bf90685b0"
+ },
+ {
+  "titulo": "Refuerzan limpieza de desarenadores y preparan cierres viales por lluvias en Tijuana",
+  "liga": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWdIWkVkaVpqcW5DSVMtNVlqcGVtUUs0X3dGQnA2SXBHT0ZCTnA3YjQ3LWhuYTNXRm45Q3B2anhGZm9PaThLMUhMQnRDMzNUTHFXS0J0dzhuVFBMSlFjTnZCVEFFWTBEUm81VklFRWpUY0hncXk3VUdhU2UxMHZOVnNCX0h1LXdEczBMRzVic090b1huU2I0aUNCSnFwSXhuWVJJYkJDSVdyTUU0d2RCbGhfdWt4TXBOM3dIZ3VlMDFibzdSR2pjMXpCX3ZJOHpK?oc=5",
+  "medio": "AFN",
+  "publicada": "2026-12-26T14:22:26-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Refuerzan limpieza de desarenadores y preparan cierres viales por lluvias en Tijuana AFN",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "8c219de5ae739739"
+ },
+ {
+  "titulo": "Rusia reanuda ataques contra Ucrania tras concluir la primera tregua navideña",
+  "liga": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbWxGZFA4cWlzV21zVFBST2VyY1JscHF2eEFtZFAyVHFWXzR2MGR2X2VBcTkxd09HOUJIM01Ucy1vTUVybmFTZVpRaThDaFFaSi04ZHpfQ01DQ1VvRU1qbEc3YzdoTVZKUm0zQnlTN0tfSU5ZZng4RzlMaGtuTWJGaEVXVFVWWnJNaUplYl9PVUk2Y3NUWXBkcThjQzdhai03QXdQQXltNW5Za3dFcDhNVjNyejI1bHVM?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2026-12-26T14:20:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Rusia reanuda ataques contra Ucrania tras concluir la primera tregua navideña Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "722f77061c0f0b16"
+ },
+ {
+  "titulo": "Ensenada tendrá 39 arribos de cruceros en enero de 2027",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTVRaazlkMlRlVUQ4MFlHM1hKTDluTmRLUXhjX1pBaWhVakJieVlhNVd1Y2dsVjg4dE1kVUI2RGU5VTdzaWdwLUhVQmdUcmpYUmp5MVd4QXB5ZFNKYkhESVY2SjFhemhwclp6NFV4ekI2X25STlByWlE3WUVESnlTUDdJRDlMcVR2NjZ4UkVsOGNUM3dSY08wRzh4YzY5Sk42WnhNUWdVc19lSGRf0gHHAUFVX3lxTE5iQllCXzJkemlVVW5KMEpROEE4RGU0S2RHa2EzMEw0MjNwZUktYWtiT2lQMmFib3lMZ0UtdTZicnV5WWExZDFVN05HWHVielFadHV6Vm13dm9kcW5VbGhXVjYycm93TkMtMlpoWEhFMmdFS282MXJkMjk4M3BiQ2tGWGtiX1p4cUpkVV9CdUs5MUZKLUpPdVhLS21BcFA3ZEcwR0lQUHNFellRWVgtX0Y1UUNZclhramc3U2NuWXFUZnV6alNBZFE?oc=5",
+  "medio": "El Imparcial",
+  "publicada": "2026-12-26T14:12:25-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Ensenada tendrá 39 arribos de cruceros en enero de 2027 El Imparcial",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "ccbde15a6e64b06c"
+ },
+ {
+  "titulo": "Rompe Ensenada récord con 1.5 millones de cruceristas; recibirá 39 embarcaciones en enero de 2027",
+  "liga": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM0lNNDVGRnpwQlhPOVcwdGV6QU5ram1VZzkxVm9VbE8xSUFjRHI2dGNBNVIwbTZKeTVscm9FakJ1QjRGNGZZM3haUmxHTlJWOHFFdUtkUGl2bmFtaDBRUWVzZ25yUmIza0g3REZ2aDh0SHVVU3B5N0tvblFxVnZPNXhGTTNlVGZwbXdqeG9MNFRvakdtUktGcmZFUVdEcWt3ejFFaEhfM3NSMnZkT3QwN25POVF1Q0tDS2tMV21oQkJkSjlXZVc2S1pWWEJ2OWFoUE90OE9KOEZfWEh0UjY2c3EyM3hPLXc?oc=5",
+  "medio": "En Linea BC",
+  "publicada": "2026-12-26T14:08:11-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Rompe Ensenada récord con 1.5 millones de cruceristas; recibirá 39 embarcaciones en enero de 2027 En Linea BC",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "2fea3869733b0b28"
+ },
+ {
+  "titulo": "Comienza el avistamiento de ballena gris en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT3VBaDlLNTBseXhlQ3prNUkwR094RHY4TkU3MXF4SGYyRVUzWldrNkx3S2tLN2xaTGZoMzhINHpkWU9INEN1endiMWlfUE5TbG9DSjNMbmk2R1RZTmR1VXB0X094UTR2TFNFVl9Wem90YkVTbTNsUW9rZjRzQlF2MEVMTnQ2V2RzTDBhUzd6QmtYa05Za0hMdm1ianhhMS1pbXRwUGtHci3SAcMBQVVfeXFMTkxhX2E4eE5QTS1YVjIzamVkUkJxQ01naEhHMGUzRzdkbFFoa001TVZ4NDY4Vkd1UXBZek14enlhV2dPMW5sU1B3MWc2RUtXb1VoeVJhS19rU2VtTVk5dXh0WEhkbk1scXk4Yjk5TGYxRzVoTm5Jc3ZRTDYtYi1zMVV6U2lnbDJUZkR0Y0hvZW9tSmh3bzRMbWtmNmRSRHVEbThPaW9jTmVvNDdwSmhVcUE5ZGFVbWJnTkRpbjQ4OHViU3Qw?oc=5",
+  "medio": "El Imparcial",
+  "publicada": "2026-12-26T14:02:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Comienza el avistamiento de ballena gris en Ensenada El Imparcial",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "8f9a309791d3046b"
+ },
+ {
+  "titulo": "Las parejas de famosos que recibirán juntas el 2027 por primera vez",
+  "liga": "https://www.uniradioinforma.com/fama/las-parejas-famosos-recibiran-juntas-2027-primera-vez-n921425",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T14:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "¡Estrenarán el 2027 enamorados!",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "b63bb88e53ecf597"
+ },
+ {
+  "titulo": "Ensenada romperá récord de más de 1.5 millones de cruceristas",
+  "liga": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3ZNQ1N5SVM5anZiZXRpTVU3X01xSkJNT0tKbGkydERqakVwWGlsWGdaU19jRzdMcWRUaGREYnhsc0FtRGU5VmZMRGJTdE43d2FvTGxGeFg1Vl9WcnBJU1h2TzdrLVIxRVVLT2gtYXE5bkpENVUzVzZuQnZEQy1uNjhMSVRjZThUQ0V0dWlFM0NZVFUtT1E?oc=5",
+  "medio": "Amexi",
+  "publicada": "2026-12-26T13:53:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Ensenada romperá récord de más de 1.5 millones de cruceristas Amexi",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "e66c5bc07c79ab76"
+ },
+ {
+  "titulo": "Condenan a 7 años de prisión a Roberto Sandoval, exgobernador de Nayarit",
+  "liga": "https://www.uniradioinforma.com/gobierno/condenan-7-anos-prision-roberto-sandoval-exgobernador-nayarit-n921470",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-26T13:49:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Por el delito de operaciones con recursos de procedencia ilícita, cometido en agravio de la economía pública y la sociedad.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "0aaf8a6fc991e855"
+ },
+ {
   "titulo": "Desarrolla Conagua tres obras en el sur de BC",
   "liga": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDJ4cjVHUW9nLTlUT25ZLUZ4Y1UyckVRMk5Zc1puUXhfT1RzRlM2a0dudWhHZ1RScDNWZFVuVjNuak9DTzUtdDdzamFwZXlwVU9lYW9Xd3M0Q0x6Ti1JZC05Nk1ZeENTQWdia1FDd0hLalpaZ3p0R2NTYzFkbWNibEhFYnNCV3BHSkFuYkEzVFpoWGItNEt5d3ZocF8?oc=5",
   "medio": "AFN",
@@ -665,6 +1393,20 @@
   "id": "d778237a3415bd24"
  },
  {
+  "titulo": "Don Jesús, entre la soledad y apoyo vecinal",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/don-jesus-entre-la-soledad-y-apoyo-vecinal-33733700",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-26T10:37:11-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Tras haber sufrido varias enfermedades, que hoy lo mantienen en cama, don Jesús, quien vive solo en la colonia Santa Lorena, es apoyado por sus vecinos; requiere del respaldo de la ciudadanía",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "2a25c8bb2c387882"
+ },
+ {
   "titulo": "Disparan contra agentes estatales en Tecate",
   "liga": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMzFzUDNvQkd6OW9ScFhkcnpuMzRkOThfOV9sNy1RMGctYUtLWTFHWTJWM0FnX05UUGpGby1IN1RIZmNSanBTaEJUVklKWUpmSktVMUV2QTJwNG9FTmhvRnNob2xMT3dPNU8xRl9NS3hZRVV2a1lvalZ5a3JVRUlpOUN2SERadzY1aDN1OQ?oc=5",
   "medio": "AFN",
@@ -721,6 +1463,20 @@
   "id": "8ef0c08f92b17da1"
  },
  {
+  "titulo": "Joshua Webster regresa a Zonkeys para la temporada 2027",
+  "liga": "https://oem.com.mx/elsoldetijuana/deportes/joshua-webster-regresa-a-zonkeys-para-la-temporada-2027-33735932",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-26T10:09:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "El basquetbolistas estadounidense se vestirá de burrocebra luego de dos años.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "fd96b642c3ca9dcd"
+ },
+ {
   "titulo": "Recula la Fiscalía de Jalisco tras criminalizar a escritor",
   "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcUNNQWVqSkVxQ3o5dzNiTkpyQzAyN1JCeUhYOFMzQk5mN1hHVWlfTTRFMlY4OGlyVUdaZDlGYUxVZmhEN0huNWg4eUJnM01kLWJYM29JWE5PMllOWVRLRFYwbVphSVBHUTBPNk5XVlB5d3Jsam9vWExpYTh6S18td3NfVWdaVzlpcHRTenh4QVhLYVhxZElsOHpXQkZPSDJsakE?oc=5",
   "medio": "AFN",
@@ -733,6 +1489,34 @@
   ],
   "local": false,
   "id": "0d4f91dd91dce49b"
+ },
+ {
+  "titulo": "Arranca el embovedado del Dren México: para atender problemas sanitarios en el oriente de la ciudad",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/arranca-el-embovedado-del-dren-mexico-para-atender-problemas-sanitarios-en-el-oriente-de-la-ciudad-33735585",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-26T10:02:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "La longitud total de la obra será de mil 500 metros lineales, trabajos que abarcarán el tramo entre la calle Santa Cruz y la prolongación de la Calle 72, intervención que alcanzará zonas de la colonia Venustiano Carranza, Solidaridad Mexicali y Valle Dorado",
+  "temas": [
+   "Movilidad"
+  ],
+  "local": true,
+  "id": "911e332853d9b71e"
+ },
+ {
+  "titulo": "Recomiendan tramitar permiso I-94 para ingresar a Estados Unidos más de 40 kilómetros",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/recomiendan-tramitar-permiso-i-94-para-ingresar-a-estados-unidos-mas-de-40-kilometros-33735615",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-26T09:58:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Para poder tramitar un permiso, el viajero deberá proporcionar una dirección en los Estados Unidos del lugar que piense visitar, sea este un lugar público (parque de entretenimiento, centro comercial, museo, etc.) o un domicilio privado",
+  "temas": [
+   "Cultura y tradiciones"
+  ],
+  "local": true,
+  "id": "10a224fb6569069f"
  },
  {
   "titulo": "Fallece la fotoperiodista Maxi Montalvo",
@@ -777,6 +1561,21 @@
   "id": "1020736f7143a6d3"
  },
  {
+  "titulo": "Congreso de Baja California aprueba presupuestos de tres órganos autónomos para 2027",
+  "liga": "https://elportavoznoticias.com.mx/congreso-de-baja-california-aprueba-presupuestos-de-tres-organos-autonomos-para-2027/",
+  "medio": "El Portavoz",
+  "publicada": "2026-12-26T09:17:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "El Congreso del Estado aprobó los presupuestos de egresos para 2027 del Instituto Estatal Electoral de Baja California (IEEBC), la Comisión Estatal de Derechos Humanos (CEDHBC) y el Tribunal de Justicia Electoral... La entrada Congreso de Baja California aprueba presupuestos de t",
+  "temas": [
+   "Proceso electoral",
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "6df5107e5fdcd3aa"
+ },
+ {
   "titulo": "Cinco detenidos tras tiroteo y enfrentamiento con la Policía en Punta Lara durante Navidad",
   "liga": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQlNsSDhXSzJEbWZMeEpQQW02aF9aOGpUSy1LWkhCRmRBUC1RVmg3b2dmY2ktMXRuNEEzQUtxNzFQM3VtWUVSNUpJREdGS1pFZmxfcUROZVhseG9iRkNTaldOcURYR2l0SzEtUkJwTEM5MGFDRGxhZDF3RjdaMzQ5WW10NVBqTTVyZnB6aTYzbHpieHJEbENMRXFnS3c3MFdDaEdrVTVsWjdaaHBBMUhHVXFCSlA3dWRSbVkyZFNHSS1NOGtTZDBvSWRjRzV0eUswdEduSNIB2gFBVV95cUxQV2hybThfM3kzRE1BVXQzZC1uWjY1TUh4bkFNMG9QN1VFOUJsOHpMTmxfaE5sUU5DdFBHVVFob3V3OUxaNWhqTDc5bDk4cXRzR2ZDWDlldklkX28xV2phbHRlOFNvZHhSYmNOZFpfc25GcFBzYXpFQTVtUjdFUTE2T0VuRzRENHR3UklJTFIybmtPZVJzNjA3MUVrbU5hbXVlMVBEMlBVcHRuS3hmRnRBMG42SDhpNjBGYUc3TmVYU2xpdHdocm5nR1VBSEhZNjNhMjNVQm10cFpMQQ?oc=5",
   "medio": "Cadena 3 Argentina",
@@ -804,6 +1603,34 @@
   ],
   "local": true,
   "id": "716d9bf772c81ebb"
+ },
+ {
+  "titulo": "Tipo de cambio en Tijuana",
+  "liga": "https://oem.com.mx/elsoldetijuana/local/tipo-de-cambio-en-tijuana-33735297",
+  "medio": "El Sol de Tijuana",
+  "publicada": "2026-12-26T08:49:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "Consulta aquí la compra y venta del dólar en los bancos de México",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "db41b141f595bc34"
+ },
+ {
+  "titulo": "Aprueban integración del COTAPREP a El Consejo General del Instituto Estatal Electoral de BC",
+  "liga": "https://oem.com.mx/lavozdelafrontera/local/aprueban-integracion-del-cotaprep-a-el-consejo-general-del-instituto-estatal-electoral-de-bc-33734275",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-26T08:41:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-26T17:36:31-06:00",
+  "resumen": "El COTAPREP tiene como finalidad brindar asesoría técnica especializada al Instituto Electoral en materia del Programa de Resultados Electorales Preliminares (PREP)",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "feaf7a446231fa54"
  },
  {
   "titulo": "Advierten sobre falsos verificadores de la Coepris",
