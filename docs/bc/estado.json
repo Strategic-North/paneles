@@ -1,12 +1,12 @@
 {
  "panel": "Baja California · Ensenada",
- "actualizado": "2026-12-25T15:33-06:00",
- "corte": "2026-12-25",
+ "actualizado": "2026-12-25T19:43-06:00",
+ "corte": "2026-12-26",
  "ventana": [
-  "2026-12-24T18:30-06:00",
-  "2026-12-25T18:30-06:00"
+  "2026-12-25T18:30-06:00",
+  "2026-12-26T18:30-06:00"
  ],
- "total": 125,
+ "total": 9,
  "fuentes": [
   {
    "fuente": "El Vigía",
@@ -21,7 +21,7 @@
   {
    "fuente": "El Imparcial",
    "ok": true,
-   "notas": 4
+   "notas": 5
   },
   {
    "fuente": "Zeta Tijuana",
@@ -40,8 +40,8 @@
   },
   {
    "fuente": "Punto Norte",
-   "ok": true,
-   "notas": 10
+   "ok": false,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   {
    "fuente": "El Congresista",
@@ -50,8 +50,8 @@
   },
   {
    "fuente": "El Portavoz",
-   "ok": true,
-   "notas": 12
+   "ok": false,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   {
    "fuente": "La Voz de la Frontera",
@@ -71,22 +71,22 @@
   {
    "fuente": "Google News: Ensenada",
    "ok": true,
-   "notas": 100
+   "notas": 95
   },
   {
    "fuente": "Google News: site:elvigia.net",
    "ok": true,
-   "notas": 56
+   "notas": 57
   },
   {
    "fuente": "Google News: site:bajanews.mx",
    "ok": true,
-   "notas": 100
+   "notas": 95
   },
   {
    "fuente": "Google News: site:afntijuana.info",
    "ok": true,
-   "notas": 52
+   "notas": 39
   },
   {
    "fuente": "Google News: site:zonanorte.mx",
@@ -96,17 +96,17 @@
   {
    "fuente": "Google News: site:nmas.com.mx/baja-california",
    "ok": true,
-   "notas": 46
+   "notas": 43
   },
   {
    "fuente": "Google News: site:milenio.com Ensenada",
    "ok": true,
-   "notas": 2
+   "notas": 4
   },
   {
    "fuente": "Google News: site:ensenada.net/noticias",
    "ok": true,
-   "notas": 41
+   "notas": 36
   },
   {
    "fuente": "Google News: site:ensenadahoy.com/noticias",
@@ -121,12 +121,12 @@
   {
    "fuente": "Google News: Ayuntamiento de Ensenada deslinda",
    "ok": true,
-   "notas": 1
+   "notas": 0
   },
   {
    "fuente": "Google News: Ensenada (detenido OR detienen) funcionario",
    "ok": true,
-   "notas": 3
+   "notas": 2
   }
  ]
 }
