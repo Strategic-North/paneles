@@ -1,12 +1,12 @@
 {
  "panel": "Baja California · Ensenada",
- "actualizado": "2026-12-26T17:36-06:00",
- "corte": "2026-12-26",
+ "actualizado": "2026-12-26T20:51-06:00",
+ "corte": "2026-12-27",
  "ventana": [
-  "2026-12-25T18:30-06:00",
-  "2026-12-26T18:30-06:00"
+  "2026-12-26T18:30-06:00",
+  "2026-12-27T18:30-06:00"
  ],
- "total": 179,
+ "total": 15,
  "fuentes": [
   {
    "fuente": "El Vigía",
@@ -21,7 +21,7 @@
   {
    "fuente": "El Imparcial",
    "ok": true,
-   "notas": 10
+   "notas": 9
   },
   {
    "fuente": "Zeta Tijuana",
@@ -71,17 +71,17 @@
   {
    "fuente": "Google News: Ensenada",
    "ok": true,
-   "notas": 71
+   "notas": 57
   },
   {
    "fuente": "Google News: site:elvigia.net",
    "ok": true,
-   "notas": 12
+   "notas": 13
   },
   {
    "fuente": "Google News: site:bajanews.mx",
    "ok": true,
-   "notas": 42
+   "notas": 45
   },
   {
    "fuente": "Google News: site:afntijuana.info",
@@ -91,7 +91,7 @@
   {
    "fuente": "Google News: site:zonanorte.mx",
    "ok": true,
-   "notas": 1
+   "notas": 2
   },
   {
    "fuente": "Google News: site:nmas.com.mx/baja-california",
@@ -101,12 +101,12 @@
   {
    "fuente": "Google News: site:milenio.com Ensenada",
    "ok": true,
-   "notas": 3
+   "notas": 5
   },
   {
    "fuente": "Google News: site:ensenada.net/noticias",
    "ok": true,
-   "notas": 33
+   "notas": 24
   },
   {
    "fuente": "Google News: site:ensenadahoy.com/noticias",
@@ -116,7 +116,7 @@
   {
    "fuente": "Google News: Ensenada policías municipales detenidos",
    "ok": true,
-   "notas": 7
+   "notas": 8
   },
   {
    "fuente": "Google News: Ayuntamiento de Ensenada deslinda",
