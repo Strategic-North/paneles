@@ -1,5 +1,906 @@
 [
  {
+  "titulo": "México defiende la no intervención: Claudia Sheinbaum rechaza amenaza de EU sobre Cuba",
+  "liga": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNWx6R1RJaktvS3dRbkJqMEdxMC1EZDlTSXBBQmlXTkhGeVRVelZuVGR0X1lfMmFqeGpIUktjNG5EM0lVWHJUUmRKX05vVnNVbFdVeXJUYkx2SUJQYjlMeVFoODUzUXJ0SmhuX2M1ZkxxYzlJTW5sMUpSSUg5TkUxYjNLUDV0OFROTzhyQnN4LVBjRkhJOFVXRk1UOVRTczdNckVNak9qSl9XeThZU0c3ZlgxZFBsejdGQVN2TEIwcG1Vb0VkeDdKZVpnRVdwWVdfSGR3ZQ?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-28T00:12:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "México defiende la no intervención: Claudia Sheinbaum rechaza amenaza de EU sobre Cuba El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "cf158d9676e8829b"
+ },
+ {
+  "titulo": "Impulso a la industria minera: Preparan 8 proyectos que arrancarían en 2027",
+  "liga": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUdrS2MxbERuZEtmdGhNOGFhN3BWZklxR1ladUFZOVZSN3Iyam4tOU9qWDhDUnFheDZSY1NHdWY0SVB1eEo5YlgwMmFudS0tSnhKVkd6dFZHMXN3UlJ5MDFTSk5jaEsza2xuT3F3d0taMGpkeG1Kdm5NdmV1S1Q0aDZDX0ZyZjAtS2lBajRfakx1V1Z5cUR0clJ5YmUxOEZsQUNDeGQ2bkJ1U3dlYm9nM1RyYm4xVHdGdVFrTmFMRC1DNUZaSFE?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-28T00:10:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Impulso a la industria minera: Preparan 8 proyectos que arrancarían en 2027 El Financiero",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "e94a270ee46c76dc"
+ },
+ {
+  "titulo": "Hacienda destaca que nivel de la deuda pública es sostenible: ‘Hay capacidad de pago del país’",
+  "liga": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWVFFM2Q4dEtRWFRfTGhrbTdHVnMxZkhEVWwzM0xJQUNxczNtV2pYaG5CNzJrVF81bExKRFVPWEpGdnRGc2k3N0t6bklleXpUUGcwSjhIUkxXS0VPN3dpYU9hd2xKYmJoWVB2Z0JZb1lseV9DZ081VjFleGgxOHJfaS1faUZSMndpeVhmeVZENjdESjJDMktnQUlDM3ZQekVvV0tValBDazcwNkN2WG1VN2o2X2lfVmV0T1Y5R3ZLeW14TDlaVE04aUFZU2ZUbEI2amVybkdUdUhKME1T?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-28T00:09:11-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Hacienda destaca que nivel de la deuda pública es sostenible: ‘Hay capacidad de pago del país’ El Financiero",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": false,
+  "id": "9bf322a75d5bedcc"
+ },
+ {
+  "titulo": "Samuel defendió (¡desde junio!) la triangulación Gobierno-proveedores-despachos",
+  "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMnVYR3VZV2c0MG1wc3M0TUlIU0NlQW1pQXZqcUxJZjd6WVFESlNxYVBLQkFLX2VWbmJaZVNWZloxS1BQckJiQzVKcmtONjR3OG16ZU5rQWdOUnBLRUZTS19zd0wxQWZlM01LQ1VGSXVwUlZDcW0xNnh1SnJEYUF1cWM4RzhzN2pCSkZSYUNyVXc0Z3ctT0V4RXNLdWVnSjVtU084WE1sa2UtbERuYW8w?oc=5",
+  "medio": "Sin Embargo",
+  "publicada": "2026-12-28T00:05:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Samuel defendió (¡desde junio!) la triangulación Gobierno-proveedores-despachos Sin Embargo",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "ea07b83cc9d551c5"
+ },
+ {
+  "titulo": "Resiste Jaguars a Cowboys y asegura título divisional de la AFC",
+  "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDZlUjdXb1lDajFtZGZzNjdrc1J6ZE8zdlU3Qk01YVMzWkxJYUNIaXgxcFppQVFZSmhnZVFISGZvcDl2NzBaU3d3RmVpaC1FekIxTG5JZ3VoQ0dVeXhsaUhuRjRPcHd1emdTWWphX3pxSFJLelhleTBFUGllaDlxc0UzS1lBUnJaWUVabEYzdUJBMDdwYUQ3ZjFUNmV1MTE0ZlliYW9KV3VKaGVycjBJ?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-28T00:03:16-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Resiste Jaguars a Cowboys y asegura título divisional de la AFC El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "39d7323e932daa0d"
+ },
+ {
+  "titulo": "Tiroteo en templo sij de California deja seis personas heridas",
+  "liga": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEcyNV85LWZ6b0UwVkJHUzdUb2syNk1ISmtSejVsekF6b1d5dHZJS3ZLQzlNbC00M2pIRG9iMERiaGU2NDNRMmZSOGUyQUJ4ekZQeE5GREZyM3l5QklhdTgxVkdibnhkYkY5LURzd0VwVWRFWHRLTnlIazhXMGZQeXlILTdzTW1Tb01fSnZXVjJ5eGZmd2diQ1hMaU5kNFVIazZ2WU53cS03c096cFYwRWlSTlA?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-28T00:03:16-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Tiroteo en templo sij de California deja seis personas heridas El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "e229a67e016e6484"
+ },
+ {
+  "titulo": "Precio del dólar HOY 28 de diciembre: ¿en cuánto se vende en México?",
+  "liga": "https://abcnoticias.mx/negocios/2026/12/28/precio-del-dolar-hoy-28-de-diciembre-en-cuanto-se-vende-en-mexico-299663.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-28T00:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "6d8a53f10b3c843d"
+ },
+ {
+  "titulo": "Clima Nuevo León lunes 28 de diciembre: heladas y tolvaneras",
+  "liga": "https://abcnoticias.mx/local/2026/12/28/clima-nuevo-leon-lunes-28-de-diciembre-heladas-y-tolvaneras-299622.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-28T00:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "7b198beab5c165a7"
+ },
+ {
+  "titulo": "¡No guardes la chamarra! Nuevo León tendrá heladas de hasta -5 °C y tolvaneras HOY lunes",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYjNCWFZ1bXBLRGg0NlVsQ3c4RG9wUVpfbkl5YTc2VEI4V0VpeTVYWmtwQkM4MlZtdTQxWXVJS1VaODJ0MmJFNThEdFlCQzNsMjdSNUY5SktKZFdOQ2NOSW9aMkNhSHRhSlJJN3BMOV8yVmM0WEpzMzJ1TEhabzkwWks2bGVNUmFLcFp3b1l0a2tkV3k3eDhyaUhrSzUyeXB3eHFmeDMxaHFLSkxQQ3pMWg?oc=5",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-28T00:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "¡No guardes la chamarra! Nuevo León tendrá heladas de hasta -5 °C y tolvaneras HOY lunes ABC Noticias",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "5bcbca0c65f683df"
+ },
+ {
+  "titulo": "Aguantan Jaguars y superan de visita a los Cowboys",
+  "liga": "https://www.elnorte.com/aguantan-jaguars-y-superan-de-visita-a-los-cowboys/ar3339500",
+  "medio": "El Norte",
+  "publicada": "2026-12-27T23:13:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Los Jacksonville Jaguars supieron resistir y se quedaron con la victoria 30-24 sobre los Dallas Cowboys en la Semana 16 de la NFL.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "4309f101bd56c5cb"
+ },
+ {
+  "titulo": "Saturan filas puente Juárez-Lincoln en cruce hacia Laredo",
+  "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2VpbGcyMDRpcDFiYVBodGpXam5YdDZ1Q0JaTVE3elF1bDlqTGM1RUl5ZEZ3NDlYczl0YmtwaHFwaTBCd0xnazFfcVJZdV90c1pfT3BEVnp0WnZkNk1rXzVCamVvQUFDekh3MC1GdU94Yy1yZ2NyR3lVenFHbVUtSy11eHZuTksxTjRRSXB6Nno0Ylp2VExQSy1UazlmMjJYZVFnTW5mZmQxQQ?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-27T23:12:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Saturan filas puente Juárez-Lincoln en cruce hacia Laredo El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c94d778e7ff2a94c"
+ },
+ {
+  "titulo": "Exatlón México EN VIVO: ¿Quién es el eliminado de la décima temporada HOY 27 de diciembre de 2026?",
+  "liga": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYWRWaXo4TWl0MEc0YjB5WGZEWFF4cVhMVmUzeGt2YnJzaWktVThOSXBXLUhSLURWZVZWQWlpSVFVZ0EtbHpCSTY0Zjl2ekNmNTJpNUhySkd4V3U1OEFYS2UwdUg2X2k3Nlp0OFdJS3NjcF9EamRBeHktb1p5a2VlOUZlcEthaVc2OHZ1QTNsUHlHWFgxRDhqZ1pKOUdHOGxhN0dqVC1KZy00NjZBMlkyWG9CMDNJYVZmOTZKb0JZNWVGc3NRc21pZXJGNmlaejN4RWRsX3lNR0tFdG1fd0VzeURoc1E?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-27T23:00:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Exatlón México EN VIVO: ¿Quién es el eliminado de la décima temporada HOY 27 de diciembre de 2026? Reporte Indigo",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "09de2e44786661f9"
+ },
+ {
+  "titulo": "Alertan por lluvias intensas por frente frío 15: ¿Qué estados serán afectados?",
+  "liga": "https://abcnoticias.mx/nacional/2026/12/27/alertan-por-lluvias-intensas-por-frente-frio-15-que-estados-seran-afectados-299679.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-27T22:56:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "5b9381f27e8b55f6"
+ },
+ {
+  "titulo": "Retira Tránsito autos mal estacionados en centro de Altamira",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmR0ekZhZTlvZ3AxUFNlMlNmRFA4eGRjMGdQUGpDcUgtclVYZ0RvNXZUanFjVXVEQ05nUXZDV1dYSXAyZFdnTnVBdl9FejBTOXpIUXZvV0RVUnZUTGpCUElqN0xCVm1uYS04elNNVnp1dVVXNnF2WmhYTUR1Sm5pRkpKaTJOalBVaUtabVpWQy1WczF1WUdsaXlCakgxYWJacF8yMktFSVNBanNyaFE?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-27T22:42:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Retira Tránsito autos mal estacionados en centro de Altamira El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c8d156bcc867e944"
+ },
+ {
+  "titulo": "Mantiene Coepris guardias sanitarias por venta de alimentos",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmhmZU16amZfOUI2RUp3UF92TWlNeWJvOUZiR1BuQ0ZmVzRpNW1jeHJ3VHFBRDA0aTlIckNFNGltQTFhTjVGT2prUHg1M2pFV0hGcXBKdVJubS0zZkNIem1oMDI5b0RlaXZIRUJHaEFTY0lnZmdXei1DOHRFdVJaUmRuenBMc2djWThrWVh1RGk4dllhaVpkZ1lyWEdjQW1Tck4zd3FUbUNYa0g1?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-27T22:37:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Mantiene Coepris guardias sanitarias por venta de alimentos El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "8d7d3521cfbe843d"
+ },
+ {
+  "titulo": "Charros hace historia con una paliza de 26 carreras ante Jaguares",
+  "liga": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaG5kZ05YSWlubW1tQ1NWdEdTTk1RczdVejZMenNzTFNSV21BYnVJbjVXR3VXM1JMZ0RoLVRqb3hFUHd2U1F6Y3NzbDRZSkdRVC1NeHF5T1RBQkxFOTdlR0t0NHdVYVBrTGVhZFZacURUZE5KWmRNV0tEVTBkaU43MWpvdVNVRV96alVV0gGLAUFVX3lxTE9obmRnTlhJaW5tbW1DU1Z0R1NOTVFzN1V6Nkx6c3NMU1JXbUFidUluNVdHdVczUkxnRGgtVGpveEVQd3ZTUXpjc3NsNFlKR1FULU14cXlPVEFCTEU5N2VHS3Q0d1VhUGtMZWFkVlpxRFRkTkpaZE1XS0RVMGRpTjcxam91U1VFX3pqVVU?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-27T22:28:35-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Charros hace historia con una paliza de 26 carreras ante Jaguares Milenio",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "33637468d26f167a"
+ },
+ {
+  "titulo": "Dan último adiós a Stephany Guadalupe, joven asesinada por su novio en Veracruz",
+  "liga": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQazA4Njhhd3VHZGV0a0JVd3pmNDduamQzVkNVRVpKNUpJT3VESVVrQWxOYU10WklIdXlNRnhrNVVXOUtYSkE5RmdkWUM1NXo0Q2ZtaldEM3Y5NGhSbHpmWnRWbFZ6RGItRnhNTTRnVEVZTU04LUhwWlRkZTF3TnF5SXlUZkdQbFZQLUlKUlk4YXFGZXpP0gGUAUFVX3lxTFBrMDg2OGF3dUdkZXRrQlV3emY0N25qZDNWQ1VFWko1SklPdURJVWtBbE5hTXRaSUh1eU1GeGs1VVc5S1hKQTlGZ2RZQzU1ejRDZm1qV0Qzdjk0aFJsemZadFZsVnpEYi1GeE1NNGdURVlNTTgtSHBaVGRlMXdOcXlJeVRmR1BsVlAtSUpSWThhcUZlek8?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-27T22:27:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Dan último adiós a Stephany Guadalupe, joven asesinada por su novio en Veracruz Milenio",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "2a51cba67acd6ee2"
+ },
+ {
+  "titulo": "Reitera Tránsito prudencia ante choques de moto en Tampico",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQUdVQWMtYmlaTjNlQ19scHhLUWphUGRLTGRVb3R5bW8tX1hwNEZOWUc2SDhBTlNueE1TVTJuZEt4ZW9DLWxLTHhTYmxrY21SSmxVVHYzZ0JQVFpDd3Rac2R5OFA3eU1BeDVwVDgtYk1jLXBkLXJYYW9CWW9OXzkyN1hrOWo0eXFtWExMSVFvZFExR0VNUldfdG1SODVYOFljY3lUU0YtTU91bDg?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-27T22:26:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Reitera Tránsito prudencia ante choques de moto en Tampico El Horizonte",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": false,
+  "id": "22a755e706c33573"
+ },
+ {
+  "titulo": "Dueños de palcos del Estadio Banorte preparan nueva demanda por cambios en el reglamento y en cuotas",
+  "liga": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTVB4WFM5XzRqNW9kVHF3QlhJejc1TlFQOS03Q191YXBETlZWT3FyT2NFUEVUZTlLajQ0RVVsbjl0LWNVN2VRS1NDQnpiUGRrT01IbzktejRVVW9FdFhUcnhoZC1KZ0xkdF9UcDZUQURfYmt4amd3d1dCbHhPbDA2dmVXdjdWRFE5VUI5ZVg5dHRrVlIwUXFyZ3VBYmg2VVNpYjlJX01iY0xocWIzOEFydXd6cjBBLWZTbmltd0pJWDBGaEFmSlF6WHQ1ekYxOVFvU1ZPZ0dFQm9DZ29xVFNZSHdvVWlMVkRX?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-27T22:26:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Dueños de palcos del Estadio Banorte preparan nueva demanda por cambios en el reglamento y en cuotas El Financiero",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "5dd9f680bd5c44d9"
+ },
+ {
+  "titulo": "Opera Turibus de Tampico cuatro rutas diarias para paseantes",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUlJqRFVVQm9CVzdhQ3B3ZDJBUVRheldSdzJ4aDIxM3I2YjU1VmZPZjQ4NTJxNWt0ZHN1SE45Q1hiMnYwY3paUmhCSFdFcGFwMm9icXJienNLOUJ2Sjg5R25WQ3NORWpEUHdIWTZBc1hNVFJfYzVad014YkNVRHpNX2hFbkxIZC0xODZocVpRdVNoQ09DOTlqcXVQWWpnNnZWY1JDWU1rdlNvdG5LU2c?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-27T22:22:15-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Opera Turibus de Tampico cuatro rutas diarias para paseantes El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "f31b143873bba864"
+ },
+ {
+  "titulo": "Naufraga lancha en Ecuador; reportan seis muertos",
+  "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMFlvUDR6Q19jVmpWaDdTNVE4RGMyUVdaZmZoUjZjXzFXNU5NVFViSVh6SkYwcGQxUGhLTl9OakM4RkIxZUw4QWZKa1RnQ3lVQzB4WktvRTR5SmlObVNEX2hnRWVTa3VUU28yMlVDbDJoa1FiS1h5QVNZcW9BMnZTOGNuNndyc05jM25kdC1wZnJ5NzZyZlZDX1NLeG05TnQyeFE?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-27T22:11:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Naufraga lancha en Ecuador; reportan seis muertos El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "1d97674f2b01ec30"
+ },
+ {
+  "titulo": "Policía Atropella a Perro y se Da a la Fuga en Apodaca, Nuevo León",
+  "liga": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeWQzQmtoUXVCQzVYUzVYSHRsZE4xd3RDWWoyazhRelY3bkM5LS14OU94UU1lYy1XUGFORDdQUGFjUzViQzBEU19tUXZQbVl3RU96RjRBMUpQNjg2SU1tLTFycnNrU0tIclNERTZnN0NLZjRJN0NLSU15bURJdG44S21BQW9pVlMtZ3ktV3k3UmRhUlJPNUxYcVpzX0J4cnoyZFhpYkNJLVh3OF9nTmY0VG9pUlo3X2M4NXdNOGJvam1DaVFmS2J3?oc=5",
+  "medio": "N+",
+  "publicada": "2026-12-27T22:07:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Policía Atropella a Perro y se Da a la Fuga en Apodaca, Nuevo León N+",
+  "temas": [
+   "Seguridad",
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "371321b44e96a48d"
+ },
+ {
+  "titulo": "Descarta joven secuestro tras bloqueo en la México-Puebla",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTmQzejJIbkRzd2djT2dfRkhpRVBKV1FUSjZGNm1ISkFiVzJDRkNyeWtRUktxTS1RbG1ZcHRsZFRjeFBqa3BFd0NDLVFCU0diWS1vSWxWNldUX2R3c3VqVS1xV1RJQ1lkM2YwRFVOdGNlV1ctemZuZjg2R05rcVZ5VFB4X0dCVEdqalNmVU5DNjJKdjNrRkhpV09vVDhKTHpON0p2NVhKblY?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-27T22:01:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Descarta joven secuestro tras bloqueo en la México-Puebla El Horizonte",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "24a6bdb45edf9877"
+ },
+ {
+  "titulo": "Amenazaron a un transportista y le robaron 20 bidones de aceite; ahora enfrentan proceso por extorsión",
+  "liga": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb3Y5RDlFLUtQaHFTNE5RSU5HWUNEVmNxbXJzVjBabWZUVm9qdDRkazhoUFk1UHZTelFRWFFIb3hNaV9BaDVpUFB5NlA2bW4xdXFqWWprdzlQemNsbS1tZk1lVGZfUXRZdWpXMHNBVS1jbTBiUFpta0pJNFdvakw0aWJNZTkyZWMwdHFrUjdXbkQzUnlFOTc2NDNKYnk5YURQSG5sUlNLUzlTR3pUTk1Cb2FHYTl1amRBT2g4WUs2OElZQ1VFTHpLWTNXQk9lZVpxUUlTM09DSDZjSVdqVzEtd3I0M04zU2l3d3ZDWWVfOA?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-27T21:59:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Amenazaron a un transportista y le robaron 20 bidones de aceite; ahora enfrentan proceso por extorsión Reporte Indigo",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "b694bea18f50bde6"
+ },
+ {
+  "titulo": "Llamado a la paz | AMLO pide a Trump no invadir Cuba y optar por el diálogo",
+  "liga": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLTY2ZGQ2UkFyWWlqbHlKMHBTZi1ldldGUWxvR3dXNDBJaTJtbGR6c3YxYkVZMHYtU1poZmY2MXlVWUpMSUtHbjlULTM4RlJkeDRMMzExQXhHVnl5aTBNZlMtcnlWazlNRGhicjItQXU5UXhhVHN2X2FiQVpUWUFBZ1NOcHBDNFFBY2p0bEl5d1BTYmJNLTNlZkczSVFnRjlIeDNLTWhiOGdKZ2QzMGs3bWZ6VFlxczF2cjNiZG9UZjQyb1pLaFh6UDZBOFE?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-27T21:56:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Llamado a la paz | AMLO pide a Trump no invadir Cuba y optar por el diálogo Reporte Indigo",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "3baeaa69c8eacc8a"
+ },
+ {
+  "titulo": "Raúl Lozano recorre la calle Morelos en Monterrey como parte de su precampaña por la gubernatura",
+  "liga": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVU9MN1FrcUFDM0RLN0dJSGFBUDdUQzQwMFlHd1VoM1V1MUhMTmUyRlBBUjFKS2w0NVRzd1E0Xzc3UDhuNWVnWU0zSWVvRXlGNkhrejB6dmhvZmx1X0FOMktmVG1zQjlVUjF1RjI4Vy16cjFoTGtkUExaR1pCbHNQY0xCaHd0LVhTMnZ0eDJ3WVdDa0Z5aG1TNEtORUF3cVhmc2s1YjVoTmlCeFpDNzFwNHR3Z04yckRleHM4VVlWZFJWRENtX2J3Ylo3eDlyUlowSExfSEZ1YjlNZ9IB3wFBVV95cUxQMHZQVDM4SGs4UENpaUVXaUpVbEYxNi1xMDlNcEQtYTk3bGxKRUkwUHQyTFNnelJmeEU5d3JuQkktN1k2TWtCZ3FYVzlxQnplb2RfMEhNY0pGU2d6MVM2NHpnSmZiVkppQmpleGFJVXRjTzhMMHA1RmlJd2Y5dTZPTzNrM2pUQVB4Q2E4MDZxRERCQTViTDh6aVk0U3hHckRPNVI5Qkw3emxWdERPNFRDVVl3YlpZMkQ0eVVudWh6ZWh0d0JVQlVrMWZuWlZBZDF1N2ZtZ2h6amNZdHhlcTlF?oc=5",
+  "medio": "PostaMx",
+  "publicada": "2026-12-27T21:40:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Raúl Lozano recorre la calle Morelos en Monterrey como parte de su precampaña por la gubernatura PostaMx",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "b51a094e1b87e49c"
+ },
+ {
+  "titulo": "Cortocircuito habría provocado incendio en departamento del Campestre la Rosita en Torreón",
+  "liga": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFBtU0dlZ1ZCanFpVTA4SGNucWNxSWxVZ2tQNGl3SWVFTlppb2tqMWNkMy0xTUc2R2dVWUo4WkVaeS1rMVhUQXpxTER0VjBkUmpHNzY5cDNqX0RPTmQtUE02NkxaT1RrcTQtdEFCeEVyMFB6QXFRWkJ0NWNOTGRuV2VDdTBqemlhVzM2ekhBU1AydlROOUHSAZYBQVVfeXFMTnhQbVNHZWdWQmpxaVUwOEhjbnFjcUlsVWdrUDRpd0llRU5aaW9rajFjZDMtMU1HNkdnVVlKOFpFWnktazFYVEF6cUxEdFYwZFJqRzc2OXAzal9ET05kLVBNNjZMWk9Ua3E0LXRBQnhFcjBQekFxUVpCdDVjTkxkbldlQ3UwanppYVczNnpIQVNQMnZUTjlB?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-27T21:40:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Cortocircuito habría provocado incendio en departamento del Campestre la Rosita en Torreón Milenio",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "c8d28c57fa66f2f6"
+ },
+ {
+  "titulo": "Manuel Cantú se registra como aspirante independiente a la alcaldía de Guadalupe",
+  "liga": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVZvSUNjaENTN2pTZUVqNjFFNGRTc21lWnBNNWZ6TXNPSnVucDY0LVRMdWxMVkNKcldjSUViSzQzcmI1NHk2WWtXUEctUXZKMG1OVUNRY28xZU5RTE5JNmZsbUFZd2p6TWZWcng5ZjZZQkZETkNhS3pTZU5sQUhkRlpxYWZ3VlZ4Yll3bWl1dG1nSEstYU5STjRCREpRU1lxcVNjdV92OWg5dWpQaUJPVE9ONXJoeWdZUkdlTzg3a2ZiMTlIWDlZ?oc=5",
+  "medio": "sdpnoticias",
+  "publicada": "2026-12-27T21:35:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Manuel Cantú se registra como aspirante independiente a la alcaldía de Guadalupe sdpnoticias",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "2bd3c67128464d1f"
+ },
+ {
+  "titulo": "Muere mujer mientras bailaba en una fiesta de XV años en Ciudad Madero",
+  "liga": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTFVRE9mSS1fbE8tbmpINk5DVW9YcmNmS0xlWWtyV0hFb3BPanFqVERxdG5zRW9ncnZYSWI5dkk4MTNrSl9yQzcwejdJZkpoc01JaFNwdnItRXBuVnRqVl91eVZScGM2Z09zSE5jOWtfRVE0TXFZZFdVQkZaQXFTUjVzS1JvUDTSAYcBQVVfeXFMTWkxVURPZkktX2xPLW5qSDZOQ1VvWHJjZktMZVlrcldIRW9wT2pxalREcXRuc0VvZ3J2WEliOXZJODEza0pfckM3MHo3SWZKaHNNSWhTcHZyLUVwblZ0alZfdXlWUnBjNmdPc0hOYzlrX0VRNE1xWWRXVUJGWkFxU1I1c0tSb1A0?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-27T21:34:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Muere mujer mientras bailaba en una fiesta de XV años en Ciudad Madero Milenio",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "7e8ceb8506992a86"
+ },
+ {
+  "titulo": "Lo perdimos todo: familias de Monterrey piden ayuda tras incendio que consumió sus hogares",
+  "liga": "https://www.posta.com.mx/nuevo-leon/lo-perdimos-todo-familias-de-monterrey-piden-ayuda-tras-incendio-que-consumio-sus-hogares/vl2296022",
+  "medio": "Posta",
+  "publicada": "2026-12-27T21:34:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "e4a0eeeb8bc4b461"
+ },
+ {
+  "titulo": "Limpian drenaje saturado en Real de Palmas",
+  "liga": "https://www.elnorte.com/limpian-drenaje-saturado-en-real-de-palmas/ar3339449",
+  "medio": "El Norte",
+  "publicada": "2026-12-27T21:22:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Agua y Drenaje destapa una alcantarilla saturada de grasa en Real de Palmas, tras reportes de aguas residuales derramadas en la calle.",
+  "temas": [
+   "Agua"
+  ],
+  "local": true,
+  "id": "8267d43204836779"
+ },
+ {
+  "titulo": "Acusa Cuba a EU de 'esgrimir pretextos' para una intervención militar",
+  "liga": "https://abcnoticias.mx/global/2026/12/27/acusa-cuba-a-eu-de-esgrimir-pretextos-para-una-invasion-militar-299678.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-27T21:13:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "b5fd9f8f19db679b"
+ },
+ {
+  "titulo": "“El Abel” suma otra condena: dan 53 años de prisión al líder de “Los Petriciolet”",
+  "liga": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOekxlc1NyTlcxV3dXZWN2d2JQM1BndjdKcnI3YjFQRFkzXzFOc0hiaTN6bE9lLWt1dEVmbjlJNjVFWjkxNWlucTF2U19EbXNVY2p3b0loSU9kdEQ3REtCTmlHbU9XRkZqRVpOeFJsQkFBZjJGUDZuMjRTTVJCMzBQcXhDTkpDSXhiN0FUZmxzVnd3TDlDZEkteXdGbkJWc2NzZEZpM29QU3dLNE5RRWh1WjRvZzZBUlJCT1VaMWNFcGEyREk1eDFDclVsNF9NWW8?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-27T21:11:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "“El Abel” suma otra condena: dan 53 años de prisión al líder de “Los Petriciolet” Reporte Indigo",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "db983082e29f5f7c"
+ },
+ {
+  "titulo": "Señalan a Mariana Rodríguez de presuntas irregularidades vinculadas con el gobierno de NL",
+  "liga": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2dIeEY2UmtKUHdqLVdpZ1Z1NjRKOWFLWnE2QWg1UGMtTDJBM0tTT3ZfY2RIMDYzYjlQcjJVNXVoVk5vX3d5amxTeWhhUGc4WVJ1NWMxa19yWDU4dGJnWjFmVVktalhRZDFuNGlEMHFEOTk4TjIyb05UckNCbXlVUVYydmlBV0xGbHd6cXRuemJIZmJyQlpZTU5TY1dQc2hSR1BJd1JzazVILUx6a2l0UktyeW5IN213WmIyRUFpaEt3Mmc?oc=5",
+  "medio": "Diario Evolución",
+  "publicada": "2026-12-27T21:04:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Señalan a Mariana Rodríguez de presuntas irregularidades vinculadas con el gobierno de NL Diario Evolución",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "bb9c95ae90f310c2"
+ },
+ {
+  "titulo": "Volcadura de Camioneta Deja Un Muerto y Dos Lesionados en Santiago, Nuevo León",
+  "liga": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNenZWR1YwV2dVR2Y0eUxXcS00V09wNDQ3WnVPWlZZazRFT0tRdjljWnVVblJQa3NNXzFlaHVzRzdVcGRIWlZ4TFFtRml6d2hRQWNkV2Z2S0tKX3hKcXd0N211Wl8yaUFFS1BLVFZ1VUNzSy1iWTR5UnRpZFBINVJsWHdGbzV6SGNPTUZGV2RBX2Y0LWpsN0N4dTRUOXdXSTZSQlBFR3g0cUJlRFZadzA0bUU5WXpmRjlHSHRxQ3plRk5naXJXQ2F4T2ZveU1xWTQ?oc=5",
+  "medio": "N+",
+  "publicada": "2026-12-27T20:59:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Volcadura de Camioneta Deja Un Muerto y Dos Lesionados en Santiago, Nuevo León N+",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "83e35703cac68c20"
+ },
+ {
+  "titulo": "Ejecuta Japón a dos condenados; uno asesinó a 19 personas en 2016",
+  "liga": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVTduYTBJdlJDWG54RVkwYV91T05hS0pYVFpVQ19DZEp4SVh2SHluOGNHQlhnSWQwSWpTal9vXzJjd2xOOXcxVFV2OTFrOFdOam1hWkktbXVSTVN1RTU5d2l0OFBINWtjUVotSGtNaVJ3c204akdNOXhBT2FmUmRIVGptdEpDRE1kSEFjOXFIaEpseWVEdjFhdk1uSjJFdWs4bHQ2WFVpMl8yWTh2NjBNZk1YSElsVms?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-27T20:55:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Ejecuta Japón a dos condenados; uno asesinó a 19 personas en 2016 El Horizonte",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "d5f8d7522c0a7769"
+ },
+ {
+  "titulo": "¿Dónde quedaron? | David Monreal pierde 12 terrenos y tres casas en sus declaraciones patrimoniales",
+  "liga": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTjJjdWJESU9JelpYYzRJVGdWT09zSXN4T3NWU05KS3ZIdnFNVDQ0Qmwtc3MySmF4OTdXYTMxYlo4Wk0zcWoydGtVazRYNGNWZmJYY2pUYWhxQ0FLeU1iZnYxbWxqSm4wR2NtbHI5MFF2ZW9WUDNlay14QmV2dktnUm5xM2hnNExLY2M1ZEl6Y1NkMjlQYWp0anR2VXBZQUI3blhEMVdxYmprelRxVTdGNzF2ZFF3blJxM1NOVmpjUmR2azVocWFIY0pDT2RTRjJYYXpfd1dYZ0FnRUlvcDZhQ3BIdDF2VWN6dnc?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-27T20:55:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "¿Dónde quedaron? | David Monreal pierde 12 terrenos y tres casas en sus declaraciones patrimoniales Reporte Indigo",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "48eb08e1fd2c1bb8"
+ },
+ {
+  "titulo": "PAN impugna reglas de ‘pluris’ en CdMx; acusa riesgo de sobrerrepresentación de Morena rumbo a 2027",
+  "liga": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnRVVzb1RoZG0za0tfRmhfTXdzNV9WYzNrUnltQ3otdG5XOFZ2U01tX1NsRmxEOUZ0ZmFvN21qUDJVT1BlcHBJeFlrZVBYRTJXU3lLYXp3UGNSdDRjRU01M3lQM0JBYk4yWkszTk02RjczYWFwMDJ0T9IBeEFVX3lxTFBnRVVzb1RoZG0za0tfRmhfTXdzNV9WYzNrUnltQ3otdG5XOFZ2U01tX1NsRmxEOUZ0ZmFvN21qUDJVT1BlcHBJeFlrZVBYRTJXU3lLYXp3UGNSdDRjRU01M3lQM0JBYk4yWkszTk02RjczYWFwMDJ0Tw?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-27T20:55:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "PAN impugna reglas de ‘pluris’ en CdMx; acusa riesgo de sobrerrepresentación de Morena rumbo a 2027 Milenio",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "d0a275e35df90b14"
+ },
+ {
+  "titulo": "Asesinan a hombre afuera de domicilio en García",
+  "liga": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPXzJIVV9iT3hNU2ZsNDRYTlJCajUwNFNwc1kyY3p2RkxKM0xFdWJ4TTNiQzdOd25nRkRqbzlEZlJFa25KQUhUUHJScHBRa21HaFhCU2VkLUR5eDVQTUlkX2JiY3M1YU1fTVNPWWJ6WmhsSlV4WHhSTFJ3em1neWN4NXVMdDlzd9IBhgFBVV95cUxPXzJIVV9iT3hNU2ZsNDRYTlJCajUwNFNwc1kyY3p2RkxKM0xFdWJ4TTNiQzdOd25nRkRqbzlEZlJFa25KQUhUUHJScHBRa21HaFhCU2VkLUR5eDVQTUlkX2JiY3M1YU1fTVNPWWJ6WmhsSlV4WHhSTFJ3em1neWN4NXVMdDlzdw?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-27T20:53:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Asesinan a hombre afuera de domicilio en García Milenio",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "05c8e2888fd7b011"
+ },
+ {
+  "titulo": "¡Sorpresa! Chiefs frena a 49ers y se mantiene en la pelea por la AFC Oeste",
+  "liga": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc1FDVkhpZEVvb0ZsczFxN3NnVWZ2eUM0RHk1dTZBaDB3Uk5jcldDdkFUUVJHTmJyTV84SFVVamNaWmdnd09MOUhRcXRDV2Q3UU9Tc2tFN21oZEtUYUotdUxJTjgydWpxeklORHprZFZ2QUl6Y2ZUWnluakVuWGl6VkIwSkUyd3VBR0N4aGpvYWjSAZABQVVfeXFMTzhiQ1czUnc3MUNzQWYyZ1hPLUh2eVZGNXo3WWxPNjVUeEkzbC1Dc3JmMm9EU1NvVHdkcEZuRmdlYTVsNV9iLTYydUNZdTBJNDhBa21KWklDbjhmeG90T2ZSbkI4TUdPTVVVXzVTbEVQdDVTeGp1ZzcyVXluUFROc3ZxYWZWcThYbHA2b2J0X09i?oc=5",
+  "medio": "Telediario",
+  "publicada": "2026-12-27T20:52:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "¡Sorpresa! Chiefs frena a 49ers y se mantiene en la pelea por la AFC Oeste Telediario",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "229cec9150ab1744"
+ },
+ {
+  "titulo": "Balean a hombre de 56 años afuera de su domicilio en Guadalupe; agresor huye",
+  "liga": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcWdVTFVuNmwtdU1NdDBtb1U3MTlMVGFnbDd3NHNMTk1RY3B4NHgzNjVRYlVOLV9OUjdGT1ZfeVJXTzFiRzlNcDFDb196a25OWUZ5ZDFiSnFUUVBOdkVGX1pSWVpnWWZmZ2h2V0FYaEVQQmdpbUh6QVA4Z2VkRGhTR3VGa054WFBRWEHSAYoBQVVfeXFMUDFIRTg5aktsQXBMV054TVdtYjUxa0JjTWEzaHZXQlkydnFGSXZRMEhlTzVrOVBEQUpWT2xiZ2cxWnVsZUxnZ0pCWW4wOERnU2FEZUlna3EtcktLQjR0VFY1Sk44SHRVc1BKVDVHaVo1UnZ5dWozOE9vMjFma0poQjFmNld6Y2ZDamF3?oc=5",
+  "medio": "Telediario",
+  "publicada": "2026-12-27T20:49:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Balean a hombre de 56 años afuera de su domicilio en Guadalupe; agresor huye Telediario",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "3397607995d6e862"
+ },
+ {
+  "titulo": "¡El Puente del Papa no se olvida! Sus comerciantes ahora tienen nuevo hogar en Monterrey",
+  "liga": "https://www.posta.com.mx/nuevo-leon/el-puente-del-papa-no-se-olvida-sus-comerciantes-ahora-tienen-nuevo-hogar-en-monterrey/vl2296020",
+  "medio": "Posta",
+  "publicada": "2026-12-27T20:39:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "608a451197fd2602"
+ },
+ {
+  "titulo": "Localizan automóvil robado durante recorridos de vigilancia en Reynosa",
+  "liga": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2R0UVNETUtBTWRMVFU4QVQyQ29TRW5LdU1zNmJKYkxmamlsRC0zX0Zwd1JhaVlTSGZ6SmVocEd0elotUmoybE5Ibk1QeDN1LWRmdHREZHFYeDBoUDFIQ2ZVZG9PR2lrblBfYVRjOFVOUXRPTm44TzRIdjlKa3BpQmlFUdIBgwFBVV95cUxOT2R0UVNETUtBTWRMVFU4QVQyQ29TRW5LdU1zNmJKYkxmamlsRC0zX0Zwd1JhaVlTSGZ6SmVocEd0elotUmoybE5Ibk1QeDN1LWRmdHREZHFYeDBoUDFIQ2ZVZG9PR2lrblBfYVRjOFVOUXRPTm44TzRIdjlKa3BpQmlFUQ?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-27T20:32:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Localizan automóvil robado durante recorridos de vigilancia en Reynosa Milenio",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "6acd3ab8bae00bb8"
+ },
+ {
+  "titulo": "Lupillo Rivera cancela concierto por ‘condición médica’: Esto sabemos de su salud",
+  "liga": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONG9yMHVXM1NrQmc5ZnFJZXVHcVJSQXJRQmtCaWRDS2VzVmJtQjVjMHJsTUtCOUlzZnJpUmNWNWxjTW1Ud1ZKaUNaMDVvcjQzSTNqNm0tSklyZzFibE5sUU9NSkczVTU3QzZxUnNKb1BKUnpleVJrbGN0VkdoMDY3U3R0cG5IbERRbnkzNFI2aXJuOGloa2xWdkVReVlwUkRXazd4YndUTlc0MEw4S3ZVWG5Md1gxR2ZNeFdSaXNCVnBUdmc?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-27T20:30:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Lupillo Rivera cancela concierto por ‘condición médica’: Esto sabemos de su salud El Financiero",
+  "temas": [
+   "Salud",
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "1efcba0cde318f5b"
+ },
+ {
+  "titulo": "Emergencia en el Izta-Popo: Policía de Alta Montaña auxilia a dos personas",
+  "liga": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTRGZVFUZF8wRlVOeElmSmttUHhLcnJIR1Z2ZmdWYk5TRHdoc05MYWlaamt3OE9PTWZxQzltblhvcXRBSDNmeXk2aFI5djFoMU12Rmo0NXI1MXpGMVVNVzJ5WEtqNkQ1MEdwRXZVaVFqZkI3MVVvTUpBUjdYRHFXdmtNclhBc3FHT05HQklDb1d3X09nai1NUnBuaVRZMU1TYUQtSW93OEpmZmgweFJjMFFZWjNPVkU5UU1KUmlVWGJEd2FuVXdsMUJB?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2026-12-27T20:28:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Emergencia en el Izta-Popo: Policía de Alta Montaña auxilia a dos personas Reporte Indigo",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "ea75e7ae990866c4"
+ },
+ {
+  "titulo": "Reparte DIF Monterrey apoyos por incendio en tejabanes",
+  "liga": "https://www.elnorte.com/reparte-dif-monterrey-apoyos-por-incendio-en-tejabanes/ar3339423",
+  "medio": "El Norte",
+  "publicada": "2026-12-27T20:24:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "El DIF Monterrey entrega apoyos a familias que perdieron sus viviendas tras el incendio de siete tejabanes en la Colonia Industrial.",
+  "temas": [
+   "Economía y empleo",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "5f4293ef0c148298"
+ },
+ {
+  "titulo": "Knicks vencen a los Nets y extienden su dominio en el derbi de Nueva York en la NBA",
+  "liga": "https://abcnoticias.mx/deportes/2026/12/27/knicks-vencen-a-los-nets-y-extienden-su-dominio-en-el-derbi-de-nueva-york-en-la-nba-299677.html",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-27T20:23:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "bae5bd3ff01c9b64"
+ },
+ {
+  "titulo": "Lupillo Rivera es hospitalizado de emergencia en Nuevo León por dolor abdominal",
+  "liga": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTlzNUo0dlRiak9mTzBlUDdKODc3TDBTN09QUTh4a3FuZ1hKUjhzTzBHckF4NGRyckM3blpLY3NZc0JJM1c0c3V0MnR3SU45VWJXTVNibjEwbThtQVhIcWd2eVRhSFBpek1NaGEwZWdCVFhLSEkzbm1wU2UyQ05kUlo3Yk5wMlBCTjRodG5adG9SeUN5cHQzcXlBUnN1ZE1EVXNGbGFkckdkU0NnZFpIUGFhdHZDOHNxSFdNaWpn?oc=5",
+  "medio": "Baja News",
+  "publicada": "2026-12-27T20:20:29-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Lupillo Rivera es hospitalizado de emergencia en Nuevo León por dolor abdominal Baja News",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "4bafb8ffd8e4ec4b"
+ },
+ {
+  "titulo": "Asesinan a Balazos a Hombre en Valle de Lincoln en García, Nuevo León",
+  "liga": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnZCWDhvNEx5MDFwYlBxbklrdmtZT3d6YW41cG1TYzVyeXdpU0RuRXRzS1JjRzR1STl2dXFYUmNQMkFMbG5kYmZlNi13NG9OWlBDVTVlaGpQbHpYRGtZMnNBLUhIazNtMGR1Nkw1UDNqWmloLVBpM1Nva25uOEFMdUpWdURPM0VRaUQtb2piVDkyeVVnMmdBbktLNzA3NEFObm9OS0VTUnVCWURUU3Fjb0xWVUdBbEdrbVFpck1jcVFSZw?oc=5",
+  "medio": "N+",
+  "publicada": "2026-12-27T20:17:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Asesinan a Balazos a Hombre en Valle de Lincoln en García, Nuevo León N+",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "6d7630c078a53da3"
+ },
+ {
+  "titulo": "Ataque armado deja un muerto en Valle de Lincoln en García",
+  "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeExPbTVsOGpJUFJFVk9JeEM3ZGhDVEZsRmdkc0VfZHBQMEhGZG9IRXJCMm5BZ0JORDNjeV9PbmxfTUlKMWdPNGVYeXROaTdFUXpycGtZWmpadW9XQkthTnl2ajhPdXBsYUx3Y1Z0SWhISkNtMEJHaHNwNVQ4bmt2UjdnUnIwTktBcFA1Y1JrU0VYc0VkOUdJOGdKNFQtSjdRYkR0cTdKQkJBdw?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-27T20:15:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Ataque armado deja un muerto en Valle de Lincoln en García El Horizonte",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "0fd2b14094e925e7"
+ },
+ {
+  "titulo": "Se reúne Lorena de la Garza con jóvenes durante precampaña por Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHM0d1NVdkFUR3JJRFhGSEg5M0FlbEl4OE03cURtaG43bVV1Y3F1TThiRWRPTFFXWWVlRW82aHRzcnZzX0w3M0o3czFmUjJaSzB0MW1rMHp0U01OUW4tb1hMSHVJZFdFVVJuVlRLc3ZScDN6VkxaX3R6R2ZHa2x3Ny16R01XZUx5eWMxMGFoZmZPd0NDUVAwcVpvcEFDSUpKeU1HYXYtN2p2NGJnN3hyMnB1RVFrcWd4VnpFc2t2RmhyQQ?oc=5",
+  "medio": "ABC Noticias",
+  "publicada": "2026-12-27T20:13:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Se reúne Lorena de la Garza con jóvenes durante precampaña por Monterrey ABC Noticias",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "f0739048d3977eeb"
+ },
+ {
+  "titulo": "Prepara el telescopio: Estos son los 5 eclipses que habrá en 2027 y algunos podrán verse en México",
+  "liga": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdnRyZG1jUU9yM01fTFRHdHhoR05NRVhmaTRKb2ctdnlkVENxWEdHanYxT19BVXBGZ2RkR0NiTVM2VDdKd1p1WVNCWTdqakpuRmcxc19TbXk2cURMTTA3UjJrZFZlYTdGUnJJSzBKdndtOS1pU0dwX1ZVeWx1VVVXOTBUSWl0TkpqTDFMZDJUdjFfNGRDWDFjWkNPYWRTa1JENFB5MTZhOHI0MThsYmc0dVZpYnRpRDNkZHJLeExIRXR0RlVOS0RRQ2NlSTlzRkFLWXBWUk9lOW1LejRLUDhDUWFuTQ?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2026-12-27T20:13:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Prepara el telescopio: Estos son los 5 eclipses que habrá en 2027 y algunos podrán verse en México El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "a82517bfb35d1db0"
+ },
+ {
+  "titulo": "Modifican horarios de Fundidora y Santa Lucía por Año Nuevo",
+  "liga": "https://www.elnorte.com/modifican-horarios-de-fundidora-y-santa-lucia-por-ano-nuevo/ar3339418",
+  "medio": "El Norte",
+  "publicada": "2026-12-27T20:10:22-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "El Parque Fundidora y Paseo Santa Lucía ajustan sus horarios de apertura y cierre para las celebraciones de Año Nuevo.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "c751137c0b47da10"
+ },
+ {
+  "titulo": "Eisenkot promete 'mano firme' tras protestas violentas en Israel",
+  "liga": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU2o2X0FsMUZGeHpCNzBRT2lrbXc0cDdRZ2FwNVJoeWtXX3daTWMzRWRGVk1mOVNpLUNiWVFOMV94T3VzUE9WZU96al9vbUQxLUxHU0FlQUNJWFprb2VTTXdOQzFma2hlREQ3YUlPcnVwQWdXcWRkbEhJVXE1QzRZaGVGb3NjQjlVVTk3Zy0wUDdLUTJmSDN0anRkcVBQTGxzYm9Jd1FSbTY1SEIwdWFpMjZUTHc?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-27T20:09:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Eisenkot promete 'mano firme' tras protestas violentas en Israel El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "cf46a0e73565a446"
+ },
+ {
+  "titulo": "Celebra Fher Olvera que Sheinbaum corra al ritmo de Maná",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPckRKSlBnZ2hLSFBDY2Y2d2JKYjh2RVJiT0ZqYWlXOWdVeVdybVZYc252SjRPMVpaSkFpMnRvU0NCNjFocGpLaldHTE1VTmp4UGRKeE1RdWRfOFFtcnMzTmZUcHVVamlMUEx3a1JLbTc4bEtWUnIwZVQ4T2d6UjFET0NwamJnSE5ONWF4SEtuRFBvbmM1QWlfN0pBdm93UG5hS1kw?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2026-12-27T20:06:16-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Celebra Fher Olvera que Sheinbaum corra al ritmo de Maná El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "636d5bb937de6662"
+ },
+ {
+  "titulo": "Presidente de Cuba agradece “muestras de solidaridad el mundo”",
+  "liga": "https://horacero.com.mx/internacional/presidente-cuba-solidaridad",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-27T20:05:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Miguel Díaz-Canel agradeció el respaldo internacional ante las presiones de Estados Unidos y reiteró la defensa de la soberanía de Cuba. The post Presidente de Cuba agradece “muestras de solidaridad el mundo” appeared first on Hora Cero Web .",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "342c9397846e7dfc"
+ },
+ {
+  "titulo": "Diputados llaman a privilegiar el diálogo ante tensiones en América",
+  "liga": "https://horacero.com.mx/nacional/diputados-dialogo-tensiones-america",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-27T20:01:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Diputados llamaron al diálogo ante las tensiones en América y Ricardo Monreal rechazó cualquier uso de la fuerza contra Cuba. The post Diputados llaman a privilegiar el diálogo ante tensiones en América appeared first on Hora Cero Web .",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "23372255291525cb"
+ },
+ {
+  "titulo": "Lupillo Rivera hospitalizado de emergencia tras concierto en Nuevo León",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZFR1VmJ4Z0p0Ym9DeG05bF8xM1JabkpGSWVmck13amNnWlhnZHFJTDR4ZWVGTWJDWnlVRWdzUzAxU25HWTFZa0s4VF8xSk82dGlvRHhPSVJVcTBETFNDXzhrLXNCQXE0S2d6ZnBObDU0WDJEVGhVYWhoelYyR0JTbUpEakdCSmJVX2QtWDBNdnVJNDdPRkQ1OGdEVjVaZW5tRGZKbjh2eElrVDZHN1RaWQ?oc=5",
+  "medio": "Periódico AM",
+  "publicada": "2026-12-27T20:00:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Lupillo Rivera hospitalizado de emergencia tras concierto en Nuevo León Periódico AM",
+  "temas": [
+   "Salud",
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "3aaf37b68b380b89"
+ },
+ {
+  "titulo": "Ejecutan a Hombre Dentro en Domicilio de Valle de Lincoln en García, Nuevo León",
+  "liga": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQmMydGtRa0VjWjFuVDNmQWx6UjEwU21LZ2ZMQUJjUEU3UVYtaVJfUjU1UUpvd25oSGxGLVNISjR3RG5uZlNqalV3YXZVVmJBa2Uybk53R3Z3SG1MS0hvSWN4c2o0SEUzQy1NYm5PS20xYl82anZETFROU3B5ZHdfWnpob1d6bXI1TU51TFo3Q1hYeHNNbVFmdGVKcHh5WFdSSkRGUDVSSk13azZnWko0cmp2aFFKdXpUY1E3ckg0a0xFazVoZmhtLW01YVJBNzJQYWhZT1hLRmI?oc=5",
+  "medio": "N+",
+  "publicada": "2026-12-27T19:55:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Ejecutan a Hombre Dentro en Domicilio de Valle de Lincoln en García, Nuevo León N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "e0bb10da0b5a6e52"
+ },
+ {
+  "titulo": "AMLO reaparece; pide evitar una invasión a Cuba y apostar al diálogo",
+  "liga": "https://horacero.com.mx/nacional/amlo-invasion-cuba",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-27T19:54:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Andrés Manuel López Obrador reapareció en redes sociales para pedir a Donald Trump evitar una invasión a Cuba y privilegiar el diálogo. The post AMLO reaparece; pide evitar una invasión a Cuba y apostar al diálogo appeared first on Hora Cero Web .",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b9c08795c14f2f39"
+ },
+ {
+  "titulo": "Detectan plomo elevado en la sangre de 83 niños de CENDIs",
+  "liga": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQTFZZWxtbDZDX1lMSVo1dVIxSlRwZXNVTDBvd0xodU9mY1p6Y09OeFFyOXhIU255TU16V2hOU280VGhPb2hTRXF0VGRlSU1kd0F0b05tVU5BQnh4WWtncXRHLXdQWUlNVG84SmpNOF92X0N2ODdublN2ZjRYUFZxbTZUbENzUUNOLXRCSNIBjAFBVV95cUxPaGFhaU9pRXY2eWtQcGV3aEVya0EzX2UzSWZ0NUs4UExQZDlqTnV3clYzVGdrUXVYcGdtX2pla1ViM1Atd1RJck92X3hGcDhfaERYVElLYmZqQkk2UV80OFNFYVltbjlYZ0x3X0c5XzhHYVZEYXl6dy0xb0xUM2E5bmZCUDlkNkp6dWl4dQ?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-27T19:47:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Detectan plomo elevado en la sangre de 83 niños de CENDIs MILENIO",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "36c35c8316918ada"
+ },
+ {
+  "titulo": "Sheinbaum refrenda defensa de la autodeterminación de Cuba",
+  "liga": "https://horacero.com.mx/nacional/sheinbaum-autodeterminacion-cuba",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-27T19:46:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Claudia Sheinbaum y la SRE reiteraron la defensa de la autodeterminación, la no intervención y la asistencia humanitaria para Cuba. The post Sheinbaum refrenda defensa de la autodeterminación de Cuba appeared first on Hora Cero Web .",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "f847cf52ba37e1a9"
+ },
+ {
+  "titulo": "Anuncian cierre nocturno en calle Francita de Tampico; habrá acceso restringido",
+  "liga": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVy1JNkVtQV91SmVBc1gzSHJ3MV9uck5rNkR0dWNHbDgwc2MxME5DLVROYktVREF0WU1rWHNYX3FGcnZ2V3VuVHJudG1oTHM5U044U0haSmJ6OG9JVHpkYzRpYkk5cGRIS3QtQS1YLVV6eExnRnF1NFBCTVlqa2thaTlrVGxNbThUTDItZNIBjAFBVV95cUxPVy1JNkVtQV91SmVBc1gzSHJ3MV9uck5rNkR0dWNHbDgwc2MxME5DLVROYktVREF0WU1rWHNYX3FGcnZ2V3VuVHJudG1oTHM5U044U0haSmJ6OG9JVHpkYzRpYkk5cGRIS3QtQS1YLVV6eExnRnF1NFBCTVlqa2thaTlrVGxNbThUTDItZA?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2026-12-27T19:40:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Anuncian cierre nocturno en calle Francita de Tampico; habrá acceso restringido Milenio",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "81514ead405ff434"
+ },
+ {
+  "titulo": "Mexicanos marchan por Cuba en CDMX",
+  "liga": "https://horacero.com.mx/nacional/mexicanos-marchan-cuba-cdmx",
+  "medio": "Hora Cero",
+  "publicada": "2026-12-27T19:40:26-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Decenas de personas marcharon del Monumento a la Revolución al Zócalo en apoyo a Cuba y para exigir el fin del bloqueo. The post Mexicanos marchan por Cuba en CDMX appeared first on Hora Cero Web .",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "bc5ba1a44e190a22"
+ },
+ {
   "titulo": "Aday Mara brilla como titular y los Thunder vencen a los Rockets en la NBA",
   "liga": "https://abcnoticias.mx/deportes/2026/12/27/aday-mara-brilla-como-titular-y-los-thunder-vencen-a-los-rockets-en-la-nba-299674.html",
   "medio": "ABC Noticias",
@@ -253,6 +1154,20 @@
   "id": "8e78a3f5d909358f"
  },
  {
+  "titulo": "Última hora",
+  "liga": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPc3dyTVQxeWhFTkFIcHF6eUREczM1NXV0dUMzV1lmSjBNdk9vbWh0NTlESU1ybFJ1RUJqQjMzVG5WSTYzWlJJUTY1b2dTQ3ZDT2dMUDZ3LVU4Ynp6SGJBOTUwX09xQVduLWJfOFdlZms3cGwzclJSR2hqd3M2Tk52TlBzTGlCc1YxTTdpX0pZZmhXalotODJtWUlaOWFtNm5vN3Y3RUJrSHhCUUtCcjhQSHZhbDJmR0VwUEVCUUNSNXhSVGFaTW45azlhVFJ4Vy12YUZIaTRrejVQeXRvNTVYYmx0NFBSM3ZET2N4Vk1MLTdibWpubFpDTFNLX1dCeE9kYXZ0WUJwbEs?oc=5",
+  "medio": "Telediario",
+  "publicada": "2026-12-27T18:50:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Última hora Telediario",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "0b537fe1cba87ce6"
+ },
+ {
   "titulo": "Hospitalizan de emergencia a Lupillo Rivera en Nuevo León",
   "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaTlrRGVVUUJzaU9JLUFYeEhvMnFtRG9JTkJONmZFbUxCZDZiSUJzVEJBbW8xRkJxRnlUNXBnV3pFeTZweHhIZVdjWl8zT19jNm5FTGYxMjNDc2RaSU4zb3JRZ28zbFl3Y0pCUkVHMmFZYWFXY0FNWXVGV184Qnk0bGVRbkRrRU9IR0RhYXVESWFVQzNLUk1USWhUZHZUekJoZEtESWlmb0RZREE?oc=5",
   "medio": "sdpnoticias",
@@ -364,6 +1279,20 @@
   ],
   "local": false,
   "id": "5278c190521c4842"
+ },
+ {
+  "titulo": "Le ponen Chiefs un alto a los 49ers en Arrowhead",
+  "liga": "https://www.elnorte.com/le-ponen-chiefs-un-alto-a-los-49ers-en-arrowhead/ar3339388",
+  "medio": "El Norte",
+  "publicada": "2026-12-27T18:34:26-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-28T00:26:28-06:00",
+  "resumen": "Los Kansas City Chiefs volvieron a ser la bestia negra de San Francisco al superar 20-9 a los 49ers y frenar su racha de siete victorias.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "407ba7ccd77c1355"
  },
  {
   "titulo": "Pierden patrimonio seis familias tras incendio en Monterrey",
