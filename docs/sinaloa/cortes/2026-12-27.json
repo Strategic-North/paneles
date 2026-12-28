@@ -1,5 +1,1091 @@
 [
  {
+  "titulo": "Ocho personas, entre ellas dos menores, resultan lesionadas tras salida de camino en Comanito, Mocorito",
+  "liga": "https://lado.mx/noticia/22651610/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-27T18:25:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "El accidente ocurrió sobre la carretera a Badiraguato, a la altura de los topes de la comunidad",
+  "temas": [
+   "Accidentes",
+   "Movilidad"
+  ],
+  "local": true,
+  "id": "230e1dcbd9cf8f95"
+ },
+ {
+  "titulo": "Sinaloa cierra 2026 con 19 planteles del Bachillerato Nacional Margarita Maza para una educación gratuita",
+  "liga": "https://lado.mx/noticia/22651609/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-27T18:25:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "En coordinación con la SEP Federal, el Gobierno de Sinaloa agrega más de 5 mil nuevos espacios gratuitos de nivel medio superior en 13 municipios",
+  "temas": [
+   "Gobierno municipal",
+   "Educación"
+  ],
+  "local": true,
+  "id": "30a203bae85a0d83"
+ },
+ {
+  "titulo": "Ceci Flores pide frenar extradición de \\\"El Chapo Isidro\\\" y exige verdad sobre desaparecidos",
+  "liga": "https://lado.mx/noticia/22651594/",
+  "medio": "Lado.mx",
+  "publicada": "2026-12-27T18:25:15-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "La activista Ceci Flores solicitó a la presidenta Claudia Sheinbaum detener la extradición de Fausto Isidro Meza Flores, alias And quot;El Chapo Isidro And quot;, hasta que declare sobre el paradero de personas desaparecidas en Sinaloa y Sonora.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "d6200ba0c93d9165"
+ },
+ {
+  "titulo": "Ataque armado en Mazatlán deja sin vida a adolescente que trabajaba en autobaño",
+  "liga": "https://www.sinaloahoy.com.mx/portal/ataque-autobano-adolescente-mazatlan/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-27T18:23:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Ataque armado en Mazatlán deja sin vida a adolescente que trabajaba en autobaño Un adolescente de 16 años perdió la vida tras un ataque en un autobaño de Valles del Ejido, en Mazatlán. La Fiscalía quedó a cargo de las diligencias. Sinaloahoy - Noticias de Sinaloa y el mundo Sinal",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "bfc727ae677a094e"
+ },
+ {
+  "titulo": "Asesinan a balazos a joven de 17 años mientras trabajaba en un autolavado de Mazatlán",
+  "liga": "https://www.luznoticias.mx/2026-12-27/policiaca/asesinan-a-balazos-a-joven-de-17-anos-mientras-trabajaba-en-un-autolavado-de-mazatlan-/320993",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-27T18:22:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "fc59ca0e1a0d8861"
+ },
+ {
+  "titulo": "Sabuesos Guerreras denuncia ataques digitales contra integrantes y pide protección en Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMXBpd19nUVpJcGNoWFY4YTlsWlRjX0hteW80d05FQlU0NDItNHEyYWZuSVNiYnFyOWtfa0dWNEwxcy04eG9iYTVXYUxtcjQzUEo0Qmp5S2xpQU9WaFNQcWhsY2ZiQlhOOHhQRHl4Wi1WaThFb1NXRHRnY3lEdE9XTUZWUFkzaGlPUE9DZVRFeEExQWhCakhHb2JtNEhzUmVpWjQ3eE8yOF90Y2drWnJpSVU0YXc1S1RhQmdqbk9lNEJxaUJrTDNFUGRMZDBxMU9JQjViQmFOOXp1QQ?oc=5",
+  "medio": "El Sol de México",
+  "publicada": "2026-12-27T18:20:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Sabuesos Guerreras denuncia ataques digitales contra integrantes y pide protección en Sinaloa El Sol de México",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "e704180a971730c2"
+ },
+ {
+  "titulo": "Choque entre Aveo y March deja daños en Cañaveral, Los Mochis",
+  "liga": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVF5MXg2R1pPa3VpNjFObTYyZ250c2lIYndhZzlNcVFLTFUtd2pqZ210TkNRVmp6STBTbWRDdzd6aVVsNnVrZWNoOWxfb1FvU2RVajh2V09NeDdDdXpVaGZGVFA2R1Q3MGc1XzVoV1ZDSmg1YUJYQW1obThvelA0X2ZvQm1tTi1qYmJfXzEyNW1JUnI2TzVJVXE2SWRyMnBaLWVLdWo1d0xsTUliV1Budkg2SGV0ZG1MamhJM0p1VQ?oc=5",
+  "medio": "www.debate.com.mx",
+  "publicada": "2026-12-27T18:20:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Choque entre Aveo y March deja daños en Cañaveral, Los Mochis www.debate.com.mx",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "997b37d3e0acaa50"
+ },
+ {
+  "titulo": "Vuelca autobús cerca del Parque Estatal Palomar Mountain, San Diego",
+  "liga": "https://sinaloa.quadratin.com.mx/vuelca-autobus-cerca-del-parque-estatal-palomar-mountain-san-diego/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-27T18:12:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Más de 25 personas viajaban a bordo del vehículo al momento del siniestro.",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "755c6476fca0a5cb"
+ },
+ {
+  "titulo": "Asesinan a balazos a Alberto, de 16 años, cuando trabajaba en un autolavado en Mazatlán",
+  "liga": "https://lineadirectaportal.com/policiaca/asesinan-a-balazos-a-alberto-de-16-anos-cuando-trabajaba-en-un-autolavado-en-mazatlan-2026-12-27__1755873",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-27T18:09:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "El adolescente salió del establecimiento para pedir ayuda, pero cayó sin vida sobre la avenida Francisco González Bocanegra, a unos 40 metros del lugar del ataque",
+  "temas": [
+   "Seguridad",
+   "Movilidad"
+  ],
+  "local": true,
+  "id": "efdd6b149d460768"
+ },
+ {
+  "titulo": "Abre plaza comercial tras suspensión de manera temporal por un cortocircuito al poniente de Los Mochis",
+  "liga": "https://lineadirectaportal.com/sinaloa/abre-plaza-comercial-tras-suspension-de-manera-temporal-por-un-cortocircuito-al-poniente-de-los-mochis-2026-12-27__1755871",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-27T18:06:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Los comerciantes comentaron a Línea Directa que ya volvieron a sus actividades normales con sus horarios habituales",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "61d072d34896a26e"
+ },
+ {
+  "titulo": "Pide FGR que declaren 200 servidores públicos en caso de Roberto Farías Laguna",
+  "liga": "https://riodoce.mx/2026/12/27/pide-fgr-que-declaren-200-servidores-publicos-en-caso-de-roberto-farias-laguna/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-27T18:06:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "cb9aa53973b7cddc"
+ },
+ {
+  "titulo": "Línea Mujer Segura acumula poco más de 8 mil llamadas en Sinaloa durante 2026; Culiacán concentra la mayoría",
+  "liga": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQanN3d1hOU25heWNPcUtVOVQyM2FVNktnN0hsSXloNUl4ZFZ2WWNSRHRaSF9RclFZT1pyWVBndkM0emdpb19leXlkNHFhSzBvZ1FfTHZzUlBaR2w5M2tmdnN2c24yM2liUFh3d0pMd212LWxKV2twcFQydUpoVnZBLVVldHBCbU9Fd2twRnlnZ29CbEFNS3R6WEFwOGhqNFYzUTB6NzYtLThXYzFDQ0V0YjFKSEQtNGdyY3FIV2Vyb0xVZFZSajJmbzdSTVZlQnFGb3c?oc=5",
+  "medio": "Los Noticieristas",
+  "publicada": "2026-12-27T18:04:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Línea Mujer Segura acumula poco más de 8 mil llamadas en Sinaloa durante 2026; Culiacán concentra la mayoría Los Noticieristas",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "f30699ff7abc4bb7"
+ },
+ {
+  "titulo": "Asesinan a balazos a trabajador de autobaño en Mazatlán; era menor de edad",
+  "liga": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLWJDTjJURm5LUmw1Nk85T3RMeThZY0EyMEk4QUxpRWIwNHdRNGQybFg4cXpmWjNnV1NNamJDbzBmLWVqLXgyQXhCY0Rrbm5acm95bUNINkhyQkVXVjdEQzcyMVRFb1U4OXNEU2lqUWNBckhCQVBGQzcxVno5NTFNYTlGRzlLdXhNX3ZiM1FDVmh5QlBYLURqY0RGeC1PZndOaWpFWVNPYzdNRWpHX2lpVWQ5NHJqZFA0cWtUNTJ3UTUxR0FSLW5KNGt4M0s0S2FEQ2c?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T18:02:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Asesinan a balazos a trabajador de autobaño en Mazatlán; era menor de edad Debate",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "4c9f5ad8c38d0c4a"
+ },
+ {
+  "titulo": "Banda LM y La Leña animaran la fiesta de Año Nuevo 2027 en El Fuerte",
+  "liga": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWHJxRVJ0ZTRmUUpacmw2c3JzMmJkQnBTeHQtV2ZWSy1nNFBweEU1dVpZbUVJdzhNRDI4eXhMQi0tLXJxRmpkWVd4czZyemwzNjZoNi1hQ29fQk5FWkR1NkVfWmRhOE9wVGh5OGlNX1VEZ0NBSzhDMXRRWFNiazZiS0R0eHhjQmEwekQ5T2oxT3Z5TnVwNzZESURqbjVucjdrRVVyU3pLU0pOM3ByOE9CcWprUTh5YVFvQXg1Skdn0gHDAUFVX3lxTE1BTU16MS03dHBDZUVKWmJHak0yaGhxUU9NTUNXVC1idHpJNnBLUjRWOGdscW1rRDM3RllubDI5TnVzT1l5bzE2Z3g0VmZWMGNYWnNzMkJ5V2VxM19zRDBaaExDUXFpYVZyNnBMZzM1RHJOczA5allza2xjUHo1am5wRzc5T0tiVTMtd0FERzY5Y2tZeVVvQXhxVnpyM2tPeTJaQXpzeEFjWGRQVGpINnJmOXhwN2ZwY1JnLTE0Q3lINzhjRQ?oc=5",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-27T18:01:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Banda LM y La Leña animaran la fiesta de Año Nuevo 2027 en El Fuerte Luz Noticias",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "cf2f17a3ade9fba0"
+ },
+ {
+  "titulo": "El curioso ritual para atraer un automóvil en Año Nuevo",
+  "liga": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONk55dWdoRE10UVBDd2tUcDJPUUhKeGRoR3UzazgtV3RnZDNablFJRHJsbm1fcjRqdlk4Zm5kSmQzMlhJMHg1N29acEZHQ3ZuVlNmNm85MHg2WlJHQmhFVkwzY1BPVHZHaURxTThhQXBWNzFqcHJmMm1iUWhJVk12Ym5LWS1mUEduS29oNUtjdTQyZ3F4bFZ2UXZFWmxNMUROSGdKSHc4X29KOHhWWjJGTDhYb1dNM1dPZkE?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T18:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "El curioso ritual para atraer un automóvil en Año Nuevo debate.com.mx",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "2191a52d813575bc"
+ },
+ {
+  "titulo": "Los fortenses recibirán el 2027 con música de Banda LM de Los Mochis y La Leña",
+  "liga": "https://lineadirectaportal.com/sinaloa/los-fortenses-recibiran-el-2027-con-musica-de-banda-lm-de-los-mochis-y-la-lena-2026-12-27__1755866",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-27T17:57:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "El 31 de diciembre, en la Plaza de Armas, a partir de las 11 de la noche, dará inicio el baile que organiza el gobierno municipal para despedir el 2026 y recibir el 2027",
+  "temas": [
+   "Gobierno municipal",
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "20fbfa428722c1e4"
+ },
+ {
+  "titulo": "Sinaloa cerrará 2026 con calor de 40 grados y posibles heladas en zonas serranas",
+  "liga": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPODJuX0JRMGJ2Q0tXQmVQVDVRZUEwbUk0YnNTV1dsaGhXMTdYaTNqSjI1RnRYOFlpVEM2OWk4YkRpUGtQSTVyZGI4ako3d0dIMkhKZjBseE9HdTNnQTBxVlJDTHYxTV85dC10Q05DUXk0NzZhV0tfemtmbnk3LXVLTXNlbHhxWlNYT3N6MVU3MmJFZnBxeGZWTXUwb1U2U2djaFBNOHd3dXQzSkFrVlV0dzJaRXk3b0lnNndBLVhxSFFtVFR4cVo5Z3BiOFRzalhVVG9PM0gyaThudw?oc=5",
+  "medio": "Debate",
+  "publicada": "2026-12-27T17:57:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Sinaloa cerrará 2026 con calor de 40 grados y posibles heladas en zonas serranas Debate",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "6dccc364cf2f5d2c"
+ },
+ {
+  "titulo": "Tianguis navideño de la colonia Benito Juárez permanecerá hasta el 31 de diciembre en Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSFRGX3VKRnhTUGZZRXFUaEdHZng5Mzh1ZWQtekItNDV5S3E2b0l1N3dCSTB3cTFKQm1BN1p0OVg2WEV2d3F3Y1BCSktwOFhNSFV1ZU1nTDRYcEZXcnRmcGgxVzlkeURFM3JQYVVPMW9FRnd3Z3dIOVA0NExsbHlwUDFEMTkwektrcW5EZ1FoTkZoakVXN3Y5N2ZHa2F5b0FTYzlnREoyT3NwSnNNOEpnZUlZY1VvU08zQ09IaEs5N1ZhTFdrbUZYVWxCLU9kZGNGQ1VvRVZ0QWo0YmhCQlAxWk1LRkIxVnZxV1I4bA?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T17:54:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Tianguis navideño de la colonia Benito Juárez permanecerá hasta el 31 de diciembre en Mazatlán Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a400b25b35d70043"
+ },
+ {
+  "titulo": "Desarrollan método para reconocer señales de malestar en gatos",
+  "liga": "https://sinaloa.quadratin.com.mx/desarrollan-metodo-para-reconocer-senales-de-malestar-en-gatos/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-27T17:54:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Determinadas posturas corporales pueden ayudar a identificar incomodidad y posibles necesidades de atención veterinaria.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "2914ae16d1c2f0be"
+ },
+ {
+  "titulo": "Plantea PAS protocolos policiales para intervenir ante crisis psicológicas en Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTGczdVRsdEp3cUdENzFDeGIzbjNUY1VlOTJDRjBFX0RNaUVEcmlUWHJtN2lSUGhjMEYzZllzUjdHMWpJbGxjN3N0RHhiQmZHSDBsME5udnlncXFrdDFzZnlrbU84NTZveHY2UmJGdVpQMVhpT2FaYndrcDVGR0xxU0hybFA1WjhLUkMwQ25TZk1fX0xlbTAyajVpYnkwQVJ3YkswbExpdzRmNzg4a25Xb0c3QWM4bWREQnZyTFlVUDV6SWlqR21jbVYtaXhEV0hHZXlKd3M2QVhqeXFR?oc=5",
+  "medio": "Línea Directa Portal",
+  "publicada": "2026-12-27T17:44:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Plantea PAS protocolos policiales para intervenir ante crisis psicológicas en Sinaloa Línea Directa Portal",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "ae12e72c554d08e0"
+ },
+ {
+  "titulo": "Frena tribunal obras del muro fronterizo en tierras tribales de Arizona",
+  "liga": "https://sinaloa.quadratin.com.mx/frena-tribunal-obras-del-muro-fronterizo-en-tierras-tribales-de-arizona/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-27T17:36:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "La doble barrera provocaría daños irreversibles en tierras sagradas y destruiría cientos de cactus saguaros protegidos.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "108003091ca5e027"
+ },
+ {
+  "titulo": "Propone senado registro obligatorio de ganado en México",
+  "liga": "https://sinaloa.quadratin.com.mx/propone-senado-registro-obligatorio-de-ganado-en-mexico/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-27T17:36:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "La iniciativa busca establecer la identificación individual obligatoria de animales y fortalecer la trazabilidad sanitaria del hato ganadero nacional.",
+  "temas": [
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "2ed9b07170203541"
+ },
+ {
+  "titulo": "Fiscalía de Sinaloa activa Alerta Amber por Jesús Adalberto López Arroyo, adolescente desaparecido en Mazatlán",
+  "liga": "https://www.sinaloahoy.com.mx/portal/alerta-amber-jesus-adalberto-mazatlan/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-27T17:31:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Fiscalía de Sinaloa activa Alerta Amber por Jesús Adalberto López Arroyo, adolescente desaparecido en Mazatlán Jesús Adalberto López Arroyo, de 16 años, fue visto por última vez el 25 de diciembre en El Barrón, Mazatlán. La Fiscalía activó una Alerta Amber. Sinaloahoy - Noticias ",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "fb6a8ec996c364a5"
+ },
+ {
+  "titulo": "Diputados de Morena en Sinaloa condenan bloqueo económico a Cuba",
+  "liga": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWNCZmVnRnYyOVBSNGlId2k3WGhRS3ptWlgxZ2s5NVVMcm9aLURiSHdpejFiUHk0MDhNY0l0V0RxNlAzNGowbmcycWVDZ3NYVENFVEtrYnNLTkplTUQxRlRVOFEwVWk1bDFNdjQtUlN2RDQ4WlU4RmotNzVKWUZEWmZmTlg2d1kyUEpOYW5vNlRreEFUcFZJbGw1azUtSlM4SExnZ3pYRm5EX0QwNkdrQ2FCR1B5WG9ncFdFdEtaTkxDQ3ow?oc=5",
+  "medio": "Debate",
+  "publicada": "2026-12-27T17:30:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Diputados de Morena en Sinaloa condenan bloqueo económico a Cuba Debate",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "ea846307f036b99b"
+ },
+ {
+  "titulo": "Bomberos de Mazatlán alista más cursos y equipo para 2027",
+  "liga": "https://punto.mx/2026/12/27/bomberos-de-mazatlan-alista-mas-cursos-y-equipo-para-2027/",
+  "medio": "Punto MX",
+  "publicada": "2026-12-27T17:27:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Bomberos de Mazatlán prepara su plan para 2027 con cursos de actualización y mejoras en equipamiento para atender emergencias La entrada Bomberos de Mazatlán alista más cursos y equipo para 2027 se publicó primero en Punto MX .",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "3892a570cf631e32"
+ },
+ {
+  "titulo": "Santos inocentes: obispo de Mazatlán recuerda el origen bíblico de esta celebración",
+  "liga": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUlhRYllpUmlDNmZFbnNjMUZmeUR0VVpuMldITnNnamtfZXF3aUxKVFN2WnFYbEZWMXdVUjhmVWs5aTlFTG5wcjdqa2h1Zm5mSmcwekx2TnZFWGdUakRJOVhoQklGTTB1TDRhSWFMLWY2U0EyNmdnZ3hqdHk5WXc1WnlsWTBQdUV6MEpzUmpOVGc0SmZOM2lkQ1gwN0x4RS15U3NuVnRqWUFJZzk2XzhWNEZqaW1qbEozdkhPS19McmhweEVjbVg0X3diRVdTc21UUG1vV2VRYlBJa1lT?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T17:23:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Santos inocentes: obispo de Mazatlán recuerda el origen bíblico de esta celebración Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "71978f51b11dcb8f"
+ },
+ {
+  "titulo": "Familiares identifican a Luis Fernando tras hallazgo sin vida en Villa Bonita, Culiacán",
+  "liga": "https://www.sinaloahoy.com.mx/portal/luis-fernando-hallazgo-villa-bonita-culiacan/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-27T17:23:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Familiares identifican a Luis Fernando tras hallazgo sin vida en Villa Bonita, Culiacán Familiares identificaron a Luis Fernando, de 20 años, localizado sin vida el 24 de diciembre en Villa Bonita, Culiacán. Estaba desaparecido desde el día 22. Sinaloahoy - Noticias de Sinaloa y ",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "4585288642e596cf"
+ },
+ {
+  "titulo": "Sinaloa cierra 2026 con 19 planteles del Bachillerato Nacional Margarita Maza y una inversión histórica de 340 mdp",
+  "liga": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQjJrTVZnZUdMdlR3bzdHc09aVVZvVl9CbVJDemJHMjNSYkIyR2llUUxhZGVVYlcyUU9GWmZHTDB6ZmVBN1hYUXhsR0tYM283VUQ5bDRLczU5WTZNVXowWkJHMnFWUEMzVi1kaFc1RVEtbHFKbDBSdUdtQTNJZzNMdUtVbzAxeTZpQzUzWUxEaWtxX2hNSnQ0ZzdGZjVCek5pRHExdVZ6UkRYS3pEUmxlR05LTlo0MlM5U2VRdnBNeGNxYnhkZ1A4aXdQTVl5cTJoNm96Wg?oc=5",
+  "medio": "Gobierno del Estado de Sinaloa",
+  "publicada": "2026-12-27T17:22:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Sinaloa cierra 2026 con 19 planteles del Bachillerato Nacional Margarita Maza y una inversión histórica de 340 mdp Gobierno del Estado de Sinaloa",
+  "temas": [
+   "Gobierno del estado",
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "92c8c5f44c03b917"
+ },
+ {
+  "titulo": "Con Nuestro Tianguis, Gobierno de Sinaloa fortalece la actividad comercial de 4 mil 100 pequeños comerciantes",
+  "liga": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ2xYTFNuSWlId2JWdU5KM0Y5Z2l1THc3OFRzalByTWlOb3loYUdYV3RnT0ZqeVZzS2dPSGpqN3Z3SUNyVGNVaTN6eXBpU2M1cEVPeWtTQVd0QmJGckt1UldYOGw1eXFON0N2eEYtcjhLTmlDT3o2dU5OVVl4OUpZaHFTUGxWRlJXVjNma09ITDhRbVNHUXV3OWxhMzJHNnRGeVlLTnZ6OGNUdmItd0hTTEI1M25XNTYzdUdWSWZFa1pBRWtzVExwdUZLUnE?oc=5",
+  "medio": "Gobierno del Estado de Sinaloa",
+  "publicada": "2026-12-27T17:21:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Con Nuestro Tianguis, Gobierno de Sinaloa fortalece la actividad comercial de 4 mil 100 pequeños comerciantes Gobierno del Estado de Sinaloa",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": true,
+  "id": "f25d40d3d45e43f9"
+ },
+ {
+  "titulo": "Año nuevo, nuevas historias: todo lo que llega a Disney+ durante enero de 2027",
+  "liga": "https://lineadirectaportal.com/entretenimiento/ano-nuevo-nuevas-historias-todo-lo-que-llega-a-disney-durante-enero-de-2027-2026-12-27__1755862",
+  "medio": "Línea Directa",
+  "publicada": "2026-12-27T17:17:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "El catálogo de Disney+ inicia 2027 con nuevas temporadas, producciones originales y regresos esperados.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "6d907ad3ccb088d6"
+ },
+ {
+  "titulo": "PRI, PAN y PAS aceleran reparto de alcaldías y diputaciones",
+  "liga": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR2k1WlhONFV4UDNEWVdVZFFZdkYtT0xselpUQlJWcXQtZE9uV0NnRVV3UG9CaVNnTm16WEZPOWxYTVR4aGgtVGJ6UlNMcG1uTE90eVhWdFlTOVZuN2hoQ2hPQ1NydGR5UzRTbU1QcVJOVmtUTEI3aGFZZVI0MmhjbmFCYzBUQUZhNTFhUnFjcHlQM3I3cGlIYjkwV01ORmZ5eXZicnU0YkctU01TVXlIdlBjaFh3eFdwNDBWRA?oc=5",
+  "medio": "Debate",
+  "publicada": "2026-12-27T17:17:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "PRI, PAN y PAS aceleran reparto de alcaldías y diputaciones Debate",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "95c4b5872189be37"
+ },
+ {
+  "titulo": "Jornada violenta en Sinaloa: atacan con explosivos restaurante en Mazatlán y balean casa con familia dentro en",
+  "liga": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdTBoX3lrX2x5QWpiTHhmNW45NV93V0RrcmstUVFvc1FsM25GbnBuYkx5dlIwQ0REUjlheWlHbE1vd2xXM0dBZ0Y4U3Y2Z0QwQ3FMU3BSQkprMHgtZzdUVFhFVVI4YmEyMlhrQ0dsMWkwdnpQdHlQdVkwX1ZyNlpnM0IxT3JjU0ExS18wbUlXN2JLY01aVlhpTkdiYmnSAZwBQVVfeXFMTjZLa0JFNVZFWVZVS2JUZmJPbk5IZVlfczctcWtDTERWUkk4ZUZGaVFLdGxSZGZkcTdSMHE4anQwbUhYQ3hqMGRYQlpVOFRDYnlzQ0lKMWZWaGZFSEt2NjhveVZhYjBZNTBZYVA2c1pyS0h1TDNsdUd0RlhGUzlTTUFzMk9CN2F3c3hMa0N4OXJlNzI0ZHRBZktBY2tR?oc=5",
+  "medio": "Milenio",
+  "publicada": "2026-12-27T17:16:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Jornada violenta en Sinaloa: atacan con explosivos restaurante en Mazatlán y balean casa con familia dentro en Milenio",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "f31b1a6a3cc50462"
+ },
+ {
+  "titulo": "Diputados de Sinaloa respaldan a Cuba y condenan intervención militar y bloqueo económico",
+  "liga": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY3FzcHBYa1poWHFKdFdNRHk2TXF0WXdWdi03dEV2U0hmeGpKTXdVRzNXVDJzbDBzeFRJb0FPSFc3eVhOeElzYWRiRkxyZFRvVEJMVVc0R3kxRmZNOHJZdTVFRGtqNVZQc1ptYWlLRUdQenYwOW9rbG9zT0RNMV9hZW5zYUxURFp5UEdPOG5NckdEcmZhZEJTUGhOWksyckt6LXRtNl95STBwdzhJeUQwb3VOUGVwZWZ5YnYzTGpncU1fSm1xelY2MDNNdkpINV9NbjQ0YmdxbGQ2RV9YeWJ6VmxB?oc=5",
+  "medio": "Línea Directa Portal",
+  "publicada": "2026-12-27T17:13:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Diputados de Sinaloa respaldan a Cuba y condenan intervención militar y bloqueo económico Línea Directa Portal",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "00235e54df61b60c"
+ },
+ {
+  "titulo": "Fosas clandestinas exhiben el vacío del Estado en la búsqueda de desaparecidos",
+  "liga": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVpaWmF4SzBIb1lJZE5iY1BhQnZMWFdmeV9uWUF1ZWhwYWRBaG5xQmpvSG9pLUFnVUdVUnNDWjlGVkNCbFVyVm9jNTg0OXVLeFhEZ1dRbDdSWTcxSGFOZDU0a01ibmdxdGhTbFFmZHo5SnRZM2hEWVJmdXFuTW1ZYTFBYmlJa3dWamhmOVZCZG9jcWdmbTVVX0IwdkZUSEx3REx3WHZ2VXRNSDZ2X1NhVTQ4ZmFhQ3V0UUNLSHNyYzEtSHR2MmtPWTRn?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T17:13:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Fosas clandestinas exhiben el vacío del Estado en la búsqueda de desaparecidos Debate",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "b226d3dc2ad48533"
+ },
+ {
+  "titulo": "¡A planear escapadas! Estos son los 8 días festivos de 2027",
+  "liga": "https://punto.mx/2026/12/27/a-planear-escapadas-estos-son-los-8-dias-festivos-de-2027/",
+  "medio": "Punto MX",
+  "publicada": "2026-12-27T17:13:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "México tendrá 8 días de descanso obligatorio en 2027, con cuatro puentes y jornada electoral. Conoce fechas y cuánto deben pagarte si laboras La entrada ¡A planear escapadas! Estos son los 8 días festivos de 2027 se publicó primero en Punto MX .",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": true,
+  "id": "791131855b8d18a4"
+ },
+ {
+  "titulo": "LMP: Alberto Barriga vuelve a Algodoneros tras recibir autorización de los Diamondbacks de Arizona",
+  "liga": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRGZkNnlJT3JqNmZ2RlFad0tFOTNSQ3p5ejJVSlBhcV9QNE5BRjR5UmdjeGVSUWpEYjFUOUFqYmVNci1kNFk3OEtPY256VzkwZkFXTVpNTGw5bjhqdDFneEdIWjUyZjYzQm5JaU16cEpXWFBEVUVKeVR5QlhWWDdaajBxUlFrWi13bDdWa2tRSXJudDJ6TktjTHhTSjIwYzh2OGR4VTduN05kd1pKeXBvUTRqWmtnODViWUZMeVZVTjRyZDk4RWhpZ3NfdXBfMkU1SnlfZlZmczdncWh4YkIzQXdmbUwwUQ?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T17:06:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "LMP: Alberto Barriga vuelve a Algodoneros tras recibir autorización de los Diamondbacks de Arizona Debate",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "05e1633458e0079f"
+ },
+ {
+  "titulo": "Violento fin de semana en Sinaloa: atacan con explosivos restaurante en Mazatlán y balean viviendas en Culiacán",
+  "liga": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWWpESHhkWHRpRXVFa0FIbXQ5TnEzeUxoalFVUkVjZ2pnWlc5UGFEU3lHR0tKU0oxd0ZIUmpnWEJSN3M1d3lhN1NoS3BXY29EdWh4Y3dSUlBnWm00N1l2dkJDTldNQTRmckFEX3VXV2NGTm5wZXFMZWVBeE95eURvaDR4bVc2U3NkeHRaRXdldlZpcUQ1MG5yWXZFa3Fqc3Q1ZmhqTU5xZ25yZ29HcUFGRDJfY1U3cEpkakhXalNrenhhbjVmbk01MHJKblZqREk?oc=5",
+  "medio": "CMX Noticias",
+  "publicada": "2026-12-27T17:05:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Violento fin de semana en Sinaloa: atacan con explosivos restaurante en Mazatlán y balean viviendas en Culiacán CMX Noticias",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "cec17917e17175b1"
+ },
+ {
+  "titulo": "Realizan más de 12 mil esterilizaciones de perros y gatos en Mazatlán, Sinaloa; 108 encuentran un hogar",
+  "liga": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZkNwMVRXWmNESkM3QmdLSGZsdktQZ0MtY19QY291MDBRcEFhaFN0SHVSTTV6RnlzUFJvdXB0bHJwbkl1c1dKSXZjYVZRck9iM1FRemhoRVdLaW1hUW00MnhwZ01sRXpERGZMZFRsRlloRUgyakptTm5YVk1BaUFzRVN3bmxGMHFkdDhWZ3VPaERhUUtNZElvNGUxZTRPY0hZRE0yQjVnS0t4cXlGcGxrT0E3VXROWjNTdm95UlNCZnl2RnY1UElBTlRYM1hQVGF2Q1dnTlFCdU4?oc=5",
+  "medio": "Los Noticieristas",
+  "publicada": "2026-12-27T17:04:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Realizan más de 12 mil esterilizaciones de perros y gatos en Mazatlán, Sinaloa; 108 encuentran un hogar Los Noticieristas",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a3b05c874ba9685d"
+ },
+ {
+  "titulo": "Identifican a joven hallado desmembrado en una hielera en Culiacán",
+  "liga": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdFBTd0ZZR0EwZkt2anZZelR4TVQ2ZmwtdzMwZWhxUU1uVmROWlQ4dFhhNEs1cVctRU10Nl9tTExIeGRhc0tDeFJnZWJUREJ1MC1wQjdXZXFVZTZDdF9LS0N6UmFVZDZvaC1TdHN0WFlsR2FWNEk5WWlaVEQtaUE4X2tqR2Y3cjMzUm9mY3ZaNUJxcFJvRngwY0dJaTdnVWMxOGZpdmxoaGZkYnRkWjdUQkNkREZUZ05rMUxaQ1JCRUltUE5UYnRTVA?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T17:02:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Identifican a joven hallado desmembrado en una hielera en Culiacán Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "02b4375fe5778e76"
+ },
+ {
+  "titulo": "Fuga de agua potable afecta desde hace dos años a comerciantes del tianguis de la colonia Benito Juárez, en Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxON3J4d0JqX21WUWRlY3k5b1F3UEhFTEJ0b3FDUFFPbjBiSmtPN0xRQTdpdno3cXFXeEtoaXZjSDQtUHlCQnpHbXBobHoyUll0Z3VNWnZDTmNpU3h6OS1GRkFTeWtBNThFX0ljQ0M0OWRMVFlJUnRDZE1CUEpxblczX2R4bTJlOGFhWmEwLVVFRFJEa3d5ejFIMG0yRks3NUU1LXBwdE5WQi1mT2ktaGV0Y3d6VG9nVVhSSWdoTEg2LVJ3WUxFWEh6MkdkOER1Y0VNZjYzRWhqWUlwWGR5bTJSeUtSaTlDZW4wM3M1M0pYc05WaVRIa2Iwb0JHajhzQlhkYmFHUDAycm0?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T17:00:28-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Fuga de agua potable afecta desde hace dos años a comerciantes del tianguis de la colonia Benito Juárez, en Mazatlán Debate",
+  "temas": [
+   "Agua"
+  ],
+  "local": true,
+  "id": "483d9e6b274cbb27"
+ },
+ {
+  "titulo": "Repuntan ventas de pescado por temporada navideña en Guamúchil",
+  "liga": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV09XdUhUZEdoZjcwR3JqV0RtLU5vNnRjUHVoakFwOC11V2hDRVAza2FCMXN1ZGRnSUN4Z1VPaWluUFBlOWtLVEdzaXBYdk0zN3NzZGhrQm1RcTJVSjN2aDlvQVZvd2RfcXZmb1ZWbFByZU5hQ2Ryd2FDby1tdEE2UWI3Mzgwam9vbk9SQ2Q5Y0J2S2JybjhiN1A4WndsOXAxQkMtdUhyazRyZWNDazVqUUcxMDNqWEx4SjUzd1liZUJSX1k?oc=5",
+  "medio": "Debate",
+  "publicada": "2026-12-27T17:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Repuntan ventas de pescado por temporada navideña en Guamúchil Debate",
+  "temas": [
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "f1cab64199b675f9"
+ },
+ {
+  "titulo": "Identifican al joven localizado asesinado en Villa Bonita, en Culiacán",
+  "liga": "https://reflectores.mx/identifican-al-joven-localizado-asesinado-en-villa-bonita-en-culiacan/",
+  "medio": "Reflectores",
+  "publicada": "2026-12-27T16:59:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "El joven que fue localizado asesinado en el interior de una jaba de plástico, junto a una vivienda del fraccionamiento Villa Bonita, al sur de Culiacán, fue identificado por sus familiares The post Identifican al joven localizado asesinado en Villa Bonita, en Culiacán appeared fi",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "c8af343301816228"
+ },
+ {
+  "titulo": "Denuncian presuntos ingresos ilegales de guardias nacionales a viviendas en la colonia Rosario Uzárraga",
+  "liga": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVnNndkFYWEFDVDFhS3ZJWHFUWDk1S0x4QmFCTTh1YlBaRXVmcjRfOXNpa1ZrSW80dzVjZkc5ejFET09YaWRUSFBrMGs4dFVMTUlHbWdZY1hrUlkyOWpDQWk5UjRVaV9HN3Z0aVFTY3U5ZnpmYm56R1d2VEFYckQ1c3RhRG12aEFTRHlFX2RSQnNPSHY3T2ltbWxjSTRzWEhYc2N4cGVvQ1VKVHp4X2pTQlhBa3MxZHJQSnBRSUlVR3FRd1JfbzFMZzZpd3U1eGdzVUZ0dm1iVFNfRVRuLXVHeGJLYnVIZlZQeFQwTzlQMFVzU0tMcUgwbA?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T16:59:38-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Denuncian presuntos ingresos ilegales de guardias nacionales a viviendas en la colonia Rosario Uzárraga Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "3adf42623fb256ba"
+ },
+ {
+  "titulo": "Identifican a hombre encontrado asesinado en una jaba en Villa Bonita el pasado jueves 24 de diciembre",
+  "liga": "https://cafenegroportal.com/identifican-a-hombre-encontrado-asesinado-en-una-jaba-en-villa-bonita-el-pasado-jueves-24-de-diciembre/",
+  "medio": "Café Negro",
+  "publicada": "2026-12-27T16:57:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Culiacán, Sinaloa.- Familiares identificaron al joven que fue localizado asesinado en el interior de una jaba de plástico la mañana del pasado jueves en el fraccionamiento Villa Bonita. Se trata de Luis Fernando de 20 años de edad quien tenía su domicilio en el fraccionamiento In",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "3b8ac8245d72d8de"
+ },
+ {
+  "titulo": "Sinaloa tendrá 19 planteles del Bachillerato Nacional Margarita Maza; los trabajos iniciaron en 2026",
+  "liga": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMWttdnJvSHNlanZYZ2t4RTRCbEN2amhXQVlnQm83WTZXeFVBZnNFSUVQUzdiNDRyb2dBY09JSm9xTUlfNHNiLW5zcWdZWmpRdi1rYU94dFRMb211cHNEaW1MbjJmRjRFZUJGTW5nUTA0cGNIVUp4UGVKRnpYajAxbmN0anJwMWRiZHBWZnJBVnFBWG56N3NvcHRmOGt5WUpnZWNWaGZKZUZXYmVHdWxVVkxpTVRIZWEyeVhGNVZjMk9jc1hmbG9MUEVabkg0UWRDWVZ2d0hFZGF5YzNKMVdjb3F2eXFwX2duaXdUZHdkaw?oc=5",
+  "medio": "Línea Directa Portal",
+  "publicada": "2026-12-27T16:57:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Sinaloa tendrá 19 planteles del Bachillerato Nacional Margarita Maza; los trabajos iniciaron en 2026 Línea Directa Portal",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "900795973e0fc14e"
+ },
+ {
+  "titulo": "Pymes de Sinaloa enfrentan retos por alzas e inseguridad",
+  "liga": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpxbHE4aUh6N0draUt3cjJwUm1VY0cyQ2pGQnM3MEg2Vk52SGlPYjhpenhjUXVxQlZacktrTXZNUmRMMmp3T1g5VmFmX2VkSG9CUUptSzZVakQtOWMxSzdkVkc3ZXBWMDFrVlBnTTZIMExqSllZdzV5cjNRREE3UWN1V2FPYnhTZ0NYQ0FR0gGWAUFVX3lxTE12WmNjZlI2dnk5dW5xR2JKSmlINzRDZXFqTmZSUXdDRENMbVM3Y25BYXR5ZVVKVWpERDlDRk92MUVUS1ZKNnZxbExuX2dROHA0T3Y5LUQxNGVHcFpzWHFBdlhZUTE5X3FBSlhidWY3TERtUGw0elAwM0lXM1lKRVlVaWt2UFljeEU2ZnU1bGgwVE5VanNzQQ?oc=5",
+  "medio": "Punto MX",
+  "publicada": "2026-12-27T16:57:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Pymes de Sinaloa enfrentan retos por alzas e inseguridad Punto MX",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "7a012ed38a014883"
+ },
+ {
+  "titulo": "Identifican cuerpo de joven encontrado sin vida en una jaba en Villa Bonita, Culiacán",
+  "liga": "https://www.luznoticias.mx/2026-12-27/policiaca/identifican-cuerpo-de-joven-encontrado-sin-vida-en-una-jaba-en-villa-bonita-culiacan/320990",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-27T16:51:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "4bb28ce8a6827804"
+ },
+ {
+  "titulo": "Recuperan una camioneta y dos motocicletas robados en tres hechos distintos en Culiacán",
+  "liga": "https://riodoce.mx/2026/12/27/recuperan-una-camioneta-y-dos-motocicletas-robados-en-tres-hechos-distintos-en-culiacan/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-27T16:50:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a0ac1128020c046f"
+ },
+ {
+  "titulo": "Recuperan tres vehículos robados en Culiacán",
+  "liga": "https://revistaespejo.com/2026/12/27/recuperan-tres-vehiculos-robados-en-culiacan/",
+  "medio": "Revista Espejo",
+  "publicada": "2026-12-27T16:32:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Las autoridades recuperaron una camioneta en Portalegre y dos motocicletas en Urbivillas del Cedro y Villa Bonita.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a7f767f06f204402"
+ },
+ {
+  "titulo": "Abrirán 19 bachilleratos gratuitos para jóvenes en 13 municipios de Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa2xUdGotTGpwSjJpelE4RWVTQTFyZGpjd0VZSi1qaHNMMW5vd0hRd1JlTi0zOEtOYXRsNjlzT1BBZzYwb1hxcFJMdm1LbURaZW4wZWU1NXNfR0pRdmJXS1A4WVhCc3FUVlF5dFFZR1ZNc0RrMXdETEI2M1FUWVFKWTJqV2xjNTlpaVBpOVUyN2lSSkVBTER6QjdWZXd0ZXYtbUlLX2FneWpYaXBkNTlWaF9WUDItTTJ0Q2ZzOGxnMFRxcWJDSVV3cjQ2U25ncW9fYmE4?oc=5",
+  "medio": "Debate",
+  "publicada": "2026-12-27T16:30:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Abrirán 19 bachilleratos gratuitos para jóvenes en 13 municipios de Sinaloa Debate",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "d73d568b79398a1b"
+ },
+ {
+  "titulo": "Promueven derechos de la niñez y buscan erradicar el trabajo infantil en Salvador Alvarado",
+  "liga": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcTFNRG14bFluZzJpdlpaU3R0LWY5ZnJlaXBQdC1TSkQ4enp6TzFVekt4cTIzTko1dmZRLXlobUU3ckFjQno5ZFBIc3J1SkRRMmJqT0JwWi1idEVhU0ZsV19jMVlhNVVWRzJlVW1rd2pPUkM2SGpaa0RrQ1dMRVozZk9FMXQ4WFRjcFlqSGFSVVBFSFp3UGdud3lhWEsyRTlWOG1uVmRmQXJneXRmNG9PTFY2c1BYX19IcTZFYzBkNUVzWlR3R0ZXR3YyYzNiY1VWaHdJYmtMMEtBVk9Oc1Z2RExsdGtTckZS?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T16:30:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Promueven derechos de la niñez y buscan erradicar el trabajo infantil en Salvador Alvarado Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "710346e4d181b251"
+ },
+ {
+  "titulo": "Persisten puntos de venta de pirotecnia en colonias Centro y Benito Juárez de Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT1BTODRTWlRUaU5nbHNCSDlpaXZMM0s4TzhfUTdCbTIzTVg5VTVUaG54VnNpWWJkNS1NcVBqZHVHZjAzYXprLUt5T3VHaWxZc1RrVlB1ZlFXczVoVkd0ME40Ykd4Q2JlcVpEYUxyWFhpYk9vdDhBZjhyb1ZKd0YwcmtQUWJMUDhMZnhLTGN0c2tXSG5IcWxjdVRWd2ZWVXR3QURycUNnQXdPcUhJQldzLTluSWI0dmVfU2o3RDVQUFdpRXJUbVQ2N3JiYmJnTW8xdFA0WG1Mbk9uWi1Oa1pUSXNB?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T16:27:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Persisten puntos de venta de pirotecnia en colonias Centro y Benito Juárez de Mazatlán Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "85743a5e0dcf74c3"
+ },
+ {
+  "titulo": "Bomberos sofocan incendio de maleza en el sector Valle del Rey en Los Mochis",
+  "liga": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQWwzX2RkS0t6NUF6QW5MTVZnbmhUUl9ZR051ZHF1aHU2YXFwa3BHT204dkc5VGJIWFZxVUo4WEp5MlZGcEVfVmg4dEtabVZvNnBfUlNYR2R4U0JBcU81SXNsNWp1WGI0cVRBUkFyUU9NZWM1aVFJWWlKc0RNbmtqVnFmeUlERExIcUROQkUwZWNXMDdvbkRVNGJzMWVJT1V0dXNaaXZRWWQxaDRva0F1MVItYVl6RHdZdEZTTGE0RkMwRk4wMEQtaWFpMloyMjFrcDR2MzVB?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T16:26:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Bomberos sofocan incendio de maleza en el sector Valle del Rey en Los Mochis Debate",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "5be44eeb1d4c9f4f"
+ },
+ {
+  "titulo": "Diputada Angélica Díaz: IMSS-Bienestar debe garantizar servicios médicos de calidad en Sinaloa",
+  "liga": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORDljZktpZmdadFFraE1IZTAxY21NOUhYMGRzaVlZNUlJUWNfQ3lYSEplSTF0aTBldFhjanYza2VpNlRyZGpLZXUyNzFVMmRIdnctZW00d1RrcFZURGJkX2xPREFlb3RfV1ljcWRXcFBIOWV3NlNxSTMzSFRGc20tYV9JclNicWVDb0dvanFWS2VYZG1JSDByZHJla3NxY1M1YjNkRkJhQ1VIeHBfMEw4OGNGYmZVOE1UVVFEVjJyQzU2VldwdF84OTktUVNNM0N6YW5HeU5OOXhYaUR6TEpmQ05vMl9tYmZnc1hN?oc=5",
+  "medio": "Debate",
+  "publicada": "2026-12-27T16:25:11-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Diputada Angélica Díaz: IMSS-Bienestar debe garantizar servicios médicos de calidad en Sinaloa Debate",
+  "temas": [
+   "Política y partidos",
+   "Salud"
+  ],
+  "local": true,
+  "id": "f1aded934a857be3"
+ },
+ {
+  "titulo": "Moviliza a cuerpos de emergencia caída de un hombre al río Usumacinta",
+  "liga": "https://sinaloa.quadratin.com.mx/moviliza-a-cuerpos-de-emergencia-caida-de-un-hombre-al-rio-usumacinta/",
+  "medio": "Quadratín Sinaloa",
+  "publicada": "2026-12-27T16:24:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Cuerpos de emergencia acudieron al lugar para desplegar un operativo de búsqueda y rescate.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "e1e8cfde5621b809"
+ },
+ {
+  "titulo": "Motociclista asesinado a disparos en la colonia Francisco Villa de Mazatlán",
+  "liga": "https://www.luznoticias.mx/2026-12-27/sinaloa/motociclista-asesinado-a-disparos-en-la-colonia-francisco-villa-de-mazatlan/320988",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-27T16:22:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "47efe509f0511de9"
+ },
+ {
+  "titulo": "Asesinan a disparos a motociclista en la colonia Francisco Villa de Mazatlán",
+  "liga": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaFFPdmIwRnUzb3JPVnpvSEg1aEY2WTNwOGJ4Z3B0cGVnZ2hITXZuaFZLRnJ2VHBRSUYyNkZyTTJ2RHRCMVJ5NlhDZ0xtb3JWVEF2WjFjaFU4YWFqLTFsUkE3UzB1bUNvbnZvMTNRQTBPLWlmdEhVR0hhdk9NSHFoY0lzSDdnTjE2Y1BFbE80RFFsTFk5NHJ1N2pXSm1CbTlPZEVieDdUcjQyUTJtTzJ4NmdOV1lBWUVMb3BiYTJteW4yaERWM2lN0gHMAUFVX3lxTE1qYzUzWnlSNzQ5RXNXSGMyTUZrWXRZOW5BWkVLZGxrUlpvODlJR042N0ZWeEhHdHRaUF9nc3o4UHp0eFA0WWJVdHRjUnp2SXlSa0lCRjhJWm1SMV9WX29zV2tHOHNOQ2NaSUhqVXpLQWgzQ3NaRHA0U09nWU5DekpTU2ZIRlp1ZFJhR0xvWDFyMWZGRFVFcTUyLXlvcW1vQjJROTBDMHktbm5McG5vdFE4Q1podnNlcEp3b1VxaEpORXVZT2N0cDJwZm8xNw?oc=5",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-27T16:22:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Asesinan a disparos a motociclista en la colonia Francisco Villa de Mazatlán Luz Noticias",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "f2bf969dd118d3a0"
+ },
+ {
+  "titulo": "Recolectan 1,300 toneladas de basura durante Navidad en Culiacán",
+  "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVV91aWg5V3hOaFdTOV9BZzFMZG5CamJhdzhScTFLTlVVY3JEWll5MHRSR1lDbG9tVmJHekVJNmhBc0xUYTlOdjRGMG5sRlZPQ0ZCbTE5X1FMeEhiM0QwYjRjNkhMZnFJbmhFZ2tQVlZHbWNoRXZYTEFYbms1bHFSM21HcG5KNkVydFg0VWRJekRhVXhiRlV1X1I4Wl9nQQ?oc=5",
+  "medio": "Quadratín Michoacán",
+  "publicada": "2026-12-27T16:18:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Recolectan 1,300 toneladas de basura durante Navidad en Culiacán Quadratín Michoacán",
+  "temas": [
+   "Servicios públicos"
+  ],
+  "local": true,
+  "id": "2142b260f71aae48"
+ },
+ {
+  "titulo": "Jóven de 26 años resulta herido con machete durante riña en una fiesta en Ahome",
+  "liga": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWlfam9vUm5UdkE4NUtRdHFTekFiWXYyZ1l3SEt0LVI3NTlfTjhwQXFlZlVxa2w2Zjk3aVd1bm81elQzQ3QtWHUyT2Q3WU9UX1pOWmxtSmlWaVBJSXpJdkVWRHZ5RjRjTDRCVFlvdkZOS05rbFgzN3JOcFFXVVhqMWNlNlpucG0wUEVLU1BCMTFYa0xTQUlvMjVMajJCVUdZNEZwd3FPZGJrSzJNOXpBdHZGNGR5RXRuOHB1QU5rUzR1a1NVUGc?oc=5",
+  "medio": "Los Noticieristas",
+  "publicada": "2026-12-27T16:15:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Jóven de 26 años resulta herido con machete durante riña en una fiesta en Ahome Los Noticieristas",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "1948b0b192c4329a"
+ },
+ {
+  "titulo": "DIF Culiacán entrega 400 cobijas ante bajas temperaturas; Sanalona e Imala registran las zonas más frías",
+  "liga": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZWVaWGdLZkFXNFU2cUdCMHRXRlVHV1dWWlVjOXp2R2lLYVdCM0NndGxjenAyay1hWUdyc2FiSDF6QldVUWxyOUdKSmd3cVZVMTBBV2c4cUtjcVRybEFNREE5TWRiNGRkM2Fyd0ItZjl5SmMxa1JEYUU3R3pMY2dQY3hTRFdic2VWNnJjaVpIWUVmMlp1ZWRmZXp1VGhteWxlUWdDTlhkOERmUmpNN09QZ3E1dWxVaG5TUUg2NlV5aXN2OTJ3QUZCVWFvdnlna3Z4QlktVWdCYjF3NzFSVjJDZmVRT2FtQU9zbFpRSU9oRUZUMFhySThFbA?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T16:15:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "DIF Culiacán entrega 400 cobijas ante bajas temperaturas; Sanalona e Imala registran las zonas más frías Debate",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "9f4a1259bccff26a"
+ },
+ {
+  "titulo": "Policías estatales localizan dos motocicletas robadas en Urbivillas del Cedro y Villa Bonita, Culiacán",
+  "liga": "https://www.sinaloahoy.com.mx/portal/motocicletas-robadas-culiacan-villa-bonita/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-27T16:08:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Policías estatales localizan dos motocicletas robadas en Urbivillas del Cedro y Villa Bonita, Culiacán Policías estatales ubicaron dos motocicletas con reporte de robo en Urbivillas del Cedro y Villa Bonita, en Culiacán. Sinaloahoy - Noticias de Sinaloa y el mundo Sinaloahoy",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "48294d0ce93f711b"
+ },
+ {
+  "titulo": "Policía Estatal recupera tres vehículos robados en Culiacán y devuelve camioneta a su dueño",
+  "liga": "https://www.sinaloahoy.com.mx/portal/vehiculos-robados-recuperados-culiacan-portalegre/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-27T16:03:13-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Policía Estatal recupera tres vehículos robados en Culiacán y devuelve camioneta a su dueño La Policía Estatal recuperó una camioneta recién reportada y dos motocicletas con reporte de robo en distintos sectores de Culiacán. Sinaloahoy - Noticias de Sinaloa y el mundo Sinaloahoy",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "ae8acce596ee0881"
+ },
+ {
+  "titulo": "Algodoneros de Guasave ficha a Brooks Hall para fortalecer su rotación rumbo a los playoffs de la LMP",
+  "liga": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaFpIVWhudWtQUFVXbXVtY0ZoaGxvZG9nVEM5RHZsRFJIRGN3MDNVYndkcU9MaDRsNmF6SGVPRjNUV0VWR2c2c2REdnJWcnJlSnBCMGo2NDBBQkRDTF85Z3hLVEotRzBTc2JGVTBfaVVXNGtzSHNHLXpWMGwzM2M1UXVCeVAtRmg3YmpQUkhQdTNLOUo2TjQ1MHZmdkpYbnFZUUtvLXR6QWRoNUlvZlNzY1RVUmg0Mk9iV3dhYjAxcHhQUDBQUm9LamZVMjE5bXJySkNGYUZvVUxOai1HMXZuRXZXZ3V3V1A0WjVB?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T16:00:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Algodoneros de Guasave ficha a Brooks Hall para fortalecer su rotación rumbo a los playoffs de la LMP Debate",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "60ab69683e6c49a0"
+ },
+ {
+  "titulo": "Machetean a un joven durante una fiesta en La Florida, Ahome",
+  "liga": "https://noticieroaltavoz.com/machetean-a-un-joven-durante-una-fiesta-en-la-florida-ahome/",
+  "medio": "Noticiero Altavoz",
+  "publicada": "2026-12-27T16:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Ahome, Sin.- Eliel Gerardo, de 26 años de edad, jornalero con domicilio en Ahome Independencia, resultó herido con arma blanca, al parecer un machete, durante una riña en una fiesta en el salón Sarime, en la comunidad de La Florida, la madrugada de este domingo 27 de diciembre. E",
+  "temas": [
+   "Seguridad",
+   "Campo y pesca"
+  ],
+  "local": true,
+  "id": "d0fd2d4d9cf12349"
+ },
+ {
+  "titulo": "Evacuan a 100 personas de plaza comercial por explosión en registro eléctrico",
+  "liga": "https://noticieroaltavoz.com/evacuan-a-100-personas-de-plaza-comercial-por-explosion-en-registro-electrico/",
+  "medio": "Noticiero Altavoz",
+  "publicada": "2026-12-27T15:57:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Los Mochis, Sin.- Una explosión en un registro de cables eléctricos al exterior de una plaza comercial del sector surponiente de esta ciudad obligó a evacuar a unas 100 personas, entre trabajadores y clientes, ayer sábado 26 de diciembre. Personal de Protección Civil de la Secret",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "27dbce0408586de5"
+ },
+ {
+  "titulo": "Una mujer fue atacada a tiros cuando se encontraba en la colonia Urías de Mazatlán",
+  "liga": "https://riodoce.mx/2026/12/27/una-mujer-fue-atacada-tiros-cuando-se-encontraba-en-la-colonia-urias-de-mazatlan/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-27T15:50:37-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "4032284f2bb186e1"
+ },
+ {
+  "titulo": "Recuperan tres vehículos robados en Culiacán tras operativos de la Policía Estatal Preventiva",
+  "liga": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRzNXeHJ6VllHdXdGb2xMdDRfdXA0VG5SNFlhbWpiS05oRDBvMlFQU3JtSlBFZWFxdkJ2dEM4MHliRE81ZmNPMUNBUk4wZnhlWjNuVXE4T3VxcmhnR0NFaXJrX3RjWkVQVVV4YVI4SGhLekFJLXNmRTh6RWkxZ19oeVpQTFRMUmZFUldnRVZLMXV3c0dlOG1uSV9aZ1g1UUpZYXB6Z0VlLUljR1pxalJtMWRyUmZFRW5faWF6djJTRXZaUzhkdzM3dmx1NnRRLXAwaThncUV4enRCTjNEYVJiTGNIclhMLVRSNXozcQ?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T15:43:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Recuperan tres vehículos robados en Culiacán tras operativos de la Policía Estatal Preventiva Debate",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "4f387e51627b802d"
+ },
+ {
+  "titulo": "Dayra Ontiveros salta de las comparsas a la fiesta del Carnaval de Mazatlán 2027 por la corona",
+  "liga": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZE9vX2JzRmN6eXp2UFlpRDlsd2ZCYllGeTgtMHo1MnE3b0dlVERMeFFnZTkzM0h1NmdIdnVBM2FVX0ljS0Y2aml5elpYTUcxazdyZjVNV1ZBNkpJLTRGRmhTWFU0Qm9RUTRwZS05bVNKcGxOUnIxNFJpdGE0U3AtajMzc2JFQWlMMkZPaElMa3ZKekF6dHI0TlBfNXNYaGRmRXFjdUZXTTZNUVBPanVPTEl6UUs5QkdLUkJ2ZmhJbmJiMzZ6bHlWVTdwLTI0QjY3RURsX0VGN0poa2ZQRHlfeGNtUnVXcWtQeTF2Sw?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T15:43:04-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Dayra Ontiveros salta de las comparsas a la fiesta del Carnaval de Mazatlán 2027 por la corona Debate",
+  "temas": [
+   "Cultura y tradiciones"
+  ],
+  "local": true,
+  "id": "694e584c7b32f387"
+ },
+ {
+  "titulo": "Donald Trump dice que Estados Unidos tiene oportunidad de liberar Cuba y acusa fabricación de misiles",
+  "liga": "https://www.sinaloahoy.com.mx/portal/donald-trump-liberar-cuba-estados-unidos/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-27T15:42:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Donald Trump dice que Estados Unidos tiene oportunidad de liberar Cuba y acusa fabricación de misiles Donald Trump habló de liberar Cuba y acusó al gobierno de la isla de fabricar misiles y drones. Miguel Díaz-Canel reiteró su disposición a una relación de respeto con Washington.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "fd9858254f07ddc0"
+ },
+ {
+  "titulo": "Hombre sufre amputación de dedos por explosión de pirotecnia en Sinaloa de Leyva",
+  "liga": "https://www.luznoticias.mx/2026-12-27/policiaca/hombre-sufre-amputacion-de-dedos-por-explosion-de-pirotecnia-en-sinaloa-de-leyva/320986",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-27T15:41:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "77ed137e2419ef0b"
+ },
+ {
+  "titulo": "Hombre sufre amputación de dedos tras explotarle un cuete en la mano en Sinaloa de Leyva",
+  "liga": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUG8tTVhBTEQ1VUtXWTlpckFNTUxSZDU5VzJUdUk0eDlzSVI2UGxXdWdEcjBNQ1F4WlRTa1NJX0FxNm53VFFMTVZJNzlpSGxqRzZfa2NfV21zLUh5cHhEelhHZExHNGZ1RlAzWWlpaE50R29PQU5MSnpGVWFBRjBzcVNjS2gwR0I0NFBkUDdXdjI0TFE0YUlGRklTVGdBV0p5bDlwUzFNWGpYb0VCUWRlRjJyNlRCUlZVMG1udGdMaGtidEEzMEJKUTY0SklZU2xx0gHWAUFVX3lxTE5yVHhJSVpldk5jSEZFRjhhQm1kMUZYZ1VDYTFmU1ZQcURjcDU3TldyR1JmMmNIMnRaZVhzbkd4UVAtbHk2Nm8tWnEybHg2M2NGcHV4c2hGQ2ZyY28waTJDcUdUVmlKTTdVQ3hVMkoxRVQ3aE9RWmxJb1pJbUkxTHJ2d2lEUHNkcTNkMDBvdVBwS3N3N0tNazU3dkFjbW9oc2tDS1BQZXJiRTVDeWVOLUxHYklBblFYUy1YVXY5SkQ5Q2tXMUZjMDJFTVE1bFlTbno5SmVQQUE?oc=5",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-27T15:41:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Hombre sufre amputación de dedos tras explotarle un cuete en la mano en Sinaloa de Leyva Luz Noticias",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "8c04f466253a214e"
+ },
+ {
+  "titulo": "Tres vehículos robados recuperados en Culiacán por la Policía Estatal",
+  "liga": "https://www.luznoticias.mx/2026-12-27/policiaca/tres-vehiculos-robados-recuperados-en-culiacan-por-la-policia-estatal/320985",
+  "medio": "Luz Noticias",
+  "publicada": "2026-12-27T15:40:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "590d3d80de6fc092"
+ },
+ {
+  "titulo": "Cárteles de Jalisco y Sinaloa controlan drogas en Oceanía: informe",
+  "liga": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORE1ZYVFmSlp4TUdxWHk0aWpxQW9MTW1Fa0V3SUUwYkpnUklDUVNyRDNtUkZfOU9XZm16c2VYUExwXzVvVWFrTjBRMEVOSU12aUxDR19fSWJnSnpkenNlb25Sc3VBOHpGQTcxcDhrMlFNN05GWG1jd1lzRkZVTmd2aUJQTGR5ejlPeFBNUmVrSERNVWhBTDQ2X3RPT0h2MDJ0TDctTdIBpAFBVV95cUxQVDBSWXdwTnVRc3ozeG9LbFZydWZGNFZlMFdNNnQ0RGR2ZkRBYUF6OVpLMngxOERkcWFwSkRNYXVnWUhGS21YWXFBdGx5WGlZT0JvWGRnUUY1X3B2WV9EY3pPNlgwUWtheUVLUzRtY2QwMHVuNTBYT0ZWUTZ1dGdnVWZHZjMwbFpYRGc4WUZWU0xvU0RXaERoTmlYcmd5YWtNTU05OQ?oc=5",
+  "medio": "Milenio",
+  "publicada": "2026-12-27T15:38:53-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Cárteles de Jalisco y Sinaloa controlan drogas en Oceanía: informe Milenio",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "9a4576315a0e99ac"
+ },
+ {
+  "titulo": "Decenas de mexicanos marchan en Ciudad de México para exigir fin del bloqueo a Cuba",
+  "liga": "https://www.sinaloahoy.com.mx/portal/marcha-cuba-ciudad-mexico-bloqueo/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-27T15:33:57-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Decenas de mexicanos marchan en Ciudad de México para exigir fin del bloqueo a Cuba Decenas de mexicanos marcharon en Ciudad de México en apoyo a Cuba y exigieron el fin del bloqueo a la isla. Sinaloahoy - Noticias de Sinaloa y el mundo Sinaloahoy",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "b1defdc0102e59f7"
+ },
+ {
+  "titulo": "Ataques armados en Mazatlán dejan un hombre muerto y dos personas heridas",
+  "liga": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd0R5aFdfeGNEZ0VTTURmS0lNOUdtWGo1YVQwOVR4XzhyTFBNU2RTMkd4eWViWUpocWR6cFVvYnJMSzVHUnpyNExRR0dNTnJMVmNSeTdvaDUxa1hHcmN0c2Nod1ltS1k3Szdrdy1SenJuNGJtUXl1RGxEbkJhTm1WN1hTb2RZX2x0Rm9EU1R2T2dJeUszc2NBRkxuZnB4VWRtV0c1a3o5X1FCNU5WVWlqZzkxZWdEZnhqSndaVEtZWXJoX0psTlZ6eTNQN1BPQWVwd1E?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T15:33:13-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Ataques armados en Mazatlán dejan un hombre muerto y dos personas heridas Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "fd724efeb212c413"
+ },
+ {
+  "titulo": "Consejo Técnico del IMSS aprueba compra de 1056 máquinas de anestesia para hospitales de México",
+  "liga": "https://www.sinaloahoy.com.mx/portal/imss-compra-maquinas-anestesia-hospitales/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-27T15:30:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Consejo Técnico del IMSS aprueba compra de 1056 máquinas de anestesia para hospitales de México El IMSS aprobó la compra de 1056 máquinas de anestesia para hospitales de México. Las entregas están previstas entre diciembre de 2026 y marzo de 2027. Sinaloahoy - Noticias de Sinaloa",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "ab024a666d0b94e1"
+ },
+ {
+  "titulo": "Sinaloa lleva brigadas de vacunación contra influenza, COVID-19 y neumococo a campos agrícolas",
+  "liga": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc0d1YmN1SjNPVFNRVU1TcWp6dWljaFhCM1I3YThFODZWVDJ0M3RNdVRURHdUYlRkeTlrYkhnWlJVbXh2TGxNcG40RWdrRGhCYnh1dWtEZnFpVGZFajU4WFVPVllZblQxT1c5YmNhY3hpU1JLY2JMWlRUYzlFWmpDSHd1MnhEaTlfeWxRM05tWUlnMHZhSkdHWXo1TF9hQkU4Mm5iZ21KMlJmbWxXUzl3NjZETTVUcjYySzF0dUNPd1ExQXl0VDkyZXJWRlZaMk1lRXFmemdzVno4T3h4S1BsTEZhOVVFUVRGTmJF?oc=5",
+  "medio": "Debate",
+  "publicada": "2026-12-27T15:28:32-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Sinaloa lleva brigadas de vacunación contra influenza, COVID-19 y neumococo a campos agrícolas Debate",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "3a87f6f6d0b13e33"
+ },
+ {
   "titulo": "Comerciantes del tianguis del acuario se benefician con arribo de turismo nacional en Mazatlán",
   "liga": "https://lineadirectaportal.com/sinaloa/comerciantes-del-tianguis-del-acuario-se-benefician-con-arribo-de-turismo-nacional-en-mazatlan-2026-12-27__1755841",
   "medio": "Línea Directa",
@@ -26,6 +1112,20 @@
   ],
   "local": true,
   "id": "401ae2e2ebe0a24a"
+ },
+ {
+  "titulo": "Fiscalía activa Alerta Amber por José Mario Rivera Rodríguez, adolescente desaparecido en Mazatlán",
+  "liga": "https://www.sinaloahoy.com.mx/portal/alerta-amber-jose-mario-rivera-mazatlan/",
+  "medio": "Sinaloahoy",
+  "publicada": "2026-12-27T15:19:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Fiscalía activa Alerta Amber por José Mario Rivera Rodríguez, adolescente desaparecido en Mazatlán La Fiscalía de Sinaloa activó una Alerta Amber para localizar a José Mario Rivera Rodríguez, de 14 años, desaparecido en Mazatlán desde el 25 de diciembre. Sinaloahoy - Noticias de ",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "802cd50c521e9200"
  },
  {
   "titulo": "Tianguistas de la Benito Juárez en Mazatlán tienen bajas ventas y reanudan pago de uso de suelo",
@@ -113,6 +1213,20 @@
   "id": "cd62b88779a3f1e9"
  },
  {
+  "titulo": "Un motociclista es asesinado a balazos en la Francisco Villa, en Mazatlán",
+  "liga": "https://riodoce.mx/2026/12/27/un-motociclista-es-asesinado-a-balazos-en-la-francisco-villa-en-mazatlan/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-27T15:10:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "e04e419bd28837a2"
+ },
+ {
   "titulo": "Profeco y Volvo Car México alertan por falla en baterías de 253 vehículos Volvo XC40",
   "liga": "https://www.sinaloahoy.com.mx/portal/alerta-volvo-xc40-baterias-mexico/",
   "medio": "Sinaloahoy",
@@ -198,6 +1312,20 @@
   "id": "0feda63d51525c51"
  },
  {
+  "titulo": "Violencia en Sinaloa: distintos ataques en Mazatlán dejan tres muertos y cinco heridos",
+  "liga": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNblNzcW1mUjRKVzZTOXoyWjV1ZXQwWl9aRWQ2N3EyWjlJOHoyN3FOdVJzWUdQeS00UW04cGVCYzRwbmd1VVEySkRaSC1VYnJGN2k4YWM3dzNWWHIwTFh1ZkhZckNyVUt5aE9UNFpRYW94ZmduWURqc1JzdzM2OHo0cnNXWEhLMGZGSG5nZ1BzYXF5RFpiWU5qbFdSUm9wVFA3NUdxZVNMSEZRaDR0QlpQMjFqVFpQeDBrdF94OHZHOTZ6MDFqemFiS25VQ0pzSkROakkxVkVB?oc=5",
+  "medio": "El Siglo de Durango",
+  "publicada": "2026-12-27T14:59:35-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Violencia en Sinaloa: distintos ataques en Mazatlán dejan tres muertos y cinco heridos El Siglo de Durango",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "cf18ac022d60ad30"
+ },
+ {
   "titulo": "Bomberos Mazatlán auxilian a persona accidentada frente a la Estación 1",
   "liga": "https://www.sinaloahoy.com.mx/portal/bomberos-mazatlan-accidente-estacion-1/",
   "medio": "Sinaloahoy",
@@ -224,6 +1352,20 @@
   ],
   "local": false,
   "id": "12fd254610e75d72"
+ },
+ {
+  "titulo": "En Las Quintas, detienen a un hombre por tener orden de aprehensión por intento de homicidio",
+  "liga": "https://riodoce.mx/2026/12/27/en-las-quintas-detienen-a-un-hombre-por-tener-orden-de-aprehension-por-intento-de-homicidio/",
+  "medio": "Ríodoce",
+  "publicada": "2026-12-27T14:54:13-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "9a59c78b64d0eab7"
  },
  {
   "titulo": "El programa Nuestro Tianguis ya favorece a más de 4 mil pequeños comerciantes en Sinaloa",
@@ -809,6 +1951,20 @@
   "id": "91ff8c5404ee3c58"
  },
  {
+  "titulo": "Matan a hombre en la colonia Valles del Ejido, el norte de Mazatlán",
+  "liga": "https://oem.com.mx/elsoldemazatlan/policiaca/matan-a-hombre-en-la-colonia-valles-del-ejido-el-norte-de-mazatlan-33746134",
+  "medio": "El Sol de Mazatlán",
+  "publicada": "2026-12-27T13:38:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Las fuerzas de seguridad implementan un operativo de búsqueda de los agresores, pero no los hallan",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "4f08c9c20b0d816d"
+ },
+ {
   "titulo": "Atacan a balazos a joven frente al Polideportivo de Real Pacífico, en Mazatlán",
   "liga": "https://www.luznoticias.mx/2026-12-27/policiaca/atacan-a-balazos-a-joven-frente-al-polideportivo-de-real-pacifico-en-mazatlan-/320979",
   "medio": "Luz Noticias",
@@ -821,6 +1977,20 @@
   ],
   "local": true,
   "id": "96a0298a9ff8814f"
+ },
+ {
+  "titulo": "Tras cinco días de búsqueda, identifican a Luis Fernando hallado sin vida en Villa Bonita",
+  "liga": "https://oem.com.mx/elsoldesinaloa/policiaca/tras-cinco-dias-de-busqueda-identifican-a-luis-fernando-hallado-sin-vida-en-villa-bonita-33745897",
+  "medio": "El Sol de Sinaloa",
+  "publicada": "2026-12-27T13:33:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "El cuerpo permaneció sin identificar desde su localización la mañana de Nochebuena; el joven tenía 20 años y vivía en Infonavit Humaya",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "48e4615d1da59ee7"
  },
  {
   "titulo": "Hallan restos humanos en hielera con mensaje criminal en el ejido Barrón de Mazatlán",
@@ -892,6 +2062,20 @@
   ],
   "local": true,
   "id": "0206b54c3826c004"
+ },
+ {
+  "titulo": "Ciudadanos denuncian hartazgo por baja presión de agua en Guasave",
+  "liga": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1l2RFpBd0x3SV8wWXRfN3NUTFdnZm5DVjNQc2poZU1aRkhzV0lQcWlUcWtvTURMbEtUQXQtalhsLU5pdVRRczhPU1ZoU3pIaUlJZzNmdVFyY3VNUmd6MjBWMTFZdTM2UExkVmkyeDNRcHpzQWZLLXlZcUJrT2xpOGtlMkVPeUNJX2dHR1Q4WWxILXdFdDgxckNydktPMkRvTFVySng2blY2NWpLbnRwNzc1UTQ4U0s2OU1pc1JHdWplMWlZ?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T13:27:15-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Ciudadanos denuncian hartazgo por baja presión de agua en Guasave Debate",
+  "temas": [
+   "Agua"
+  ],
+  "local": true,
+  "id": "87fdd8a2e28b9eea"
  },
  {
   "titulo": "Gobierno de Ahome cierra semana con presupuesto aprobado para 2027 y obras en proceso",
@@ -1138,6 +2322,20 @@
   "id": "0e8cb1c5be41df9a"
  },
  {
+  "titulo": "Recuperan en Culiacán camioneta recién reportada al 911 y dos motocicletas con reporte de robo",
+  "liga": "https://oem.com.mx/elsoldesinaloa/local/recuperan-en-culiacan-camioneta-recien-reportada-al-911-y-dos-motocicletas-con-reporte-de-robo-33745469",
+  "medio": "El Sol de Sinaloa",
+  "publicada": "2026-12-27T12:49:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "La Ford Territory fue localizada en Portalegre y devuelta a su dueño; las motocicletas quedaron a disposición de la autoridad",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "9ef367a15ad04451"
+ },
+ {
   "titulo": "México, séptimo de los más exportadores de mercancías",
   "liga": "https://sinaloa.quadratin.com.mx/mexico-septimo-de-los-mas-exportadores-de-mercancias/",
   "medio": "Quadratín Sinaloa",
@@ -1206,6 +2404,20 @@
   ],
   "local": true,
   "id": "b5ca1d00e4119875"
+ },
+ {
+  "titulo": "Atlante incorpora al portero David Ochoa; llega procedente del LAFC para competir por la titularidad",
+  "liga": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVDZVQVFGNE0tLUw3eWdsc012VzF1T2lwQ1hwUDZjYjJyZ1BhcV83SGd3ZWY0dFlQZDJ2MWlUcHdBZUlPMzRTbkRpc1FTOHZ6VmxmQUlDSnZkY2NtbG5xaWY4WFozWHZsVnBSVjFDWEIwTk81RGgyY2VTWExsQnFoWDBfbFB6dTZ3V1JPTW5aRzhVV3lIaUU2b1hkb0E1bHVUU2I4YVlxOS1GWmxiQkVZYzlFTl9uZi0xZU92VlJOdGFRMVBBQ2htQUhhT184MFBCdnlORVNxSDhCNnFQZ2dzYU5JRTBQUUwy?oc=5",
+  "medio": "El Debate",
+  "publicada": "2026-12-27T12:30:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Atlante incorpora al portero David Ochoa; llega procedente del LAFC para competir por la titularidad Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c995d832ab5538ce"
  },
  {
   "titulo": "Sinaloa suma siete lesionados por pirotecnia; decomisan 632 kilos de cohetes",
@@ -1477,6 +2689,20 @@
   "id": "44e00b6d67f78840"
  },
  {
+  "titulo": "Disminuyen 50 por ciento los incendios en viviendas durante diciembre en Culiacán",
+  "liga": "https://oem.com.mx/elsoldesinaloa/local/disminuyen-50-por-ciento-los-incendios-en-viviendas-durante-diciembre-en-culiacan-33745107",
+  "medio": "El Sol de Sinaloa",
+  "publicada": "2026-12-27T11:37:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "El comandante de Bomberos, dijo que de mantenerse esta tendencia durante los últimos días del mes, esperan concluir diciembre con menos de 22 incendios en viviendas",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "3d45e8a4fee047ea"
+ },
+ {
   "titulo": "Sinaloa mantiene alerta de violencia de género en cinco municipios desde 2017",
   "liga": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRVVYTEVJczB3b0hGdmxXczNSUlpkNVFHOFJ1b2wzYU52LXlVN0VwQXA5Zm1kRVIxa05wWTNVcEJDZG12dXlwQVh3WHQ4Mk1mQ2lZNDB0bVVnckhQaEtBbkhteXgwTGNnWXE2c3BWLVkza0FNcGhudlBvYUptUzRzVldtS1AxYnVaSGhsT1FxcGh4N0N4VGhqaDFEanlKT1hT?oc=5",
   "medio": "ADN Informativo MX",
@@ -1720,6 +2946,20 @@
   "id": "52f356fa80a287df"
  },
  {
+  "titulo": "Sacerdotes mantienen presencia en comunidades afectadas por la violencia: Obispo de Mazatlán",
+  "liga": "https://oem.com.mx/elsoldemazatlan/local/sacerdotes-mantienen-presencia-en-comunidades-afectadas-por-la-violencia-obispo-de-mazatlan-33744710",
+  "medio": "El Sol de Mazatlán",
+  "publicada": "2026-12-27T11:13:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Sacerdotes de Concordia, Escuinapa, Rosario y Elota continúan con su labor pastoral, aunque han adelantado celebraciones y reuniones para evitar riesgos",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "650043155ec231fd"
+ },
+ {
   "titulo": "Continúa en Guerrero la búsqueda de Johnny y José Alfredo Hurtado; Estados Unidos ofrece recompensas",
   "liga": "https://www.sinaloahoy.com.mx/portal/busqueda-pez-fresa-sierra-guerrero/",
   "medio": "Sinaloahoy",
@@ -1943,6 +3183,20 @@
   ],
   "local": true,
   "id": "46a7e08d48951d77"
+ },
+ {
+  "titulo": "Motociclista es asesinado a balazos en la colonia Francisco Villa",
+  "liga": "https://oem.com.mx/elsoldemazatlan/policiaca/motociclista-es-asesinado-a-balazos-en-la-colonia-francisco-villa-33744560",
+  "medio": "El Sol de Mazatlán",
+  "publicada": "2026-12-27T10:42:31-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-27T19:39:11-06:00",
+  "resumen": "Bomberos Veteranos confirma el fallecimiento; autoridades municipales y federales acuden al lugar",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "80d38f60c879dfe8"
  },
  {
   "titulo": "Después de cuatro años, Culiacán registra saldo blanco por cohetes durante Navidad",
