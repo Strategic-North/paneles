@@ -1,12 +1,12 @@
 {
  "panel": "Baja California · Ensenada",
- "actualizado": "2026-12-29T01:03-06:00",
+ "actualizado": "2026-12-29T06:21-06:00",
  "corte": "2026-12-29",
  "ventana": [
   "2026-12-28T18:30-06:00",
   "2026-12-29T18:30-06:00"
  ],
- "total": 93,
+ "total": 158,
  "fuentes": [
   {
    "fuente": "El Vigía",
@@ -36,7 +36,7 @@
   {
    "fuente": "Uniradio Informa",
    "ok": true,
-   "notas": 61
+   "notas": 60
   },
   {
    "fuente": "Punto Norte",
@@ -71,17 +71,17 @@
   {
    "fuente": "Google News: Ensenada",
    "ok": true,
-   "notas": 83
+   "notas": 88
   },
   {
    "fuente": "Google News: site:elvigia.net",
    "ok": true,
-   "notas": 74
+   "notas": 100
   },
   {
    "fuente": "Google News: site:bajanews.mx",
    "ok": true,
-   "notas": 97
+   "notas": 100
   },
   {
    "fuente": "Google News: site:afntijuana.info",
@@ -91,7 +91,7 @@
   {
    "fuente": "Google News: site:zonanorte.mx",
    "ok": true,
-   "notas": 3
+   "notas": 2
   },
   {
    "fuente": "Google News: site:nmas.com.mx/baja-california",
@@ -106,7 +106,7 @@
   {
    "fuente": "Google News: site:ensenada.net/noticias",
    "ok": true,
-   "notas": 38
+   "notas": 29
   },
   {
    "fuente": "Google News: site:ensenadahoy.com/noticias",
@@ -116,7 +116,7 @@
   {
    "fuente": "Google News: Ensenada policías municipales detenidos",
    "ok": true,
-   "notas": 5
+   "notas": 4
   },
   {
    "fuente": "Google News: Ayuntamiento de Ensenada deslinda",
@@ -126,7 +126,7 @@
   {
    "fuente": "Google News: Ensenada (detenido OR detienen) funcionario",
    "ok": true,
-   "notas": 1
+   "notas": 3
   }
  ]
 }

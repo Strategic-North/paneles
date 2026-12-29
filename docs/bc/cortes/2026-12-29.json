@@ -1,5 +1,890 @@
 [
  {
+  "titulo": "CARNAVAL DE LA REGIÓN 2027",
+  "liga": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TM2xrQjREM0ZpbHVWSmJ4bG5maGxtQmpZdVdYUl9GT0dXLVZObUNiRFg3dVk1a3RkNWtxR2NUdGtPakpzdjhxUnJOdENFNVNETUxKQm1EYUtuUk96SldETGpjb0p0QUdBNFN0TE40WTA?oc=5",
+  "medio": "Municipalidad de Ensenada",
+  "publicada": "2026-12-29T05:37:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "CARNAVAL DE LA REGIÓN 2027 Municipalidad de Ensenada",
+  "temas": [
+   "Cultura y tradiciones"
+  ],
+  "local": true,
+  "id": "289890b1dfc9213e"
+ },
+ {
+  "titulo": "Persecución en La Plata: escapó de un control y terminó detenido en una vivienda",
+  "liga": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeE9XRFJmSHE3SkZxdmtobDhrTzEySnZRLTgtYzd4MnZkbFFNRkUyX2tkMDRuR0VVNXFGWm1BSmRxTFRHY2c0dF9pYTAza3BrQnZoNTVwMFNjSU5SVzBNakFVTEdxY2pWQUdVUFNTOUpmVFk3R0xoa3NIRjhMbjZIWkZFLVZ5NHhsdmNyMmV2RDJ0U1YxLVpPWkhQMUJxaGwycUxHQWFLZ3FYc0xUSzBXQmxkX1pCZnVY?oc=5",
+  "medio": "Punto Capital Noticias",
+  "publicada": "2026-12-29T05:03:04-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Persecución en La Plata: escapó de un control y terminó detenido en una vivienda Punto Capital Noticias",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "e80887e2170f61b2"
+ },
+ {
+  "titulo": "Light mag. 3.4 earthquake - 44 km ENE of Ensenada, B.C., MX, on Tuesday, Dec 29, 2026, at 01:36 am (GMT -8)",
+  "liga": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTldaTVc5THZwNklxWEEyc1FmcGNSdlpDS21tYlA0R21xc3RHLVBVcXJwanpyZXliNUo0ZXF5WlJfR0xDMUZ6LXhmN3R6SXZsVndTd0Z3OVAzRlQyWVN5QWxBeWNiT1F6b2JSSUlyLXpmajRFSUJQRGltcVFBUjBGWVIxTGttd25BeURKWmZlejZsZmdlTXU1NzF4MldZNUVrZFhGWjFrRGV5dmFNREdEbnFsZjNFMjQxMmpyV1RDUHpGYTFH?oc=5",
+  "medio": "Volcano Discovery",
+  "publicada": "2026-12-29T03:43:47-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Light mag. 3.4 earthquake - 44 km ENE of Ensenada, B.C., MX, on Tuesday, Dec 29, 2026, at 01:36 am (GMT -8) Volcano Discovery",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "89288c98eab344ea"
+ },
+ {
+  "titulo": "Terremoto leve mag. 3.4 - 44 km ENE of Ensenada, B.C., MX, Tuesday 29 Dec 2026 a las 01:36 (GMT -8)",
+  "liga": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONmo2VWZuX2FFMURHZHVBaEtJZ0JRRDAzV3lEQmtvbDJuNFM0cTlhZlZOa0lhM2pmNExMYjdUQjhTM202TnRucVlZNDI1elNwTGJscUFFUklHR1lsaTVCeGY0WFNNVVgwNVJxbnhRbDlKQnl2X3B3SUp0NWE5eGd2U2MtYlRQVUlCTVlDT3RLTUtTS2J5NFhWY2EyUjk3azFoRGhNUkwxSVFOcVRndHVkaE55OWhSOENUVHVHUVloSVNtSDFmeFE?oc=5",
+  "medio": "Volcano Discovery",
+  "publicada": "2026-12-29T03:43:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Terremoto leve mag. 3.4 - 44 km ENE of Ensenada, B.C., MX, Tuesday 29 Dec 2026 a las 01:36 (GMT -8) Volcano Discovery",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "c6af1e3abd3a63b4"
+ },
+ {
+  "titulo": "Ensenada paga la catorcena a sindicalizados con recursos propios; el anticipo estatal no llegó",
+  "liga": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeVBfY1gyM1dPYXQ1ZzJVQ2Nxc2lkemJnWXl2ZTR5Rjl2ZW9JU1k2UHFtYU0xd1RWd2M2MnQ3a1Q1TE5LdmdhUzRVZUtkZnp1eHhsamxtN18xSWpDQnRxSzdoVWtRbC1XbmVZSi15TkFlLWhLVjhKY29xVTN1UU0yRU5kTTgzeDByUVViNkwtV3llbGxMNzk4YjZ4dkZuQVlWZjdDMGptUGlqYmZ6cjlZTFZRVGozTnNEa3A3WW1kcF9tYkFKNHhCd0JoVQ?oc=5",
+  "medio": "PoderMX",
+  "publicada": "2026-12-29T02:46:25-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Ensenada paga la catorcena a sindicalizados con recursos propios; el anticipo estatal no llegó PoderMX",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": true,
+  "id": "a7fd7486c6fb6989"
+ },
+ {
+  "titulo": "Invita SSPCM Tijuana a participar en la carrera del Día Internacional del Policía 5K",
+  "liga": "https://www.uniradioinforma.com/sociedad/invita-sspcm-tijuana-participar-carrera-dia-internacional-policia-5k-n921545",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "fcb913610f2c50d0"
+ },
+ {
+  "titulo": "Pagan catorcena, pero sigue pendiente el anticipo estatal",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb1p0eVZvYUNSMlAwMjB0WDFpeGotZ2Jxd1JLZXRueEpfZHFFM3cyckpYaV9OamxjbXh3cDYzWFVPY0RHeGdNcHAwTlgyU1RVMlFuMHhxeFVuVy03M0JyR1I5TXlsLUV3ajFjWVJSR013WW9zbDVtaDBrRnZPU0RSeUV2VmpCdjFkOHliQ0xpUjB0YUxxMmtUQlh3dlljRFBQYmgwVUxpTF9sLUhXdmRCSg?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Pagan catorcena, pero sigue pendiente el anticipo estatal El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "ecfd302bfef86a15"
+ },
+ {
+  "titulo": "Se registra Edith como aspirante a diputada",
+  "liga": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVk96SlZLYlZyNkRDUGRsQV9oSEZGaHpOTjFHMFk3bElQb2pvd0hnZDZiY0xlcUNmbXJRbUQ2ejZJMUVscmtEZjdrdlFPRWFXTGZndm54ek1YV2VQMzBRVy0wQkJVcG5ZeEFtSVlLSWI4VUhKSVA2MkZ3dTRfcHJ4MDRib1JNc1NwWVF1ejhNTE4wOGtZTDJpVlVxZjZXd1U?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Se registra Edith como aspirante a diputada El Vigía",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "a7a60001ee91326a"
+ },
+ {
+  "titulo": "Convocan a integrar el calendario pedestre 2027",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQnFsQjdidV9EZ2xzMUVlb00wRUxHZXUtSE5Hb0NRako3UHBNTC1MMW9LU2VDTmZCMnhxY2hZZ0NGdWtmdnpaQ2N2MnpxZ1c1SG1Ma3ZobVlLMEZ3MHlIQzZLeHNYcXNBajktZ3hsd2RvNHZtMXpkU205blZ1aW9xMkJtMWU5RFAzcUNMbldFd2JmcFMwaGVxOXRRNmd0eU9Ba1JzTFdB?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Convocan a integrar el calendario pedestre 2027 El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "65dd7abccddb9fda"
+ },
+ {
+  "titulo": "Reflexionan en UABC sobre la arquitectura del siglo XX",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdUJYVkxJUGhpaTBHTndsUVlvdTRRZGFZYzhUNHpVcGtQZXBSaWJZeHRjQXY5VzVTOTZ3cE53UVV3N2FTeTBpS1R4TE9LTTIzUS1peUtJck9ZYnlhSHI4VllySUFBM2tJck1uTTdJWmhzRXhLNUhLRGpKRno4SHBtam1rakNkZDlrVXNlUmwzX2FWTkxwRktaYnVVZ1hwWXFVT0hOOTdxekw4SWtDYmc?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Reflexionan en UABC sobre la arquitectura del siglo XX El Vigía",
+  "temas": [
+   "Educación"
+  ],
+  "local": false,
+  "id": "d4243fb8b500375e"
+ },
+ {
+  "titulo": "Entregan apoyos para deporte estudiantil y adaptado en Ens",
+  "liga": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYmpidDdqT0pscGNseGtRY1MzdXppbTFLS25ROXBfeFpDTW5pazNERzhFclRvcWd4V1RRTFJMSVRGc18tMS1FYnpoXzRRbENqUTF4eDBURml0YjNZRl9vSFVTaHA4anF2MF9tQmZWQ0NEd3NqRXF5bjlpVGFhcS13ZXBvOHJoQnZnYW1VYnpyR3hJeHl2OUYwbWh0WlhxeGpfRzBqQmI0bHdjVzN0RFpfNXRySWY?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Entregan apoyos para deporte estudiantil y adaptado en Ens El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c1079807bcf7c36f"
+ },
+ {
+  "titulo": "Iluminan la Navidad",
+  "liga": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zeDk5Z2VTLWlCU1NCd1VZVDB3ZXdPS0ZhMy1VVTVyNk11OHNCVDRYLXRhSFYzN3E3QmZoZUxYYVBzTXJqYlg1MUMyRHdIdkZHbGpvR3ByeHN2Q1ZSVVBXRmJvajZlazVseGNoX0dpUWkwM3M0SEIwaGFIUQ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Iluminan la Navidad El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "304b1d9d2ef41370"
+ },
+ {
+  "titulo": "Alerta el Ayuntamiento por pronóstico de lluvias",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR1JpamhFRFVfUm92VmpiRVo3SmtSRXRTOHRONzBjV2FpNHZITk9uZmRnY3gxd256Mmxjem1PYmF0czFyZ3R5Um9EUzE1YWk1T2dFRDdNeVNUX1NpTHI3cWNLWFFwdGM3ekVlc3VzeDNxOEk1Wk01akNyM09SbHRhNWdWODFUWkpqS3NIaHF2b0tnUUNLdzVqdjB6Yk9TTHhubDJjS3Z3?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Alerta el Ayuntamiento por pronóstico de lluvias El Vigía",
+  "temas": [
+   "Clima",
+   "Gobierno municipal",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "2ca9ec2da71ebda8"
+ },
+ {
+  "titulo": "Proyectan 123 obras de electrificación",
+  "liga": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMTZlajM4Z0dhNDRUMnZlaGt2N0xmaEpGSmg4TDFRMHlnVFdTQlc5dXlGRVo3aF81NV9qM1N4MjR4dGRDQ0FEelV5Tm9VT0xOYU11bUI0ZGhxa2I3ZjlkRklDaUlhVU8wNEJ0bEIxSmkweWtfMlFKd2ZSbHU2Q2pzeS12ODB1T09fNG5kNWRwVHdQbmY5YU04UUNn?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Proyectan 123 obras de electrificación El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "e6ecb373c55b325d"
+ },
+ {
+  "titulo": "Cae al intentar cruzar a dos migrantes a EU",
+  "liga": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVVSdnZhRDdkZGMxWGhiUjJlUkxJRHN3SS1jOC1oT3VnOVBQUHZfaFJ3Nmx1TzZ5Mk40b0VQZDI5ZTFDbmxQTnlxM291RDM3QWs3X3R4UzlSbVJjcDladE83QjZELU9kN2Y0Zy1nbjdwVEg4alp4V3JXeU9FbDJSLTEwMlRVX2VOb1RXUXNjdjl6UWliNXZFQ1FB?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Cae al intentar cruzar a dos migrantes a EU El Vigía",
+  "temas": [
+   "Migración"
+  ],
+  "local": false,
+  "id": "7f87d5674a6996be"
+ },
+ {
+  "titulo": "Acusa a su expareja por robo de borrega",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZzhoM2xsekVhVFRRYTZ0R2oxZldkTWVLdlIyWkxxdkVfRldESTRyUWtpSEVRbWNDQkhqX0UxRWdzVWJuQTB3SmtWd2tlUDI0UEw0WE1WRjNXZmd6WS0tWWxrd2dkM2V4Q0VCZGtSU3ZNQzZaajA1ZExVWmVqb2JrcEFxN1dmVk50c1hRdVgtS3Q0STIyZVlIcW1Xaw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Acusa a su expareja por robo de borrega El Vigía",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "1dc517bc90b94db4"
+ },
+ {
+  "titulo": "Amplían atención médica en SQ",
+  "liga": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY1pad1BNbkRSS2ExYkNIckl3bmZubEtEeWozT09vNFA4M1JMc3JvZGh3VmpfXzRxM0RESG1sWWtBck5BSGJqU3dMbEFmMm5nWEhjdWNpR2twLVBCUVkzeUlCZlI3eFNGdkRTXzV1bElWc1k2QmpDZ0cySnVtYUJuUl82czIxQThSU1dZOXRn?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Amplían atención médica en SQ El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "94a6597c991d6482"
+ },
+ {
+  "titulo": "Derriba barda conductor ebrio",
+  "liga": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWkN5U0ZiaG1CbUt4a1VoRUdQeS1mQTlXLWo3YTdMemxvMllWdHZhQzJOLTZDVlM5TEJhWVMwd29oRFJGby1vR1hLSjlzN2Jxd3ZmNXVEUzVCa3NwMnNndlN1R1ZSY2ZrTlFZZVExRHpVdkxtQkgtem01eVdWNGp3eV93Uk9wcWhsR3prZTZ3?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Derriba barda conductor ebrio El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "75bb3b8db6209bd4"
+ },
+ {
+  "titulo": "Busca regidor mantener diálogo con comerciantes",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3VRaXF0ajBJZnp5TzNvYmZqbkxSeWk4d1NzNjJQQ3BMMEhFTm1BbnR2ZUxSY2lVVGtLdjRySDAycHFsQjN1a2liRHdwcjBNeGViYUFVX2pCcGpXVktYYnFZSXpwa2tvWXVYSmhsamhWbFVZUVcwb3R3aVZ6Qm9mLWpwNmVNanV0bENzLW9ocXcwMWpVbHptRWZfUE13ZTFDMEFxQUlB?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Busca regidor mantener diálogo con comerciantes El Vigía",
+  "temas": [
+   "Gobierno municipal"
+  ],
+  "local": false,
+  "id": "b927a6ebe2844e57"
+ },
+ {
+  "titulo": "Falleció José Andrés Pulido el titular de Hacienda de BC",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUDNCTWoxNlJ1eXB2T2RIWjBwV20wREJQR0RkaHNjNFNkN1FyeEI5N3N1cVN5Z3hwWXk0a2VfSkVuT1JlN3hKMTFVbTF2M0R5NE5kZ1hhMC0xblJ1MWFVZWdHYm5fTjU0d01oVFFSMGJITzJGeFFnOFY1UG4tQ2NwOHZHRV9vVVNDek13MzgtUk5QUmVKbzRBZFdFTWRabkFrSUcyVVlNb29DbnM0YTNRWQ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Falleció José Andrés Pulido el titular de Hacienda de BC El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "a1f5d8b61044ee3a"
+ },
+ {
+  "titulo": "Detienen a joven armado en Maneadero",
+  "liga": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWGZPTThWRjF4VWxydzdYTEZ3Q29ZMkdLM1NYd3dkVTVqVUZEWnhzLU43Nkh6RndPd1NnWjVOMXpqVHJ6UXBJdzZRZlY4WFhOZzhqNTVrbHBYeFltMVQzRi1oaEtzR0c0TTRvNmRra0JLYWI0VFpTai1faU00MWdYVWpPb3BCaXhNVlRhWkY0RE91NFRJOVg4?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Detienen a joven armado en Maneadero El Vigía",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "a59e22e96bb6204e"
+ },
+ {
+  "titulo": "Mantienen vigilancia en zonas comerciales",
+  "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWXRreDFMMU5kcG0tRlA2a3E0TU5LVzJLUHV4SkFkeGpuWTdIaUNwdXdFY3VXVGJWY1Q1azdKNjlmcHZKMkZmN2Z3UllOTnFkV2ROWVNtT2dMU1IyNXlvWURtOENoRTF6Z1BpWFhTU083YnNvQTFlYWdLTEpfSWw4d1dCWFN6dGxEUGZ0cDg4NzUtcFFCblVWRXl6WVpPQQ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Mantienen vigilancia en zonas comerciales El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "16327b345cadd6d3"
+ },
+ {
+  "titulo": "Colapsa la guarnición central del Esmeralda",
+  "liga": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2JwV3RfTzE5cHpzWG91akNQeGZxVXZ1eXdvTDNOZmV4LVMzd3FkdVVab3dLUGE2RGxBb3AxbFppREluLUZ0NFBfSURlMnl3Zm5rSDNnNjNaS3pMNnZtRndLck9fVDBTR0UxTi1RYnhlYVh0TUI5dUVvLURmbVlUdVhoQUQ1bzB4TjJieGJXanpaV25kMmlwbG9zb2lmWUE?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Colapsa la guarnición central del Esmeralda El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "2859f34851f19417"
+ },
+ {
+  "titulo": "Arden 6 viviendas durante el domingo",
+  "liga": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGFtaUtTTXpxcmpqeHZJTVVqNW1mNk1QZW9yVTEtYXJObUVOYl9NQ0R2cjFGdnUyTGdNQVdLOHJSMmhEUnVnZWNNVHdDeHgtMjhwOEFLem1QRzJjdmpRcWI5dG8ybGoxVk1RWmFwSDdyT255RjVHRmstMjg4b3I2OUs5ZWdaSjlVTUFTaGhzTUE?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Arden 6 viviendas durante el domingo El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "5600369b88a1cb92"
+ },
+ {
+  "titulo": "Dejó personal de paraestatal agujeros cerca de Pórticos",
+  "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUThKX1Y3dWxrN2RDbUdSVU84ejBwVHM3ajFmQ0E1T2RnTGlZMmtURi1XcDN1aTBydFpmTnR4eFlWQUowRVhTV1h0WWlITVB5U3RwSzdaU2NJYlU3S0hTQ0VWMS1RLUlEQjZjMzBjVzQzV0hUOHUzV0hKMWZZSHBIUnNBQVhMcS0wNmxxeVh5ODRHdkgwQmgtZU5GOWRENzRlOFRGdnpjNTVBVzFSTTdj?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Dejó personal de paraestatal agujeros cerca de Pórticos El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "5ac1e3243d8135e4"
+ },
+ {
+  "titulo": "Remonta Capitanes y vence a Suns en CDMX",
+  "liga": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORjJLbGRpSVRvdUYzVG9hM2otU3JsQmZWaGxHc2NqcVYtVk9YWEJ0TW5PZHVtV3FiQUZxX3g0N0lQbUNyNmthYk5DTHVDb21Xb3hnMXg4VTQyckNSb0hrcEticFhlN0lEc1RfWFdUMWs0VW1qS0VlbUdrZ0NWUEFWTi14T2ZmV1hQUTBsd204YVNSMVdQWFplNVZ3QnA?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Remonta Capitanes y vence a Suns en CDMX El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "f3ef36506ee2cdea"
+ },
+ {
+  "titulo": "Transforman alimentos con proyectos escolares",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3NxbEVjaEtYTUlIMG5oQ0JKUE01aXlJVjdiaWVIUkVZeGVzWW9OSDJSckhmaHJja3JMbEJoYnNaTnJMdGJuVEQwdWNYd3luZ1JlaktVTHF2U21tdWZnYWFfVU1kelJFT1JZLTBxdXR5M0QtMU1fb3VIV3AxMURuQm5uRFdqMWVUODJ5OXJXNUlpNEVyMENvRVFwU2JVbUFhSmpV?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Transforman alimentos con proyectos escolares El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "cc88feffb72fa2dd"
+ },
+ {
+  "titulo": "Registra 50% de avance desaladora Padre Kino",
+  "liga": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmNWZjIxVEtsOTdnTWx0Mmx6WFF3MkIyaVB0QWJ1VW53UjZsVFdWdmstMFh6UEdwYVhjSENnanBFcGlxTDJIeFFRdjNCYjVFUTA4WFdabEtBOTc2c3R3YndDSVJZUi1GM3JsaTJ6S18wYXpGcjlNdGd3S3hvUXg4ajV5a3pOaC0yMTVtYmVNa0Q5YWs5bnJlU3RoVmYwYUhN?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Registra 50% de avance desaladora Padre Kino El Vigía",
+  "temas": [
+   "Agua"
+  ],
+  "local": false,
+  "id": "b28cb09221421813"
+ },
+ {
+  "titulo": "Cierran con solidaridad",
+  "liga": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcTNZeHVSRVlBSkZDUkNrR0szSm05am5TekxSdkU4M25sMEFuSjlDb1AtQVVZLWgtM1hJWTdTVHpMaFp1X1VhNDlON0lCMWhNTkFUTkJZamUxTXRCRUFjVVkwM2dnUWlKTzVCTG9zcFkwcFFpTl90ZWlYcEZfWXFqQw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Cierran con solidaridad El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "755d9726242cb253"
+ },
+ {
+  "titulo": "Va a prisión por golpear a un hombre",
+  "liga": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcURRYVJPTEdmSUxTd01DR0UydmZqOHBNQmtKa0VQYVg5RktiX1Z0QmZtSFJzZkVnLVQtSUhZNV9lMWUtU3NDdUdGVUdxWGd3aUVsaS1DTUwwdG14b1U4QUpwZUxmTV8xcUVXZVM5TF9nZ2c2UGIxQUxpZFltWGJ5azZTdVpoZjRHWmhJYlk4cUxzS19iaVo4?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Va a prisión por golpear a un hombre El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "94bdc93b8d1aeaf7"
+ },
+ {
+  "titulo": "DENUNCIAN A FUNCIONARIOS POR RETRASOS EN PAGOS",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOU1FVkM5TXBvS2RPa180aEs1ZmdOX0ZLTElQelNMQXRXN3NTbWhVNnZWY1VqekN1cnV4Qlo5ZE92UTB6cG85ZlB4UFR5eDhfWTV4MFNtVUJZTm9FSTU2WE1kZ1VOWXNjaVo1cDlFRTNkelBuWEZndHUycjJkcFllMXFMZVpmVEdfRER1Ml90NXhjbnRvUF9VdE9YV2o5aTdyUVRV?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "DENUNCIAN A FUNCIONARIOS POR RETRASOS EN PAGOS El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "5a4bd4284675cd64"
+ },
+ {
+  "titulo": "Catean vivienda y rescatan dos perros maltratados",
+  "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdWM0NFN1REpQYkZmYUdERjdpMWlJVjRaU1JTaHRXSFlySDFUWWtnbEFVallDQmMzOWdwU1g1cndnOE1FMkFfSEpETDljRnoyaHRmNHhQWlB4Zm44dlZ4WHk2NGlWbmdGQURKZUdhNVNKbF85emRuLUZtRS0wSVhXMHhRVjRHdWN3aVNHUldpWG5BWmJteHlodV8zazdZSk9iY1E?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Catean vivienda y rescatan dos perros maltratados El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "a549219568ac8d03"
+ },
+ {
+  "titulo": "Cumple dos años y medio tiradero de aguas negras",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaV9qeThPQ3pTaFZha1ZDbXhZa0dTcVNmR2xJV3M1ckhIbGlNcThrMEFkWWM5VE9WUVVGS0xhZnNvczE0cW9KUUdtSjEwdV8xZ2sxSGpLR3ZlSFpEdVFfTDdIN19jQ2VvbTVEdUpiQ2JjRVRXRzV0aVd5aDhsVVVsbWlLN3BRTVlWdDVXdjBYWjNfX2dXQ056czVlUXY0R3lpbU5mNC13?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Cumple dos años y medio tiradero de aguas negras El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "a97e7336bbcb83c2"
+ },
+ {
+  "titulo": "Realizó estudiante estancia de investigación en Alemania",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEl3cTllZGNYa0JIai1YV2tkZDFCSnpXUjhBUHROcjBTR3ZkR3BPTWM2dzFNcVRFMWttMHVwUjJXOWx3LVFDQkwwYnl3TmdXN2g2MWZwWjRxR1QtY05hVXhtVllFUDBoNzJaaDlRMDBISENfUWY1MzN6MmR6RnpQZklpSkNuOHJYdXVSS2pmMlZON2pOM201NHY4WkRqaXE4WlF2WVNsRDVBZ19Wd0xsSw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Realizó estudiante estancia de investigación en Alemania El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "f9a2fb518353df98"
+ },
+ {
+  "titulo": "Llevarán “Titanique” a la pantalla grande",
+  "liga": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXVBMnU0ME1zRWZ0ckE1M1hVRHF1emNId00xLThXMko1VHlWYTRnbnVuWllxb0Jfa196b3NFeXVlX2lsczVBVkF4aWk3V3BFWllxUU5YcEhaWEhpQU44WjdrYWo4MTg3R0lrbWlLTnEyVDVRbDkzYWlONFExX0dmRG5mWERRSVFzR01OaEJkN014X05WQkwzcHdfQ0VmZ3Za?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Llevarán “Titanique” a la pantalla grande El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b08253ebbffc33ab"
+ },
+ {
+  "titulo": "Aprueba Congreso Ley de presupuesto de BC",
+  "liga": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNenNkeWljZXR1TERubGZrOGpqbEdYcldCSHpBX1pWTS1vYWZoS3J1TXBObHBuTXlfcTFmNDdtLWZjWC1RRE9RNm1nRndqdXV5YTVUWGdVbEhrMjRhWlZFQk9Za1BTbXJwSmxYak1iaU8yTzFpSEdXYTQzc2swRUI0NXliWURtZ004VVFrVHlFeGlkYkdRODhkblhZMzM?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Aprueba Congreso Ley de presupuesto de BC El Vigía",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": false,
+  "id": "5f58ad214954dbd9"
+ },
+ {
+  "titulo": "Dieron este año 180 mil servicios de salud en BC",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS3R3NE5Pa3ZaMHAtUEJmQnZ0QmNFLXQzdFVHa0lMZXZDOWxBYmc4cXJoaWZua2hCcDllU0dqUDdTaTdYaGYyNHB4WU01eDdQYms4LUlCZEo3RnZRbGFUVlZSOGkxNFE1ejdtVUp0M0J0WWRFcm1kT2xwYXdmc2UwLUxaYnMwSEpUZHZDT00zakwxUGk1d2Ruc0VPaXl2LUlENzRkVXNn?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Dieron este año 180 mil servicios de salud en BC El Vigía",
+  "temas": [
+   "Salud"
+  ],
+  "local": false,
+  "id": "79c8a2644058bb7f"
+ },
+ {
+  "titulo": "Clausuran depósito ilegal en ex ejido Ruiz Cortines",
+  "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeG8wT1MyOEw3VUZ0NVQxZVlJa0RjakZoVk5PbzdEVUdZSVJyR1BwTnZ5OVN4QVZsZmFIVVZSOXRLRXZ0cnRGaDVRVEZDMW5mVkUzNEVxUEl6R0FVVS1CWHVDNTRfYnlhR1BQVnlrU1o2RGpQQ3hWaVd4ZG5odXJtS1BwS3ZSeWVfc3djWldqN1h5STVIcFZJSzc3a1RUUVR1Y1dHcHFIQU1xQQ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Clausuran depósito ilegal en ex ejido Ruiz Cortines El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "454783bf597a3da4"
+ },
+ {
+  "titulo": "Panteón Rococó ve mismo panorama",
+  "liga": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYngwYW0wYWxjVlg1U1g0c0NuMFBoVk5QWXNfd3ZiSW9pRTgzSm1sYmdTYkNVOFhFOHliR0x4ODdENFhhcTd2VmpuTmt1SmxwQWxSdXM1TTlJN3NtazZLOVY0SFpqSEJtX2JrSm52N2JVMExKWXJ1ZG9LS2dCN1A3NnlTN2NKenBNYlh4YWpULTI5YW8tVjBZ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Panteón Rococó ve mismo panorama El Vigía",
+  "temas": [
+   "Cultura y tradiciones"
+  ],
+  "local": false,
+  "id": "2e10fac17c0c93e4"
+ },
+ {
+  "titulo": "Aprueban reforma para que FGE rinda cuentas",
+  "liga": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON3lzTXBaTG5RUEdoUnFmVFVsV0JaOXZXVXdkWk5sTFpsN1BkNmd5cjBaZ0RUdWNzaGFhTlJuVHU0QmpuR2U4RklFT2NyRXltcFBlUnlQcnJNTzk5UU5PTWRkYWhkcmhVVzhkYUpSVzZIRVVUSUlIWlRjd3BVeWlJbTR4Rk00WlFqSXBNckVINmc2NmJNUUZ4TTlBSXN6dzg?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Aprueban reforma para que FGE rinda cuentas El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "6824bc5dfeb14746"
+ },
+ {
+  "titulo": "Blindan Embajada de EU por protestas",
+  "liga": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU0EtQ2FmR3dYRXVBaEk0UVlxSGo0VzVvWU9lSkl0emwxTEdIWDVUcFF6WGo4SjN0dE5RazF4WUpFNHpfMDNrcVZLRkJWNG1vdzV4NTFnRXh1aWZDSWl4MUJCRF9HaVZmSkVZcXY1cUxxaTZoWlRZMmtfQUJOTGhrejVUb2NIaGN3YkJlMGZoY1IyX1hmSW1R?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Blindan Embajada de EU por protestas El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "750932f78244e2cf"
+ },
+ {
+  "titulo": "Supervisa Burgueño refugios temporales",
+  "liga": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzVvYW0xaTd6bXQyN2xjVGFuOGRyMkJ2TnllVGota0tLdFd4UWJrTlNaemVMRzZIdjY3b1BleDRsdU13QVRVZG53bzdBLV8zX002R1Z5Nkd1Wkk1SENOLUNDRkdLRlFoQV8zZ1Bpa1lVNEFaWGFCZUE3bE5Dc1A3ZTlQZm1RYWQ0eWpfdThMZHhPYVdvUnVKTA?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Supervisa Burgueño refugios temporales El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "41de48cacc7e77bb"
+ },
+ {
+  "titulo": "¡Al rojo vivo la lucha por liguilla!",
+  "liga": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQkdLa2V0aXVlMUVZbUxtZEFxQlJ5Q0JLN3lBbVdLODM0eE5JM3ZLTlN6ODM5MmJyNmg1OTBZb2JzMk1rTzl6SWxlenBBdjd1dEViMEdnaFY3M0JEYXdxbThsZlBlSmNzck9fdDJtUGhtNXFYZzNBSWl3c3p4dXJkZmg4Q0RKREQ5YjJWdzN1cHg2UHhy?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "¡Al rojo vivo la lucha por liguilla! El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "90c8d36751635c36"
+ },
+ {
+  "titulo": "Natanael Cano cumple casi tres meses en sobriedad",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV2JRRnBPc3dJdGJQb0h4SDZjT1VjYmVUUEZ6NDNHVlpiNVlvcEtzWDd5eS02WTBScjV6VXR5clZGUEFid1M5Q1BjQVVlYThSZ2NCc1psaFptUDBSYkRXaF9GTm9oQUVjS29Yckc1ZVBDMnRfMUxhSjVub00wY0U2OWUtZENkdV80eGlmS3hNZE5SYllWQ3d0b05VMzBXZElWTTBnc29HaVJ0Z1RnbEE?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Natanael Cano cumple casi tres meses en sobriedad El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b26243c5c33a0b11"
+ },
+ {
+  "titulo": "Cuando nuestras defensas se vuelven contra nosotros: la ciencia busca respuestas para el síndrome de Sjögren",
+  "liga": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSVN3MUxDNkV5MFBQVjM1SS1Fc3ZZb0VLbk1ubWE0a2w2R0Z4UEU0WEdGbC0yV3VOTmdPbEM1Z0RsOEZkbVEtQTltVzk1eDBVdl9mUWRhd2RIc3Nic194V3dXS0Utam9EcThIbTNKOFJwUVFINkg4R1hVVmNEbC12NGRGSlpBNmVzMUlUUEx5VU8ta3pPVFdLQjU1TDA0UDBleWRkRTBEYlZiRmpiNmgxWTIwVnl0WTg2ZEdzbnRGRG9WWnF6aklyb1FFSHdZLXJoU19vb1lseExKa1hKMGNGMXo2S1QtaWl1SmxteWN0cnJ4dTlCZEE?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Cuando nuestras defensas se vuelven contra nosotros: la ciencia busca respuestas para el síndrome de Sjögren El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "1a67108b06ffdaf4"
+ },
+ {
+  "titulo": "Chris Hemsworth agradece a fans casi dos décadas",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSXdCMEMySEltdm5rQW5WcUxIYjdHcWdNaWRIbXgya1UydWhRZzVRTUU0SUZKZjhZd1lQYTgzUjZ4WjNJMEpzdUNMdkwwZUJzWFVVenFDcTgzTzdVN1VxSzE5V2hLY0ZlY1FmUWpGdDVjcmlGMDJjd1V3enR4RFJDdzFjSERuWnVCWkNQZV9xYWtWaWZKcG9jcko0Z3JpeDJIUXVHYzdzZEZkVXlR?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Chris Hemsworth agradece a fans casi dos décadas El Vigía",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "e714d8b5f52c30d6"
+ },
+ {
+  "titulo": "Los récords que batió Kimi Antonelli en 2026",
+  "liga": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnZFdXBVSm1Cb0VKTnp2YUtnSGJnUFpBY2FxOHd2cndBbDJaUEVrN2JsYTdrQ25fX0t2ZEhoNk1DbUJzSGJ5dTRSY3o1OU9tVWRvc1BIQlpKZXdNVFk2bVVCTTM5cUJkNXg4QzJMZWQ1VWFuYU9Pempqd09LdVoxZk5pSkJMc0JqalRlRWFSVVpncjJILTVnMTNzSy1XYUV4b2c?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Los récords que batió Kimi Antonelli en 2026 El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "036c7e1c433c0e29"
+ },
+ {
+  "titulo": "Va Serrano por su tercera elección ¿Está inhabilitado?",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYkxhdHFacXprOW5ra3dENklvNVpkeTBBTmFFV3Jrel94SGhwWXg2NEFtTEF3alRCMlBnZkpNR2g2a05heWdvQ0p0OWZXanZUemtydFAzWjdHeGk3SlNGUEhzb0djQ0cxTVhRWHgwRUJOeXJaSTdtVFhPSWhxWkpYekctRWpWZGM1SWJoZGFyaF9IQWVOaEJ0TkV1eUNORHBnMmZqZ29XRGY2elEy?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Va Serrano por su tercera elección ¿Está inhabilitado? El Vigía",
+  "temas": [
+   "Proceso electoral"
+  ],
+  "local": false,
+  "id": "71451bbca9206241"
+ },
+ {
+  "titulo": "Ofrecen mediar por Cuba México, Brasil y Canadá",
+  "liga": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWdLX1d6R0lKRmxNS1MyNWhidTJpZDlyVnJzTGhEZ0hzVXd6MEl3Z3FvVWhJdklaT3NITEI3Q3prMFkyWmdKNEFUc0E0RjRjOVN5aGNZLS14R2M2RHItd1R5NHRubElHTEtWdjVIbW5fU1dMSXJMVldmRGxzcDFORUozZXZKT0F4ZzNPTGpRV0NOTTZaYlVrcDY2NEFKWHhEZ3Q5ZQ?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Ofrecen mediar por Cuba México, Brasil y Canadá El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "35a2fb8c63ce47c5"
+ },
+ {
+  "titulo": "Congreso: Entre polémicas y pendientes",
+  "liga": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcGZyT2RkZDhhN0dad0txTzBRdUlSWFpsRHJUOEd5QzVQNUh0QXZLUDFrYS1EN1AyU0g5XzlRZW1BTWI2cnhOR2o0NmxudGQ1SnBaLVlUOUhsNnNUdk1GeklSV1Vpd202eF9XeUxXd2lyTFhxeXBZTXdsNmRXMGNuRnpCWDRta05jSDdWTWJJS0JTREJlRVpv?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Congreso: Entre polémicas y pendientes El Vigía",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": false,
+  "id": "55e8740c0447f05d"
+ },
+ {
+  "titulo": "Muere Ana Gabriela Amato, esposa de Julián Quiñones",
+  "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWNybGt0VXE5M3hxdmFDYVVBNDRMb1M3LW9iLWFYU2FidXRhMEt3Q2o0VGVrT215b01MQnlPQ29QWl9ZLVQ0LXRIa1ZZckpITl9IZzdiSDlsZ0xVRWNURzVibTB2UnlKSUZ4TUtFYmctY2J1ODJLUlJTOFNTWmlsNENDbFhsamc1QlpibjBNOFU4dWtreUxrUzM5Mmx1Y0lXcDNaQ1NmcW5hZw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Muere Ana Gabriela Amato, esposa de Julián Quiñones El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "5a1698374e337ba2"
+ },
+ {
+  "titulo": "Misterios de la Baja",
+  "liga": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX0dhSkNkRVR2ci03bGZoWHltdlZkeW5KWXhPLVUtLVJrN0ZzVE1tT24tQllHZmdYUkkyQk5BdDk2bWNkRUJ2aFl5OTF4dUxiWHZFUFlTSEI4MllXTlVvWXJwV2J3OTA4X0dPRjZKd0RQNFd3Rzc0WExtWXd2M0g5c3ln?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Misterios de la Baja El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "7c3f04257bb9b285"
+ },
+ {
+  "titulo": "Daniel Radcliffe no quiere volver a ser “Harry Potter”",
+  "liga": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGlJMjh2VGZOelJiQUo0cFhRUmxIZFlyRkY4YzBpZXRaRElsN1A5Wmk4cWVKbUxJV0RxMkJmSUM1QkVrR2lrbnhscWlOcFQtb0xBUjNmRkxLQlVnT2NaSC1qZEk3VnFjcHRXeVE1c0F3d1ktYVVORC1QbWJuek9VUFBqNzJIQTVwcjVBSDhQQjVjUzFMN0FZU0phczEzZWZxd3czc0VVWHZjTVlITDRSekJR?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Daniel Radcliffe no quiere volver a ser “Harry Potter” El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c1d2aff19eb46f7a"
+ },
+ {
+  "titulo": "Britney defiende a Justin Timberlake",
+  "liga": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRU5yakh5QlBPaTl4cENTeXFUN2hTdlg3SE1wSkZqOHE0R3NKd1RYX1ZrT2VBX3hXbTBiY2YzdzJFNVJCTGVSbUZQRDROTmJ1RHRYNkxWZ003TG9LWmIyaC1sUVNrbkJ6WW5mQTJIQXJCMlQxQm8zZmFvZk1sZ0Vnc2VvWHpPLVZoUzY3Z2dPSV9JTnhUWS1PQlZvaTY?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Britney defiende a Justin Timberlake El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "6bd567681d2ddc4b"
+ },
+ {
+  "titulo": "2026: Las nuevas leyes federales y el país que viene",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmt2SXJ3bFItVGtJN0dPekNlZ3RsYjJ1SzNkSU9vcGJoelJfSWphX2dYblc2RlFBbWlCV1ktbENQejlZZkZDZGNCMTZvVVR5S0JQNjFwWTRuSDhkUVFjUEVCcjhabkZfZFlnUl9RUExvNDREYlBmU1ZyWVhzdXMteU5BdmRLakFTekdzOW5kNEZuZXFwYVpXTjdqWWQ0eENfZGhjVnV1MnFpSEk?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "2026: Las nuevas leyes federales y el país que viene El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "96a53f56e0be55f6"
+ },
+ {
+  "titulo": "Van mexicanos por Premios Score",
+  "liga": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRTIzMWNJd2Q4WjFDTXJ5Z0FyLXdJdU1LZ3d1TG9CNUZZeUxLYUZieW03anhuWTFLSGRYS2lUWDh4UzVyTFJYRXdidFY1VHY2VW9fa2k3T3pDUHFKVHFsUkhOQWNQb3pFaDduNkwwUEZleHlIMUx3VzZVVHoyNENFd1ZNTWFuTlFabXQwTGZqUV8?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Van mexicanos por Premios Score El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "ddfbdad425343392"
+ },
+ {
+  "titulo": "Acompañan 21 mil fans al Valencia en entrenamiento",
+  "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHc1NmRRYmtyaEJZOXZxYV9fOW9qV2lCWUFHdU05Q0VjVG5jeVNNOWY0Q2JjN29BUXJ3VllyeUJma1Zfclh3Um5POGpFU3JKNkZHZmk1X0ZNM1hGcm9QRWloTDZvbldJbEdYcFo5bU9nSHpoMTlnVjM0M0FSczhEaWF2VTRfaVBuYUNuem5UUlhzRHJUVXNBdXA1aEFIRmJhU3lYZ2RRRFN3dw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Acompañan 21 mil fans al Valencia en entrenamiento El Vigía",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": false,
+  "id": "7ec197be4fe126a2"
+ },
+ {
+  "titulo": "Preocupante cierre",
+  "liga": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iMlFPY3BWRHgwQ0tUNmFxZU91TGVuTllTbndfOVZ3eW1YVHF5Y05zal9US29CQzRoclRNaGhKRUF3cTRLSHc5VjRDblBEOTBBSkZVVmlYTlRCVXd2Yy1EWXZXSjJjUi1yZWFscGVGd1V4UUtpaG1ERWNucWxQeXc?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Preocupante cierre El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "f239db9a89c6ea8f"
+ },
+ {
+  "titulo": "Hospitalizan de urgencia a Lupillo Rivera en Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU01IZ0dCMjFDaDlhTkN4ekxkLWFMQWs5ckRYaTBtLTdUM21VOXFFcG9fRndvTFZsNzJvMU1ULWNxR0FxcEd2eHRDdE1hUlo0X1IybkRjN3FBb29yS1ZreE5qWElPVHZzZjJtQ1hhdGl5QTBHYm83dTdtWXl6TURxcmdhbzhpaXd5U3hCa2wzVm9uUXpMS1l2dy1VcG1HQ19ZQnlKek1DOW1WZEdxRzRMLWNwZHY?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Hospitalizan de urgencia a Lupillo Rivera en Monterrey El Vigía",
+  "temas": [
+   "Salud"
+  ],
+  "local": false,
+  "id": "604572cc668059dc"
+ },
+ {
+  "titulo": "Esperan milagro navideño para ascenso y descenso",
+  "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWHJhVEdEbmpYNmNucTM5SDlyNDJpZ0hURmkxb29zSldIMnhyNXUtRzBKdzdmMWFuNWhYZEVnMEtLMTJ4c09yd1JEVHVmTGJBV2NBdXF5NnFncDhTZFR5OV90VnlJbGFqMm5udEJDSS1ZVndpM3JnVFB1d085WWdWTEJWd2dWVVQ5UWthbWQtcUQ5eWxPV3dSZXkxRHZyLUtNZXoxMG5jaw?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Esperan milagro navideño para ascenso y descenso El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "22f8aa1750b53d83"
+ },
+ {
+  "titulo": "Llamado urgente de BC ante pronóstico de lluvias",
+  "liga": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUERzWGpHb0h3cWVpVHdzRUdvcms5SW04cXJCeXhoRE1ldVFjaUpscU1Gc3hrTHJEY0xjUTZEaURmVG1tSFd0c2laSUs5X20xMlhkSG5xM0poTWtPZ1k5RHJIeTBxZjJNYmpmeDRiQW8yeENzYy04eXdaVXhyVU5aSTc5X0t4R2dFN0N5T19SWFhTYnNGcjN4T3BIdFRkQnlVa2twSGZ3?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Llamado urgente de BC ante pronóstico de lluvias El Vigía",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "df4c39010b0c6db8"
+ },
+ {
+  "titulo": "Priorizan atención a la depresión y evitar suicidios",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcTk1TmxOUUU3MFU3QjZHRkNybDRkTGtPak55V1hqdEZCaDZiRm1saXZzdXMyc21fa0ZLRkhQOVNmY0VRbHl0R19CNl9uTEpYaVRIWUtYWE5KSjVqNjNZWWJ5Z3A3Q1Z1OTh6QUxLRGpuVlY1b0xaaU5MUzBrOFdpT3N6aWRjR3ctRUtIczlacXpVTGJ6UEw5TERZajNoSVZmdGo0SW43MGVFTFU?oc=5",
+  "medio": "El Vigía",
+  "publicada": "2026-12-29T02:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Priorizan atención a la depresión y evitar suicidios El Vigía",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b4c79935416d252c"
+ },
+ {
+  "titulo": "Rescata Fiscalía General del Estado a dos caninos durante cateo por maltrato animal en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VOHpUYlN1dzFHWW5GbnVtSlVzSzJJUDY5UW0tMFlnSGdtZjk0U2JabEtiTjQ0Z1VoU3dR?oc=5",
+  "medio": "Howl.Link",
+  "publicada": "2026-12-29T01:53:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Rescata Fiscalía General del Estado a dos caninos durante cateo por maltrato animal en Ensenada Howl.Link",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "20ccb8f22a834f15"
+ },
+ {
   "titulo": "Prepárese para lluvias durante toda la semana",
   "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hZzlnSTNkd1FkNlpxV2pBbzJadWhPcTd0R2lBX1hVekFQZEtVY0tBTHRDQndnQ014N1NJZnlYWWJUelo4b0pvdjZXNlEtOXRjcVlyS3ROTDRKRkk?oc=5",
   "medio": "Ensenada.net",
@@ -55,6 +940,20 @@
   ],
   "local": true,
   "id": "f1b72779b7af554b"
+ },
+ {
+  "titulo": "Priorizaron en 2026 la protección de infancias y adolescentes con programas de salud en Baja California",
+  "liga": "https://www.uniradioinforma.com/salud/priorizaron-2026-proteccion-infancias-adolescentes-programas-salud-baja-california-n921497",
+  "medio": "Uniradio Informa",
+  "publicada": "2026-12-29T00:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "Se han realizado 30 mil 114 evaluaciones del Desarrollo Infantil y 14 mil 587 talleres de estimulación temprana.",
+  "temas": [
+   "Salud"
+  ],
+  "local": true,
+  "id": "2b279dc8f537eb63"
  },
  {
   "titulo": "Baja California",
@@ -482,6 +1381,20 @@
   ],
   "local": true,
   "id": "2335d70efa79bacb"
+ },
+ {
+  "titulo": "Entre Teclas / Desafíos de 2027 para el campo mexicano",
+  "liga": "https://oem.com.mx/lavozdelafrontera/analisis/entre-teclas-desafios-de-2027-para-el-campo-mexicano-33758044",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2026-12-28T21:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2026-12-29T06:21:15-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "d73f3fe90919ae0f"
  },
  {
   "titulo": "Díaz-Canel encabeza marcha frente a Embajada de EE.UU. tras ataque a Cuba",
