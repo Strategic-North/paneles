@@ -1,12 +1,12 @@
 {
  "panel": "Nuevo León",
- "actualizado": "2026-12-29T19:33-06:00",
+ "actualizado": "2026-12-30T00:20-06:00",
  "corte": "2026-12-30",
  "ventana": [
   "2026-12-29T18:30-06:00",
   "2026-12-30T18:30-06:00"
  ],
- "total": 32,
+ "total": 151,
  "fuentes": [
   {
    "fuente": "El Norte",
@@ -21,7 +21,7 @@
   {
    "fuente": "ABC Noticias",
    "ok": true,
-   "notas": 180
+   "notas": 176
   },
   {
    "fuente": "Posta",
