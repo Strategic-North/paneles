@@ -18,11 +18,16 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 CDMX = timezone(timedelta(hours=-6))  # CDMX no tiene horario de verano desde 2022
-# Hora del corte (CDMX). Hasta el corte del 10.11.2026 fue a las 20:00; desde el del
-# 11.11.2026 es a las 18:30. El del 11.11 es de transición: del 10.11 20:00 al 11.11 18:30.
-CORTE_ANTERIOR = (20, 0)
-CORTE = (18, 30)
-CAMBIO_DE_CORTE = date(2026, 11, 11)
+# Hora del corte (CDMX) y desde qué corte rige cada una. Al cambiar, el corte del día del
+# cambio es de transición: del cierre anterior a la hora nueva.
+#   - hasta el 10.11.2026: 20:00
+#   - del 11.11.2026 al 30.12.2026: 18:30 (el del 11.11 va del 10.11 20:00 al 11.11 18:30)
+#   - desde el 31.12.2026: 18:00 (el del 31.12 va del 30.12 18:30 al 31.12 18:00)
+HORARIOS_DE_CORTE = [
+    (date(2026, 12, 31), (18, 0)),
+    (date(2026, 11, 11), (18, 30)),
+    (date.min, (20, 0)),
+]
 DIAS_RECIENTES = 3  # cuántos días hacia atrás se aceptan notas nuevas
 # Casi la mitad de los medios rechaza el User-Agent de Python: se usa uno de navegador.
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -226,7 +231,7 @@ def momento(nota):
 
 def fin_de_corte(dia):
     """Momento en que cierra el corte del día D (CDMX)."""
-    hora, minuto = CORTE if dia >= CAMBIO_DE_CORTE else CORTE_ANTERIOR
+    hora, minuto = next(h for desde, h in HORARIOS_DE_CORTE if dia >= desde)
     return datetime(dia.year, dia.month, dia.day, hora, minuto, tzinfo=CDMX)
 
 
@@ -236,7 +241,7 @@ def ventana_corte(dia):
 
 def dia_de_corte(cuando):
     """El corte del día D cubre del cierre del corte de D-1 al cierre del de D (CDMX):
-    de 18:30 a 18:30 desde el 11.11.2026; antes, de 20:00 a 20:00."""
+    de 18:00 a 18:00 desde el 31.12.2026 (ver HORARIOS_DE_CORTE)."""
     if cuando.tzinfo is not None:
         cuando = cuando.astimezone(CDMX)
     dia = cuando.date()
