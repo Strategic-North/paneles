@@ -1,12 +1,12 @@
 {
  "panel": "Baja California · Ensenada",
- "actualizado": "2026-12-30T21:01-06:00",
+ "actualizado": "2026-12-31T00:17-06:00",
  "corte": "2026-12-31",
  "ventana": [
   "2026-12-30T18:30-06:00",
   "2026-12-31T18:30-06:00"
  ],
- "total": 88,
+ "total": 140,
  "fuentes": [
   {
    "fuente": "El Vigía",
@@ -21,7 +21,7 @@
   {
    "fuente": "El Imparcial",
    "ok": true,
-   "notas": 4
+   "notas": 7
   },
   {
    "fuente": "Zeta Tijuana",
@@ -36,7 +36,7 @@
   {
    "fuente": "Uniradio Informa",
    "ok": true,
-   "notas": 57
+   "notas": 58
   },
   {
    "fuente": "Punto Norte",
@@ -45,8 +45,8 @@
   },
   {
    "fuente": "El Congresista",
-   "ok": true,
-   "notas": 30
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "fuente": "El Portavoz",
@@ -76,22 +76,22 @@
   {
    "fuente": "Google News: site:elvigia.net",
    "ok": true,
-   "notas": 93
+   "notas": 91
   },
   {
    "fuente": "Google News: site:bajanews.mx",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "fuente": "Google News: site:afntijuana.info",
    "ok": true,
    "notas": 100
   },
   {
+   "fuente": "Google News: site:afntijuana.info",
+   "ok": true,
+   "notas": 92
+  },
+  {
    "fuente": "Google News: site:zonanorte.mx",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "notas": 3
   },
   {
    "fuente": "Google News: site:nmas.com.mx/baja-california",
@@ -106,17 +106,17 @@
   {
    "fuente": "Google News: site:ensenada.net/noticias",
    "ok": true,
-   "notas": 31
+   "notas": 35
   },
   {
    "fuente": "Google News: site:ensenadahoy.com/noticias",
    "ok": true,
-   "notas": 1
+   "notas": 2
   },
   {
    "fuente": "Google News: Ensenada policías municipales detenidos",
    "ok": true,
-   "notas": 3
+   "notas": 6
   },
   {
    "fuente": "Google News: Ayuntamiento de Ensenada deslinda",
