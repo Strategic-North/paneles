@@ -18,15 +18,6 @@
   ],
   "feeds": [
     {
-      "medio": "El Vigía",
-      "feed": "https://www.elvigia.net/feeds/rss",
-      "sin_hora": true
-    },
-    {
-      "medio": "En Línea BC",
-      "feed": "https://www.enlineabc.com.mx/category/ensenada/feed/"
-    },
-    {
       "medio": "El Imparcial",
       "feed": "https://www.elimparcial.com/arc/outboundfeeds/rss/category/tij/ensenada/?outputType=xml"
     },
@@ -77,6 +68,10 @@
     {
       "q": "site:elvigia.net",
       "medio": "El Vigía"
+    },
+    {
+      "q": "site:enlineabc.com.mx",
+      "medio": "En Línea BC"
     },
     {
       "q": "site:bajanews.mx",
