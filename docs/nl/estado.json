@@ -1,6 +1,6 @@
 {
  "panel": "Nuevo León",
- "actualizado": "2026-12-31T18:19-06:00",
+ "actualizado": "2026-12-31T18:20-06:00",
  "corte": "2027-01-01",
  "ventana": [
   "2026-12-31T18:00-06:00",
@@ -70,8 +70,8 @@
   },
   {
    "fuente": "Google News: site:elhorizonte.mx",
-   "ok": true,
-   "notas": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "fuente": "Google News: site:telediario.mx Monterrey",
