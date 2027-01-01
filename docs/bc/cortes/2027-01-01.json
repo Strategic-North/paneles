@@ -1,5 +1,109 @@
 [
  {
+  "titulo": "Hombres armados asesinan a Gildardo en Culiacán durante festejo",
+  "liga": "https://elcongresista.mx/politica/sinaloa/asesinan-gildardo-culiacan-festejo-ano-nuevo",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T01:23:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T01:35:46-06:00",
+  "resumen": "Gildardo, de 42 años, fue asesinado a balazos en Culiacán durante la fiesta de Año Nuevo. Las autoridades investigan el crimen.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "8b2752f05893dc78"
+ },
+ {
+  "titulo": "Aseguran 46 máquinas tragamonedas y vehículos en Mazatlán",
+  "liga": "https://elcongresista.mx/politica/sinaloa/fge-Mazatlan-46-maquinas-tragamonedas",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T01:20:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T01:35:46-06:00",
+  "resumen": "La Fiscalía General de Sinaloa asegura 46 máquinas tragamonedas y vehículos durante un cateo en Mazatlán en operativo del 30 y 31 de diciembre.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "a80c6f560abd47c6"
+ },
+ {
+  "titulo": "México recibe 2027 con conciertos y shows de drones en todo el país",
+  "liga": "https://elcongresista.mx/politica/nacional/mexico-celebra-2027-con-eventos-drones",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T01:07:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T01:35:46-06:00",
+  "resumen": "Más de seis millones celebran la llegada de 2027 en México con música y espectáculos de drones y pirotecnia en diversas ciudades.",
+  "temas": [
+   "Deportes y espectáculos",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "b78529bc3ab1ebad"
+ },
+ {
+  "titulo": "Buscan a José Rubén Camacho Lara, desaparecido en Rancho Anapra",
+  "liga": "https://elcongresista.mx/politica/chihuahua/busqueda-jose-ruben-camacho-lara",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T00:55:51-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T01:35:46-06:00",
+  "resumen": "La familia de José Rubén Camacho Lara busca información sobre su desaparición en Rancho Anapra desde el 12 de octubre.",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "0f423405930f2db3"
+ },
+ {
+  "titulo": "Perspectivas económicas de México para 2027 son inciertas",
+  "liga": "https://elcongresista.mx/economia/perspectivas-economicas-mexico-2027",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T00:53:18-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T01:35:46-06:00",
+  "resumen": "Las proyecciones económicas de México hacia 2027 reflejan incertidumbre con un crecimiento de 1.9% y retos significativos.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": false,
+  "id": "05d1d21fa3531e0d"
+ },
+ {
+  "titulo": "Riu Hotels adquiere Grand Hyatt Barcelona por 300 millones de euros",
+  "liga": "https://elcongresista.mx/politica/nacional/riu-hotels-adquiere-grand-hyatt-barcelona",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T00:34:59-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T01:35:46-06:00",
+  "resumen": "Riu Hotels compra el Grand Hyatt Barcelona por 300 millones de euros, destacando un auge en la inversión hotelera de Cataluña.",
+  "temas": [
+   "Economía y empleo",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "066ca056a22bd633"
+ },
+ {
+  "titulo": "Mazatlán recibió 158 cruceros turísticos en 2026",
+  "liga": "https://elcongresista.mx/politica/sinaloa/mazatlan-recibio-158-cruceros-2026",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T00:25:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T01:35:46-06:00",
+  "resumen": "Mazatlán cerró 2026 con 158 cruceros turísticos y 567 mil pasajeros, un incremento significativo del 30% respecto a 2025.",
+  "temas": [
+   "Economía y empleo",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "925355358161d3ac"
+ },
+ {
   "titulo": "Coordina Gobierno de Baja California operativo con 4 mil 777 elementos ante lluvias de Año Nuevo",
   "liga": "https://elportavoznoticias.com.mx/coordina-gobierno-de-baja-california-operativo-con-4-mil-777-elementos-ante-lluvias-de-ano-nuevo/",
   "medio": "El Portavoz",
@@ -13,6 +117,20 @@
   ],
   "local": true,
   "id": "fdde88a85725a181"
+ },
+ {
+  "titulo": "Reconoce Centro de Integración Juvenil labor de su voluntariado en Tijuana",
+  "liga": "https://www.uniradioinforma.com/sociedad/reconoce-centro-integracion-juvenil-labor-su-voluntariado-tijuana-n921817",
+  "medio": "Uniradio Informa",
+  "publicada": "2027-01-01T00:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T01:35:46-06:00",
+  "resumen": "En el marco del Día Internacional del Voluntariado, Centros de Integración Juvenil destacó el compromiso social de sus voluntarios, entre ellos estudiantes de Psicología de IBERO Tijuana.",
+  "temas": [
+   "Educación"
+  ],
+  "local": true,
+  "id": "0131ffb44269fc27"
  },
  {
   "titulo": "Supervisa Gobierno del Estado instalación de albergues ante pronóstico de lluvias",
