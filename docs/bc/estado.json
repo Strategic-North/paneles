@@ -1,12 +1,12 @@
 {
  "panel": "Baja California · Ensenada",
- "actualizado": "2026-12-31T17:00-06:00",
- "corte": "2026-12-31",
+ "actualizado": "2026-12-31T18:04-06:00",
+ "corte": "2027-01-01",
  "ventana": [
-  "2026-12-30T18:30-06:00",
-  "2026-12-31T18:00-06:00"
+  "2026-12-31T18:00-06:00",
+  "2027-01-01T18:00-06:00"
  ],
- "total": 439,
+ "total": 1,
  "fuentes": [
   {
    "fuente": "El Vigía",
@@ -70,28 +70,28 @@
   },
   {
    "fuente": "Google News: Ensenada",
-   "ok": true,
-   "notas": 100
-  },
-  {
-   "fuente": "Google News: site:elvigia.net",
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "fuente": "Google News: site:bajanews.mx",
-   "ok": true,
-   "notas": 94
-  },
-  {
-   "fuente": "Google News: site:afntijuana.info",
+   "fuente": "Google News: site:elvigia.net",
    "ok": true,
    "notas": 100
   },
   {
+   "fuente": "Google News: site:bajanews.mx",
+   "ok": true,
+   "notas": 89
+  },
+  {
+   "fuente": "Google News: site:afntijuana.info",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "fuente": "Google News: site:zonanorte.mx",
    "ok": true,
-   "notas": 5
+   "notas": 7
   },
   {
    "fuente": "Google News: site:nmas.com.mx/baja-california",
@@ -105,8 +105,8 @@
   },
   {
    "fuente": "Google News: site:ensenada.net/noticias",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "notas": 31
   },
   {
    "fuente": "Google News: site:ensenadahoy.com/noticias",
@@ -120,13 +120,13 @@
   },
   {
    "fuente": "Google News: Ayuntamiento de Ensenada deslinda",
-   "ok": true,
-   "notas": 0
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "fuente": "Google News: Ensenada (detenido OR detienen) funcionario",
-   "ok": true,
-   "notas": 2
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ]
 }
