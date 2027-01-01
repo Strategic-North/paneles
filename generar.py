@@ -9,7 +9,9 @@ import html
 import json
 import re
 import sys
+import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -35,6 +37,10 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like
 MESES = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8,
          "sep": 9, "set": 9, "oct": 10, "nov": 11, "dic": 12}
 GNEWS = "https://news.google.com/rss/search?q={q}&hl=es-419&gl=MX&ceid=MX:es-419"
+# Google News responde 429 (demasiadas consultas) si las búsquedas llegan seguidas:
+# se deja una pausa entre búsquedas y se reintenta una vez tras una espera.
+PAUSA_GNEWS = 2  # segundos entre búsquedas de Google News
+ESPERA_429 = 20  # segundos antes del reintento si no viene Retry-After (máximo 60)
 
 RAIZ = Path(__file__).resolve().parent
 CONFIG = Path(sys.argv[1]) if len(sys.argv) > 1 else RAIZ / "config"
@@ -55,6 +61,26 @@ def leer_url(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=25) as r:
         return r.read()
+
+
+_ultima_gnews = 0.0
+
+
+def leer_google_news(url):
+    global _ultima_gnews
+    for intento in (1, 2):
+        espera = _ultima_gnews + PAUSA_GNEWS - time.monotonic()
+        if espera > 0:
+            time.sleep(espera)
+        try:
+            return leer_url(url)
+        except urllib.error.HTTPError as err:
+            if err.code != 429 or intento == 2:
+                raise
+            retry = (err.headers.get("Retry-After") or "").strip()
+            time.sleep(min(int(retry), 60) if retry.isdigit() else ESPERA_429)
+        finally:
+            _ultima_gnews = time.monotonic()
 
 
 def fecha(texto):
@@ -266,7 +292,7 @@ def recolectar(cfg, ahora):
         q = urllib.request.quote(g["q"] + " when:2d")
         # "local": true en la configuración, para medios locales cuyos titulares no nombran el lugar
         fuentes.append({"medio": g.get("medio"), "feed": GNEWS.format(q=q), "local": g.get("local", False),
-                        "etiqueta": "Google News: " + g["q"]})
+                        "etiqueta": "Google News: " + g["q"], "gnews": True})
     lugares = [sin_acentos(l) for l in cfg.get("lugares", [])]
     notas, estado = [], []
     for f in fuentes:
@@ -275,7 +301,7 @@ def recolectar(cfg, ahora):
         if f.get("anti_cache"):
             url += ("&" if "?" in url else "?") + "v=" + ahora.strftime("%Y%m%d%H%M")
         try:
-            crudo = leer_url(url)
+            crudo = leer_google_news(url) if f.get("gnews") else leer_url(url)
             tipo = f.get("tipo", "rss")
             if tipo == "sitemap":
                 nuevas = parsear_sitemap(crudo, f["medio"], ahora, f.get("filtro_url"))
