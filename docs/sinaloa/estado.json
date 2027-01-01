@@ -1,12 +1,12 @@
 {
  "panel": "Sinaloa",
- "actualizado": "2026-12-31T22:03-06:00",
+ "actualizado": "2027-01-01T00:15-06:00",
  "corte": "2027-01-01",
  "ventana": [
   "2026-12-31T18:00-06:00",
   "2027-01-01T18:00-06:00"
  ],
- "total": 52,
+ "total": 86,
  "fuentes": [
   {
    "fuente": "Noroeste",
@@ -100,8 +100,8 @@
   },
   {
    "fuente": "Noticiero Altavoz",
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "notas": 10
   },
   {
    "fuente": "Punto MX",
@@ -110,28 +110,28 @@
   },
   {
    "fuente": "Altavoz",
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "notas": 0
   },
   {
    "fuente": "Google News: site:debate.com.mx Culiacán",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "notas": 100
   },
   {
    "fuente": "Google News: site:debate.com.mx Mazatlán",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "notas": 100
   },
   {
    "fuente": "Google News: site:debate.com.mx \"Los Mochis\"",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "notas": 100
   },
   {
    "fuente": "Google News: Sinaloa",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "notas": 100
   }
  ]
 }
