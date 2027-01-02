@@ -1,12 +1,12 @@
 {
  "panel": "Sinaloa",
- "actualizado": "2027-01-01T18:03-06:00",
+ "actualizado": "2027-01-01T18:19-06:00",
  "corte": "2027-01-02",
  "ventana": [
   "2027-01-01T18:00-06:00",
   "2027-01-02T18:00-06:00"
  ],
- "total": 1,
+ "total": 3,
  "fuentes": [
   {
    "fuente": "Noroeste",
@@ -31,7 +31,7 @@
   {
    "fuente": "Luz Noticias",
    "ok": true,
-   "notas": 552
+   "notas": 555
   },
   {
    "fuente": "Los Noticieristas",
