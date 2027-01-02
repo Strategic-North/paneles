@@ -1,12 +1,12 @@
 {
  "panel": "Nuevo León",
- "actualizado": "2027-01-01T20:54-06:00",
+ "actualizado": "2027-01-01T21:42-06:00",
  "corte": "2027-01-02",
  "ventana": [
   "2027-01-01T18:00-06:00",
   "2027-01-02T18:00-06:00"
  ],
- "total": 57,
+ "total": 73,
  "fuentes": [
   {
    "fuente": "El Norte",
@@ -31,7 +31,7 @@
   {
    "fuente": "N+ Monterrey",
    "ok": true,
-   "notas": 17
+   "notas": 16
   },
   {
    "fuente": "Hora Cero",
