@@ -1,5 +1,666 @@
 [
  {
+  "titulo": "Asesinan a hombre en el Maclovio y Municipal detiene a responsable",
+  "liga": "https://puntonorte.info/2027/01/01/asesinan-a-hombre-en-el-maclovio-y-municipal-detiene-a-responsable/",
+  "medio": "Punto Norte",
+  "publicada": "2027-01-01T20:50:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Tijuana.- Un hombre fue asesinado a tiros la mañana de hoy lunes 1 de enero, al lado de un puesto de tamales de la carretera vieja a Tecate, en el ejido Maclovio Rojas. Alrededor de las 10:00 de la mañana, diferentes corporaciones de seguridad atendieron el reporte de detonacione",
+  "temas": [
+   "Seguridad",
+   "Movilidad"
+  ],
+  "local": true,
+  "id": "4f13a8675c7a4090"
+ },
+ {
+  "titulo": "Tijuana Luce Vacía tras Alerta de Inundaciones que se Extiende a Otras Zonas",
+  "liga": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMEhidkpiZjRHMXV3QXF6Y2QyZFRkbjdSWDZ6NzRtYnljdjZzc1FqMEdhSVhod3BKYzhmY3FkOGxOZnBmOWl0NUk5UEs4TlZWRDVfQ3Q2N1REVXJSRTVNZ1FZbG40NUJSYUZGT2tOQVItYS1PcHVNM05qbTVRLXRTazMyU1E0TjlzN2xYV3VpeC0yVW1YenY0ZWc3ckp2a2RUdENUMEdKbk5BLUVTSWg3TVhzc3JHdTM3QUltYmFmZTlQY3Q2aldMXw?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2027-01-01T20:38:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Tijuana Luce Vacía tras Alerta de Inundaciones que se Extiende a Otras Zonas N+",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "d2065ac1838cab57"
+ },
+ {
+  "titulo": "Nuevamente se inunda Bodega Aurrera del bulevar Casa Blanca",
+  "liga": "https://jornadabc.com.mx/principales/nuevamente-se-inunda-bodega-aurrera-del-bulevar-casa-blanca/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2027-01-01T20:32:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "El agua continuaba saliendo del interior de la tienda luego de que sus instalaciones quedaran anegadas por las precipitaciones La entrada Nuevamente se inunda Bodega Aurrera del bulevar Casa Blanca se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Agua"
+  ],
+  "local": true,
+  "id": "bb67cf777b207244"
+ },
+ {
+  "titulo": "SSPCM atendió 198 reportes durante lluvias entre inundaciones, socavones y caídas de poste en Tijuana",
+  "liga": "https://zetatijuana.com/2027/01/sspcm-atendio-198-reportes-durante-lluvias-entre-inundaciones-socavones-y-caidas-de-poste-en-tijuana/?utm_source=rss&utm_medium=rss&utm_campaign=sspcm-atendio-198-reportes-durante-lluvias-entre-inundaciones-socavones-y-caidas-de-poste-en-tijuana",
+  "medio": "Zeta Tijuana",
+  "publicada": "2027-01-01T20:28:13-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "-Entre los reportes, elementos de la SSPCM atendieron 28 caídas de poste, 38 reportes de árboles caídos o en proceso de caer, seis derrumbes y deslaves, tres socavones y 45 inundaciones",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "72117207aa87490f"
+ },
+ {
+  "titulo": "Desaparece hombre arrastrado por un arroyo en Ensenada; hay 20 viviendas incomunicadas",
+  "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxNanlJZ2xLcnp5dlRHdExzdlZpOTcyeEVOMHY3VlFOZHFpNi1Sang4NHdlMU5ja0lVTWJZM1IzT3RJLTMxRE1RdVhWTExHTFl4TGJjY0MwSjc0Umtmdklwejg5Njh1emhTQXFScGQyakJsUkdwMDR2bFBLd3VPbjR5MDc3blU0YlBhdzk0V0dsd0lfSndaWUpfUlhQMVQ5Zw?oc=5",
+  "medio": "Grupo Animal",
+  "publicada": "2027-01-01T20:23:48-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Desaparece hombre arrastrado por un arroyo en Ensenada; hay 20 viviendas incomunicadas Grupo Animal",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "a05cec03484272a4"
+ },
+ {
+  "titulo": "Vuelca camión de basura en la México-Puebla; reporte EN VIVO",
+  "liga": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYUpLeDJuYzJQUWVZYksyVVBoLXlxb25FeWxrcXJ3UmZDaWVMSVk1czh1SGZxZy12SUo4UC0wbFFPWldFRUVjSXJMa1l0SXdfZ2dMNnpTajIzUTBlSVFGUThjb3RQNDhTMHd0amliTkNaYnBrNnJaSTFyclF4czhneFlUbmF0YVk3Q18xX040cWxpeHlUTjFUaEU3WGZ1dXVsb21DNlFMb0RmdmtvWmNEVmpkX0ZTZGs0ZkVHSXFTQ1R5VXhGcjVWbnVreVBydmUtQ0FKTW1namNGYjlKTXh5ZmhmONIB9wFBVV95cUxOX05tY3o4SFZ5UTNfTk5qYi1GODhQdUFyOU9wSGxqY1hBVmo0ZEx5Z3dYZ1FxLTNMbnU3NVBSOGZMXzBHSkdEOW1UcFEwbkRVNDhvU3ZEdzJVdHpDMWduOHozNGNsR0daanA0UEc0YU5fSkwxanVmSDY5LTBvWTQ1X2pleTl5NmFPOE5UVEFNem5YTGxjdklnc2JBaVVIelpLV0RoNktJYjVncFNnY184LXNudEF6eklHb2xwN1B2QTlHaVU2dkVxVkV0Q05aVHVsb2p4MzlqdS1tV0htc2V1ZGtGM2VFUkRVWlZEYzFyc1RUMWZEbTFz?oc=5",
+  "medio": "TV Azteca",
+  "publicada": "2027-01-01T20:23:26-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Vuelca camión de basura en la México-Puebla; reporte EN VIVO TV Azteca",
+  "temas": [
+   "Accidentes",
+   "Servicios públicos"
+  ],
+  "local": false,
+  "id": "6db0ab9bf6346c9a"
+ },
+ {
+  "titulo": "CFE despliega cuadrillas para atender colonias sin luz en Tijuana",
+  "liga": "https://puntonorte.info/2027/01/01/cfe-despliega-cuadrillas-para-atender-colonias-sin-luz-en-tijuana/",
+  "medio": "Punto Norte",
+  "publicada": "2027-01-01T20:20:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Tijuana.- Cuadrillas de la Comisión Federal de Electricidad (CFE) trabajan para restablecer el suministro de energía eléctrica en colonias afectadas por las fuertes lluvias y vientos registrados en Tijuana y otros municipios de Baja California. El Gobierno del Estado informó que ",
+  "temas": [
+   "Clima",
+   "Gobierno del estado",
+   "Gobierno municipal",
+   "Servicios públicos",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "58aed53e89d9d3e5"
+ },
+ {
+  "titulo": "Autoridades atendieron 198 reportes derivados de las lluvias en cuatro horas en Tijuana",
+  "liga": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR2lLdHFDcm14Q2lySzRBSFNfLWJvZVV5RlE3TjcyMURPcUxpM3JJQWQyVHY2SzJJRnF1RTR2cXlUYzN3TFkzai1QMjlldFVnUDNEOVkyLTdVU05kRFlqb3dxcHhtTFcyUGdjUUgzeW00eGhPY3pjWjJtbjhlQkdQdGZ6RS1OTlRzLTFVbkFBbllOajI4aEl2Rm1HcF9xZkhpZXRWY3RqVXJrVWJxYlRUdTVEVk9icDV3a2FfRUV3Uy1mdDVHUEJhWWljaGVaM3JDZEg3Xw?oc=5",
+  "medio": "AFN",
+  "publicada": "2027-01-01T20:20:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Autoridades atendieron 198 reportes derivados de las lluvias en cuatro horas en Tijuana AFN",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "6b4e332fce65df6c"
+ },
+ {
+  "titulo": "Secretaría de Seguridad atendió 198 emergencias en 4 horas de lluvia en Tijuana: no se reportan heridos ni desparecidos",
+  "liga": "https://puntonorte.info/2027/01/01/secretaria-de-seguridad-atendio-198-emergencia-en-4-horas-de-lluvia-en-tijuana-no-se-reportan-heridos-ni-desaparecidos/",
+  "medio": "Punto Norte",
+  "publicada": "2027-01-01T20:14:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Tijuana.- La Secretaría de Seguridad y Protección Ciudadana Municipal (SSPCM) informó que entre las 11:00 y las 15:00 horas de este viernes se registraron 198 reportes relacionados con las lluvias. La Policía Municipal y el Heroico Cuerpo de Bomberos continúan desplegados para at",
+  "temas": [
+   "Seguridad",
+   "Gobierno del estado",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "48a64eebb6c4984e"
+ },
+ {
+  "titulo": "EU e Israel lanzaron un nuevo ataque contra Irán",
+  "liga": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlN5QjBjNDJyRTlKejUwOERRbWh3U29OcGJuM1NiMUJ1TTNSY1lkODdDRXZaWXpqa1NyRmVGYkFLVk9VX05NMm1haEtWV21YTzM5cW5NblFNaUxKdkNLWXBzM2wwN0hLNHU4NmJMcm9XWFZZUWZldUxSYVJfN1czWDh0ek9hR2pHaU1rWWJwMnpCWUxlc1pXTTZETnZEck9V?oc=5",
+  "medio": "AFN",
+  "publicada": "2027-01-01T20:07:44-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "EU e Israel lanzaron un nuevo ataque contra Irán AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "7f4cf00c8b6a3d8d"
+ },
+ {
+  "titulo": "Estos son los albergues por las lluvias en Tijuana: hay comida, regaderas y espacio para mascotas",
+  "liga": "https://puntonorte.info/2027/01/01/estos-son-los-albergues-por-las-lluvias-en-tijuana-hay-comida-regaderas-y-espacio-para-mascotas/",
+  "medio": "Punto Norte",
+  "publicada": "2027-01-01T20:05:26-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Tijuana.- El Ayuntamiento de Tijuana recordó a la ciudadanía que se habilitaron cuatro albergues temporales para las familias que se encuentren en situación de riesgo durante las intensas lluvias de Año Nuevo. Cada refugio fue acondicionado con camas ligeras, cobijas, alimentos, ",
+  "temas": [
+   "Gobierno municipal",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "b124e9cb8a3414fc"
+ },
+ {
+  "titulo": "Ayuntamiento de Tijuana coordina mesa con protección civil ante lluvias",
+  "liga": "https://jornadabc.com.mx/02_secundarias/ayuntamiento-de-tijuana-coordina-mesa-con-proteccion-civil-ante-lluvias/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2027-01-01T19:58:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Burgueño Ruiz exhortó a la población a permanecer en sus hogares, evitar traslados innecesarios, no cruzar corrientes de agua La entrada Ayuntamiento de Tijuana coordina mesa con protección civil ante lluvias se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Gobierno municipal",
+   "Agua",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "e6793ea1c901725e"
+ },
+ {
+  "titulo": "Lluvias y vientos dejan cierres viales, postes caídos y cortes de electricidad en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWdDdVZsb3FaVU9CWGxRZU5XODVtTVVtM0llOHYtX0hhUEQ1MjNhcWMzdmVkVm9jckE0aFVHYTlKQURwN3VHRWhfSTB3czdCMnMwSWJxdHFZLW5Qam8wcVpXdDNLbUdKbXJhN0ZNUDY1VnZBSGZTeXpWRFd4ZE1BZGN3a1hDNFpLbGs3emhhNkI1UzF4Z0h1YnplTmxoSkNMVlZoNnZPT1MtX0ZuakVXMnZwc0JQTEI5OW4zUm9JTQ?oc=5",
+  "medio": "Semanario ZETA",
+  "publicada": "2027-01-01T19:51:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Lluvias y vientos dejan cierres viales, postes caídos y cortes de electricidad en Ensenada Semanario ZETA",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "34d0897c557aacdc"
+ },
+ {
+  "titulo": "Despliega Guardia Nacional operativo de vigilancia en zonas de riesgo por lluvias en Tijuana y Rosarito",
+  "liga": "https://zetatijuana.com/2027/01/despliega-guardia-nacional-operativo-de-vigilancia-en-zonas-de-riesgo-por-lluvias-en-tijuana-y-rosarito/?utm_source=rss&utm_medium=rss&utm_campaign=despliega-guardia-nacional-operativo-de-vigilancia-en-zonas-de-riesgo-por-lluvias-en-tijuana-y-rosarito",
+  "medio": "Zeta Tijuana",
+  "publicada": "2027-01-01T19:44:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Alrededor de 300 elementos de la Guardia Nacional realizan recorridos de vigilancia y atención ciudadana en Tijuana, Rosarito y zonas aledañas, como parte del Plan DN-III-E, ante las afectaciones ocasionadas por las lluvias.",
+  "temas": [
+   "Seguridad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "7210c83bb93e8b60"
+ },
+ {
+  "titulo": "Bulevar Casa blanca y Bodega Aurrerá vuelven a inundarse",
+  "liga": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNGpiT0k5VUphM2ptdzJ1RkUxOUJWbDAtTjZvOUFqY0xvd3ZGV0FoVk45T3F2Z2tJTjRlYVM5WTR0bGo1WTh1blI1dEw4dC1hXzhOOFlraUlMa016YzB5Yk4wVGpOWWxiaGVYdjZrckFRWmE2TlNTaG50eXZUT3lOV21ReDluaXR6aUNSNW5lclJuT1ZSMXhaamhwMDhfUEszSU51Y2pTTlNuXzQ?oc=5",
+  "medio": "AFN",
+  "publicada": "2027-01-01T19:41:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Bulevar Casa blanca y Bodega Aurrerá vuelven a inundarse AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "16dc5f14eba48d96"
+ },
+ {
+  "titulo": "Municipal ayuda a empleados a evacuar pizzería en plaza inundada de la Bodega Aurrerá",
+  "liga": "https://puntonorte.info/2027/01/01/municipal-ayuda-a-empleados-a-evacuar-pizzeria-en-plaza-inundada-de-la-bodega-aurrera/",
+  "medio": "Punto Norte",
+  "publicada": "2027-01-01T19:41:09-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Tijuana.- Ante una nueva inundación del área de estacionamiento por las lluvias, agentes de la Policía Municipal ayudaron a evacuar a empleados de una pizzería de la plaza comercial del bulevar Casa Blanca donde se encuentra la Bodega Aurrerá que se inundó el 1 de diciembre. La S",
+  "temas": [
+   "Seguridad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "10b801d9ca2c9f00"
+ },
+ {
+  "titulo": "La costumbre de empezar de nuevo",
+  "liga": "https://www.uniradioinforma.com/columnas/la-costumbre-empezar-nuevo-n922299",
+  "medio": "Uniradio Informa",
+  "publicada": "2027-01-01T19:39:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Con la llegada del Año Nuevo surgen propósitos para mejorar hábitos, como hacer ejercicio, leer más, ahorrar, aprender otro idioma, cambiar de trabajo e incluso modificar aspectos del carácter.",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "0f7afbed0f3e482c"
+ },
+ {
+  "titulo": "Rescatan a cuatro adultos y un menor durante lluvias en Tijuana",
+  "liga": "https://elportavoznoticias.com.mx/rescatan-a-cuatro-adultos-y-un-menor-durante-lluvias-en-tijuana/",
+  "medio": "El Portavoz",
+  "publicada": "2027-01-01T19:36:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Autoridades de los tres órdenes de gobierno mantienen acciones de auxilio y atención a emergencias ante las lluvias y fuertes vientos que afectan a Baja California, principalmente en la zona costa. Entre... La entrada Rescatan a cuatro adultos y un menor durante lluvias en Tijuan",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "19e4fffdf92eb7fa"
+ },
+ {
+  "titulo": "TIJUANA: Vuelven a inundarse bulevar Casa Blanca y Bodega Aurrerá de El Águila",
+  "liga": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3ZNeF9LMDJ6U2JSRGdGeWhBRXN4bEtSN3VOUW0wYXZGZGV4U0lJalI5cHRjQnZCd1ZkZEVyXzN0dWZYdVpQeGx4QmxwZGQyWE9qQlBjWU5rRTZ2ci16ODhLcGwtMFBmQ0RhLU9zU0M5eWgtd0xNR1U2eGFVeUtlVnFpeDlUUS1jeGFPYXFiMER3WXB6LXItSzh0c2VCWkQwdkh6dzd1RVhDbmdRT25FY3dxTQ?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2027-01-01T19:36:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "TIJUANA: Vuelven a inundarse bulevar Casa Blanca y Bodega Aurrerá de El Águila Baja News",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "e876659416e47977"
+ },
+ {
+  "titulo": "Pide Gobierno de Baja California no bajar la guardia ante intensificación de lluvias en zona costa",
+  "liga": "https://elportavoznoticias.com.mx/pide-gobierno-de-baja-california-no-bajar-la-guardia-ante-intensificacion-de-lluvias-en-zona-costa/",
+  "medio": "El Portavoz",
+  "publicada": "2027-01-01T19:32:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Ante el pronóstico de lluvias de mayor intensidad durante la tarde de este viernes, el Gobierno de Baja California exhortó a la población a mantener las medidas de prevención, permanecer en lugares... La entrada Pide Gobierno de Baja California no bajar la guardia ante intensific",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "470a36f1096d8d6a"
+ },
+ {
+  "titulo": "Advierte Gobierno de Tecate multas de hasta 12 mil pesos por ignorar cierres preventivos",
+  "liga": "https://elportavoznoticias.com.mx/advierte-gobierno-de-tecate-multas-de-hasta-12-mil-pesos-por-ignorar-cierres-preventivos/",
+  "medio": "El Portavoz",
+  "publicada": "2027-01-01T19:22:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "El Gobierno de Tecate advirtió que las personas que no respeten los cierres de vialidades y dispositivos de seguridad instalados ante las lluvias podrían recibir multas de entre 4 mil y 12... La entrada Advierte Gobierno de Tecate multas de hasta 12 mil pesos por ignorar cierres ",
+  "temas": [
+   "Movilidad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "b107ad7254cebcc7"
+ },
+ {
+  "titulo": "Lluvias dejan postes caídos, viviendas inundadas y vialidades cerradas en Rosarito",
+  "liga": "https://zetatijuana.com/2027/01/lluvias-dejan-postes-caidos-viviendas-inundadas-y-vialidades-cerradas-en-rosarito/?utm_source=rss&utm_medium=rss&utm_campaign=lluvias-dejan-postes-caidos-viviendas-inundadas-y-vialidades-cerradas-en-rosarito",
+  "medio": "Zeta Tijuana",
+  "publicada": "2027-01-01T19:22:13-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Tras cinco horas de lluvia, autoridades reportaron viviendas inundadas, vehículos arrastrados por corrientes, postes y árboles caídos, socavones y cierres viales en distintos puntos de Playas de Rosarito. También se habilitó un refugio temporal para familias afectadas.",
+  "temas": [
+   "Movilidad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "ea6d8dc6b0678a7b"
+ },
+ {
+  "titulo": "Vientos tiran poste de la CFE encima de un camión y se va la luz en Cañadas del Florido",
+  "liga": "https://puntonorte.info/2027/01/01/vientos-tiran-poste-de-la-cfe-encima-de-un-camion-y-se-va-la-luz-en-canadas-del-florido/",
+  "medio": "Punto Norte",
+  "publicada": "2027-01-01T19:17:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Tijuana.- Las fuertes ráfagas de viento de más de 40 kilómetros por hora derribaron dos postes de la Comisión Federal de Electricidad (CFE) en la colonia Cañadas del Florido, dejando a varias casas del área sin el servicio de energía eléctrica. Fue la mañana de este viernes 1 de ",
+  "temas": [
+   "Clima",
+   "Servicios públicos"
+  ],
+  "local": true,
+  "id": "7f5d244678c0192b"
+ },
+ {
+  "titulo": "Evacuan a trabajadores de pizzería por inundaciones en Tijuana",
+  "liga": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQnltRFhOVHVBY2JaYUg1ZUltaXVkODRqWGxNUW1fTnFUX0ZtYnFNNHN2M0g2aUZGNmhUbEZNQzNhQlhUYlpPTlBjVlpBanlUcXNac0N4OTl3NFNITTdmTDFxMFZoNjAwWGstdFVNSGg0UFZZLTdpek9CeUptX3dHV2E3VFJ6Q1lCcGNZaHk0MU96eU9kNE02bF8tS29RWWc?oc=5",
+  "medio": "BajaNews",
+  "publicada": "2027-01-01T19:17:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Evacuan a trabajadores de pizzería por inundaciones en Tijuana Baja News",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "8a818586766dfbf7"
+ },
+ {
+  "titulo": "Lluvias y vientos en Ensenada provocan cierres viales, caída de postes e inundaciones",
+  "liga": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc0k5T0RKekRFWVpjU3YxeEE4ZTZZV0dfczZEODZZTVI3TDFDRE1NRkVoVG85U0pZb3NyRjBHczlpTVE3VmJ2bWpvTWZvNzBwWDNqNDB4bXpuUzh2RURqVzVzZ2pVZUIzUnY0bTVIU0dtdnBzWXg0a2NjU2g3Rk1EcjRIZk4teUpfLU93S3VfRG9CVlBDWlE5NWlXMEZHOFRFTjNfbnNQNUd1Y01naExLdVBqUWpHQ25BU2hnM3BLYVNaZXdfZENZc3cxQTBEMG8yaXNIWDJVUFdnQnJZ?oc=5",
+  "medio": "Debate",
+  "publicada": "2027-01-01T19:14:40-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Lluvias y vientos en Ensenada provocan cierres viales, caída de postes e inundaciones Debate",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "7e4a31c54a232e67"
+ },
+ {
+  "titulo": "Baja California Sur",
+  "liga": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZT2VIMWVGNm9DUVh1NUR2QXZUNlZPZWtCMG5MSThZU1VwNUlib1FIWjVGUkNyWW1oNU5fYXdNLXBzWjg0T3RKeGZBVnp3cjNNS3k0bGlOcHFyTWNKeUlV?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2027-01-01T19:12:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Baja California Sur N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "827fb4f402260df8"
+ },
+ {
+  "titulo": "ENSENADA: Encharcamientos y postes caídos, entre las primeras afectaciones por lluvias",
+  "liga": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lNNXdjSjhuamlfOUVxWk9NVVhtbGQ2S0VKWEZCZUJZM1owcVIyVTQ2UGlaWTRpUU9naHFoNmJmZVQtSGUtOEtTNnpONzFUcVhkQUlvQkJMS01SVE1fWGtLUk9oak83ckR0Tk5ReHNuNGFHZU0zbUhPTlNCTkxNZkRnZGdaVDg1RlJqTF9kZXFfY2ptQlJ1Mi1IUEUtSG1NaWlaczV1Q2ljdWlZVVZPSktnOS1ia2N3RXBicg?oc=5",
+  "medio": "Baja News",
+  "publicada": "2027-01-01T19:06:36-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "ENSENADA: Encharcamientos y postes caídos, entre las primeras afectaciones por lluvias Baja News",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "3c0f10283f55c385"
+ },
+ {
+  "titulo": "Sin reporte de daños, por el momento, en la colonia Gabilondo",
+  "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcldBUkliaFpDTUFuN2VTaU5EOEdMRVN2QWhnUzItaE9VSkszRlA0bmRUdVA0akxtMTFmdnZMa2lDd1Y3WnYtc1lERmpDRS1QM3dIc0NsTG1EQVZkUjhFLURXb1BreS16UDdSSWhoY2ZWUzRuNTBkNXk5UG1zUnh3c0lGMFBCRHNkdHV6MC1YM21wOFdieGRCQ0s4SWpiZ1lfbm5kN2VDSnprSXVIdkc0?oc=5",
+  "medio": "AFN",
+  "publicada": "2027-01-01T19:06:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Sin reporte de daños, por el momento, en la colonia Gabilondo AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "9a208506c761f8b7"
+ },
+ {
+  "titulo": "VIDEO | Cohete ‘Chiflador’ Falla y Explota Frente a Persona; ¿Qué Pasó?",
+  "liga": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2o2RTN5SzR2bWNhMllmenRIOGdWTkIteVI5NklwUWYzdV9OZExtSlpDRjVVcGR2RmNwQ0c0RHpOODlLLVgtazlnNjFUN3ZpSldEQ2lHUDl5OC1GUDM3UXZNU24ydFpwRDZDVlRVVVBIdUVxNWxIa2dxWlpFTzZyWFdjVk5jc0wwMnRURU1SV05lZjFFSHZubVo0U2Y2Rk05cG1LemZIWFBNZHBBODlBZzk1TTFGdmN6?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2027-01-01T19:01:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "VIDEO | Cohete ‘Chiflador’ Falla y Explota Frente a Persona; ¿Qué Pasó? N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "87262a418aaa417c"
+ },
+ {
+  "titulo": "Muere joven tras estrellarse contra poste en bulevar Lázaro Cárdenas en Mexicali",
+  "liga": "https://zetatijuana.com/2027/01/muere-joven-tras-estrellarse-contra-poste-en-bulevar-lazaro-cardenas-en-mexicali/?utm_source=rss&utm_medium=rss&utm_campaign=muere-joven-tras-estrellarse-contra-poste-en-bulevar-lazaro-cardenas-en-mexicali",
+  "medio": "Zeta Tijuana",
+  "publicada": "2027-01-01T18:59:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Un joven de 27 años perdió la vida durante las primeras horas del viernes 1 de enero, luego de que el vehículo que conducía se impactara contra un poste de alumbrado público ubicado en el camellón central del bulevar Lázaro Cárdenas, en Mexicali.",
+  "temas": [
+   "Servicios públicos"
+  ],
+  "local": true,
+  "id": "49777a166a2916ac"
+ },
+ {
+  "titulo": "Gobierno de Tecate pide respetar cierres viales y señalamientos preventivos ante las lluvias",
+  "liga": "https://www.uniradioinforma.com/gobierno/gobierno-tecate-pide-respetar-cierres-viales-senalamientos-preventivos-lluvias-n922297",
+  "medio": "Uniradio Informa",
+  "publicada": "2027-01-01T18:59:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Se pidió a la población no retirar ni cruzar los cordones, conos y dispositivos de seguridad instalados para prevenir accidentes y proteger a las familias.",
+  "temas": [
+   "Accidentes",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "e8ff7b3ed100ac2b"
+ },
+ {
+  "titulo": "Policía Municipal apoya la evacuación de trabajadores de una pizzería en la colonia Baja Maq El Águila",
+  "liga": "https://www.uniradioinforma.com/gobierno/policia-municipal-apoya-evacuacion-trabajadores-una-pizzeria-colonia-baja-maq-aguila-n922295",
+  "medio": "Uniradio Informa",
+  "publicada": "2027-01-01T18:57:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Los agentes acudieron a las calles Casablanca y Águila Coronada, en la colonia Baja Maq El Águila, y acercaron la patrulla al comercio para facilitar la salida del personal.",
+  "temas": [
+   "Seguridad",
+   "Economía y empleo",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "2ee2733ec9f0cd5b"
+ },
+ {
+  "titulo": "Evacuan a empleados de pizzería por inundación en Tijuana",
+  "liga": "https://zetatijuana.com/2027/01/evacuan-a-empleados-de-pizzeria-por-inundacion-en-tijuana/?utm_source=rss&utm_medium=rss&utm_campaign=evacuan-a-empleados-de-pizzeria-por-inundacion-en-tijuana",
+  "medio": "Zeta Tijuana",
+  "publicada": "2027-01-01T18:55:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Los empleados del establecimiento, ubicado en inmediaciones de las calles Casablanca y Águila Coronada, tuvieron que ser evacuados debido a la acumulación de agua generada por las lluvias de este 1 de enero",
+  "temas": [
+   "Agua",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "f253312b24a9edf5"
+ },
+ {
+  "titulo": "Brinda la DSPM apoyo a 11 turistas extranjeros ante las lluvias",
+  "liga": "https://www.uniradioinforma.com/gobierno/brinda-dspm-apoyo-11-turistas-extranjeros-lluvias-n922293",
+  "medio": "Uniradio Informa",
+  "publicada": "2027-01-01T18:55:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Entre las personas auxiliadas se encontraban menores de edad y una persona adulta mayor.",
+  "temas": [
+   "Economía y empleo",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "97acba1036a55c68"
+ },
+ {
+  "titulo": "Tormenta provoca caída de postes, inundaciones y cierres viales en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbzhrTWd2MTBOMVE4ZE8zMXVWdVh4QjMwX1NMb2JRSzdjM2gxWVc1Q3A5ZnJuZ3F2ZWQ0WHh4bFlnSmxsWW05VFZPWVNmZXYtVFRSVlVZdWs3bGlId0lnZ003Z1pTNWdtLVRKSEw0Z3d5Qk5rOURxMjh0VmNycVVYaFI4TjRxUExqVlZ3OGFOZjlOX01LbUNqYnVteW16eGt3LTBfSnJJOUZCVHVwLWRPTWN6Zkw4eFZPZFhmSVNDTGk?oc=5",
+  "medio": "El Sol de México",
+  "publicada": "2027-01-01T18:52:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Tormenta provoca caída de postes, inundaciones y cierres viales en Ensenada El Sol de México",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "ba37ca6ad02b1734"
+ },
+ {
+  "titulo": "Inzunza difunde mensaje de año nuevo desde Badiraguato, en medio de la acusación por narcotráfico en EU",
+  "liga": "https://zetatijuana.com/2027/01/inzunza-difunde-mensaje-de-ano-nuevo-desde-badiraguato-en-medio-de-la-acusacion-por-narcotrafico-en-eu/?utm_source=rss&utm_medium=rss&utm_campaign=inzunza-difunde-mensaje-de-ano-nuevo-desde-badiraguato-en-medio-de-la-acusacion-por-narcotrafico-en-eu",
+  "medio": "Zeta Tijuana",
+  "publicada": "2027-01-01T18:47:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "El senador sin partido permanece en el Senado hasta 2030 y enfrenta una solicitud de desafuero con 23 mil firmas",
+  "temas": [
+   "Seguridad",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "1da262e5ed8ef947"
+ },
+ {
+  "titulo": "Advierte Comice TTR un 2027 de mayores costos y desafíos para la industria de la construcción en Baja California",
+  "liga": "https://www.uniradioinforma.com/sociedad/advierte-comice-ttr-2027-mayores-costos-desafios-industria-construccion-baja-california-n922074",
+  "medio": "Uniradio Informa",
+  "publicada": "2027-01-01T18:45:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Las reformas laborales, el encarecimiento de los costos de obra, la competencia de empresas foráneas y la falta de mano de obra calificada serán los principales desafíos del sector.",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "e20b11a9cf922899"
+ },
+ {
+  "titulo": "Vehículos quedan atrapados en inundación bajo puente del Libramiento Rosas Magallón",
+  "liga": "https://jornadabc.com.mx/principales/vehiculos-quedan-atrapados-en-inundacion-bajo-puente-del-libramiento-rosas-magallon/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2027-01-01T18:38:06-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Según uno de los afectados, su vehículo presentó una falla mecánica al cruzar la corriente, lo que lo dejó atrapado La entrada Vehículos quedan atrapados en inundación bajo puente del Libramiento Rosas Magallón se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "8830e13674c10fbd"
+ },
+ {
+  "titulo": "Alexa Zuart regresa a Tijuana con “Me Mando Sola”",
+  "liga": "https://zetatijuana.com/2027/01/alexa-zuart-regresa-a-tijuana-con-me-mando-sola/?utm_source=rss&utm_medium=rss&utm_campaign=alexa-zuart-regresa-a-tijuana-con-me-mando-sola",
+  "medio": "Zeta Tijuana",
+  "publicada": "2027-01-01T18:37:01-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "La comediante mexicana ofrecerá dos funciones de su espectáculo de stand up los próximos 29 y 31 de enero en Marko Disko, donde, con humor se burlará de experiencias personales y situaciones de la vida cotidiana.",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "2d78b1a0378fb9df"
+ },
+ {
+  "titulo": "Policía Municipal ayudaron a evacuar a trabajadores de una pizzería por riesgo de inundación",
+  "liga": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb3hLTUVOb1g2WThZLUFRQnBNbHM3X3dIdmlpZHVWNVhYUkZiQzhzZUpOVjBVdGlyX1BIOERsV0FQdjNyZGtoTE5va2FYbjF6YlkzZTNzRXhBYjhmSFYtTzFaekdoY19sSFZhR2JWb1lZdHVEZHFwOFVpYl9LZi1tZjNTamlUbHg5d253NVZTMWtIQ243LVdaZS11Wm5DblRiMDg4LVRVRlZmV2p5OGZMaV9TejZ5Rlh6NDY4enhsMWM1N0VRVFllSzJNMzRZOGlRemt6cURNaU1MeGs?oc=5",
+  "medio": "AFN",
+  "publicada": "2027-01-01T18:35:04-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Policía Municipal ayudaron a evacuar a trabajadores de una pizzería por riesgo de inundación AFN",
+  "temas": [
+   "Seguridad",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "7a640f585f402378"
+ },
+ {
+  "titulo": "Evacuan a Empleados de Pizzería Tras Inundación en Tijuana, BC",
+  "liga": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZU9IbG1kbnFDbWNGaHpjRms4eHhGRVgzTW8wODdVWUx2ZDI0SktJTkQ1YnpxZmY5U0VxRmJNNkV0d01rQkluUmZWc3VseGN3SjVVeU1Lbk5OMVFsbFdQZDU5TGhUdnlxY1lLYkJIdW1IWlk3eTZKb3dQeHJxODk2M0JTVlhocU9BVlpDNG9HX01IQ1ZuZW1QM0FWV2FoMlp3U0xJRjktRUh0V2JEZXd4TDhHWG94cHU3S3BuQWZPU2FMYjB0N0VHeE1aRnFGUQ?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2027-01-01T18:33:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Evacuan a Empleados de Pizzería Tras Inundación en Tijuana, BC N+",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "b1d28ba113a9baa6"
+ },
+ {
+  "titulo": "Auxilian a 11 Turistas de Estados Unidos Durante Tormenta en Ensenada, Baja California",
+  "liga": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSDZvdG1yWTFpQWdZVjREZHFhUUlzdFdmRzV6dlk0U0c3T1RqNU81a2EwWnJWNHJ4Q1VKakk3bFBIZWdtMERxaWhGWVgwWF9QOW9YSUVraEJJOUpYRUJaYWMtX3BCVnBmdW1wUlMyZkhOaHY2ejVlNzBaMkl4UUhma3NTMklQZGR5LWhrWF8xUkoyWnJabFg1UUFBV3hTdGwxV05VMWlERFp6OHA4U1FVbDZuOW5YSHhIX2lZZkFfMDZKR1NjSEk2dlBvUlNOMXhI?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2027-01-01T18:27:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Auxilian a 11 Turistas de Estados Unidos Durante Tormenta en Ensenada, Baja California N+",
+  "temas": [
+   "Economía y empleo",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "99fe13895941f1b5"
+ },
+ {
+  "titulo": "Caen dos postes en Punta Banda; vecinos acusan omisión de la CFE tras reportes previos",
+  "liga": "https://zetatijuana.com/2027/01/caen-dos-postes-en-punta-banda-vecinos-acusan-omision-de-la-cfe-tras-reportes-previos/?utm_source=rss&utm_medium=rss&utm_campaign=caen-dos-postes-en-punta-banda-vecinos-acusan-omision-de-la-cfe-tras-reportes-previos",
+  "medio": "Zeta Tijuana",
+  "publicada": "2027-01-01T18:26:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Habitantes de la calle B. Botaris aseguran que reportaron durante meses la inclinación de uno de los postes, sin recibir atención. El desplome dañó viviendas, una reja y un vehículo, además de interrumpir el suministro eléctrico.",
+  "temas": [
+   "Servicios públicos"
+  ],
+  "local": true,
+  "id": "2f311c164902b5c1"
+ },
+ {
+  "titulo": "Policías municipales trasladan a 11 turistas estadounidenses a la terminal de cruceros durante las lluvias en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWXBLdjg2eTl6SjNsSUhHaFRpblhlS0I0RHU4VllZdV9weTFidjV5S0NIT3dZSUp2UWs2ODJBSldVa290REJnWWpsN1BxRVE0YzlUelU5VlZ3aXB3RVR2cmpPUDhDYVpJdFVPbWthb1ZHenI5Y2RVRXRoZE1FWUxyT05CYXVkZ2dVOGt0S3gtSjdIT0dlaGljTExqRFFLQ1lQQ2VoNU5pMXRDVkZTVjJFUkhvMHc5S3pzNnBGY0ZvTUlIZ2JONkJEOXFON19hSEpGaC1qUGNuUmc3TzZDWVpQRERvTTMxem4wbU5CMWxPcjhtaWQza19McHJpOEZmOWtI0gGbAkFVX3lxTFBDZFkzbzVEVllCMzlEMGpXcElmSHAwNnQtRy05VnBEOXZRR196YVBSTjlVNjZLVzZaNE14Zmx6bUZCUG13MWlPSU9jS2Q0bXFNWnJYbHhRWlBzN2dMN3RySjdIYkR4VkdRR3YwYy1jVFVObTNzZVJkVy1GenJ0OE1pZXMzRlFVYkdDbGh4enNlMmJhaVRsNEpZb1lYN2g3S2tDcjZYNmt0MTdOVWpSZDdXUFNvOTlBb1Vkcl9wTWx4OWsyYm5PYUFYUWZUMzREazdKVVhvR0NQaS1FSk5HMjFLY3dBUXZhWFpWMzJVa1B3Zk1RbGNJTEFrT1daYm9WNHBhN0gwMVN6N1NQTmtZd2hFTzJmNElfMXpCUTA?oc=5",
+  "medio": "El Imparcial",
+  "publicada": "2027-01-01T18:24:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Policías municipales trasladan a 11 turistas estadounidenses a la terminal de cruceros durante las lluvias en Ensenada El Imparcial",
+  "temas": [
+   "Seguridad",
+   "Economía y empleo",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "5622697a508ce200"
+ },
+ {
+  "titulo": "Dejan lluvias y vientos inundaciones, caída de postes y cuatro cierres viales en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNWFsb29FR0RMV1RXaUJBY09kUUhxVWtnZVMyaThBZjBuRVBXbmVOdlVGSXF0QkE1bEpmOEI1akpwMEZsSXE3eXYxbmdkR0ZkYl9feS1fWkl5cGgtMnh6bElaSWZCNHlTSkVLUWUyd24tRjJ5LWs0M3RrTXFBS0VUUFZqTHU2SVhzM1IxaklJbFdEbmRlRXhqNEYya0k2ZHZicHU3S1VoZDUydl84c1owZkVlNUxTNGMzYWc?oc=5",
+  "medio": "AGP Noticias",
+  "publicada": "2027-01-01T18:24:14-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Dejan lluvias y vientos inundaciones, caída de postes y cuatro cierres viales en Ensenada AGP Noticias",
+  "temas": [
+   "Clima",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "2f152bfab2a0e966"
+ },
+ {
   "titulo": "EU e Israel lanzan nueva ofensiva contra Irán y Teherán responde con misiles",
   "liga": "https://zetatijuana.com/2027/01/eu-e-israel-lanzan-nueva-ofensiva-contra-iran-y-teheran-responde-con-misiles/?utm_source=rss&utm_medium=rss&utm_campaign=eu-e-israel-lanzan-nueva-ofensiva-contra-iran-y-teheran-responde-con-misiles",
   "medio": "Zeta Tijuana",

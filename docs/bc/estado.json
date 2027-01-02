@@ -1,12 +1,12 @@
 {
  "panel": "Baja California · Ensenada",
- "actualizado": "2027-01-01T18:19-06:00",
+ "actualizado": "2027-01-01T20:54-06:00",
  "corte": "2027-01-02",
  "ventana": [
   "2027-01-01T18:00-06:00",
   "2027-01-02T18:00-06:00"
  ],
- "total": 16,
+ "total": 61,
  "fuentes": [
   {
    "fuente": "El Vigía",
@@ -36,7 +36,7 @@
   {
    "fuente": "Uniradio Informa",
    "ok": true,
-   "notas": 57
+   "notas": 58
   },
   {
    "fuente": "Punto Norte",
@@ -45,8 +45,8 @@
   },
   {
    "fuente": "El Congresista",
-   "ok": true,
-   "notas": 30
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "fuente": "El Portavoz",
@@ -76,7 +76,7 @@
   {
    "fuente": "Google News: site:elvigia.net",
    "ok": true,
-   "notas": 46
+   "notas": 47
   },
   {
    "fuente": "Google News: site:bajanews.mx",
@@ -86,42 +86,42 @@
   {
    "fuente": "Google News: site:afntijuana.info",
    "ok": true,
-   "notas": 66
+   "notas": 63
   },
   {
    "fuente": "Google News: site:zonanorte.mx",
    "ok": true,
-   "notas": 6
+   "notas": 5
   },
   {
    "fuente": "Google News: site:nmas.com.mx/baja-california",
    "ok": true,
-   "notas": 52
+   "notas": 56
   },
   {
    "fuente": "Google News: site:milenio.com Ensenada",
    "ok": true,
-   "notas": 5
+   "notas": 6
   },
   {
    "fuente": "Google News: site:ensenada.net/noticias",
    "ok": true,
-   "notas": 27
+   "notas": 24
   },
   {
    "fuente": "Google News: site:ensenadahoy.com/noticias",
    "ok": true,
-   "notas": 1
+   "notas": 0
   },
   {
    "fuente": "Google News: Ensenada policías municipales detenidos",
    "ok": true,
-   "notas": 4
+   "notas": 7
   },
   {
    "fuente": "Google News: Ayuntamiento de Ensenada deslinda",
    "ok": true,
-   "notas": 0
+   "notas": 1
   },
   {
    "fuente": "Google News: Ensenada (detenido OR detienen) funcionario",

@@ -1,5 +1,764 @@
 [
  {
+  "titulo": "Trump prepara una ofensiva ‘a gran escala’ prolongada contra Irán; demócratas buscan frenar la guerra",
+  "liga": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdlpwT0lVNDBCS2ZOSnJzOEc3UnJxem9FSWVudUhiSnhNVGc5S0dibVNKU3pSN292b0pucVZQUTc0eW1aOWJRSDBBUXc4ajdKdVo2Sld3SHk0MDlmNzVLQ1ZsZzRnRklkN2VqRHlIZ3lXcUhqRjdfSjlyMzBtU1A1WFhQa2duZS1ZeUYzMTN2dDZUR1d3SzNTbDN2U1NyZ1hmWC1QNXo1ZnNRYklhc0hmU1BPRlVoQU9DcC1oeTlFemhOMlM5QlItMlR5a3pRVWdEMlR2cTNMeS04anJYWDBTZzBn?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2027-01-01T20:31:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Trump prepara una ofensiva ‘a gran escala’ prolongada contra Irán; demócratas buscan frenar la guerra El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "a5d7f0722e879008"
+ },
+ {
+  "titulo": "Irán lanza primera oleada de misiles y drones contra EU e Israel",
+  "liga": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTnExVGlBYVQtX0hxTzdGTXhKaGxVY3pWOEFLRVpROEpIMkZWdF9MQkk1d1dpVFZrS0NjTEVvUHFCU3ZCWUVpa3hRbVU2TG9KYnFXblg3RDIwc1lNcC1hUkZrdGltUlFDUGxFZG9kQXZCeXlfdEt1bU4tQ2RWaEVjNjJ1SmVuSnNxRjl3ZnFyOW52V3phdm9ObE90dTI5MHlpa3BiX3daX2hVRGlfYTZZUlU0WlVMZEE?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T20:27:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Irán lanza primera oleada de misiles y drones contra EU e Israel El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "fcfaa23bab4d38be"
+ },
+ {
+  "titulo": "CIRT destaca mayoría de mujeres en Congreso de Coahuila",
+  "liga": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORTBidVZHTXlUTFpoSmRIb1ZpWC1LRVZNUE9DdnlvbXN1NTVYU25PR1hyTGpNUjZodkN5VVV1bm1oejEtOFdER0d3eUJDdkFsaWlUZi1pVVlEQ0ZnTUtmVHBabXo1ZUp6U2lrdEMyNFRQYWE4VEVCNUFIOEM1UU4xdGtTWmxNaWQxM0lHcWwybmUzOVYyTHplb2FLbnJ4QTAwT3YtNg?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T20:21:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "CIRT destaca mayoría de mujeres en Congreso de Coahuila El Horizonte",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": false,
+  "id": "eb0eb5cf898aee2c"
+ },
+ {
+  "titulo": "Trump dará detalles de los ataques a Irán en rueda de prensa",
+  "liga": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2NzSEpoZERRblFwTlhvMnFDOHdkLUVsU2xUYUpGT0ctd0JuVHlDZVlfQUN5YnU3WGNfMk5DV2luYkN1bWlJU2NOMEthMXYyTy11Tm5pTEJ3LTVjMEQyNzctTG1FX18zdFgxcmk3MkVqVGFfdm52NVRQYUNuc1FNeUthX1F6VXc1eFFWRkNGbVN5RzhaS0FRS0JSR05zelE3YUpsWU9JUmw2STJyU2MtVURn?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T20:08:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Trump dará detalles de los ataques a Irán en rueda de prensa El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "e002fc8aa43579fa"
+ },
+ {
+  "titulo": "Deja carambola una mujer muerta y un lesionado en Monclova",
+  "liga": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbnhCTXVJekVLQlBmd2hSejV1UVR5SGhMVFpUbDlkRDVEQk9lVHFDWnYzRk5zTmNSbVVWSUtkTG03aHRqc2N1cnFTdG93c0VyRmpsRHU2S0VTUVRpdktZYXBNb0N2TUViQThPQVpEbW8zaER2NXRES1JMZ3F2ODV1Wml6LWlYRlNKemhTbTFiYkVoZXd5ZUdIQ0ZndmxtZkoxRDJHWDM5RGw?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T20:07:16-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Deja carambola una mujer muerta y un lesionado en Monclova El Horizonte",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": false,
+  "id": "1d62f013f5e6eb6b"
+ },
+ {
+  "titulo": "Agustín Marchesín deja 'plantado' a equipo tras previas negociaciones para ir a jugar en un 'grande' de Argentina",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVVhZVHp2SkRGa2tvUERtZ3NyVXhhS3YxWG9xRXA4SEdkc3hqRlo2OEwyTGtJUjJubEZ4cmd3RHd5d0lWZW42RkJSMFB1RVRKSFhVV3F0S044cm0tX3RKUFlNUVlqVTI2ZmpyMXhMdXdvSFZGVzZpLTNMSTBOYWdHMmgtbm5SSEV2bmpnTkFtVGNYSmJJQ2ZDdkhScFBiY2FmZjV2c05oazZNTjJURGpHRk15dDl4Q0gyN0cyeXZMcnTSAcABQVVfeXFMTlBEeDVma21KZ2phaUZ1dUlQemdTQ2JHZjFCX3NJRUtCQk1QWEFjaktDazRWcGg2N3FfLWNCRG5VTXBwbml5VmNMRlRPTnQ3dVFmRjd3ZzRsV0JuWXpEMnVSNVo1bktLelpfY1hqRVg0ZmVaMlJpVkgwanhHY25qb0FiUW9JTnRfaWlXOHZDY3pjNlh3Mzk3a0xiUUZMMXVvaThVQUdKX3ZMdWJxRUhfNlVTWWJUTjBNeV85WUVGYndw?oc=5",
+  "medio": "Telediario",
+  "publicada": "2027-01-01T20:07:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Agustín Marchesín deja 'plantado' a equipo tras previas negociaciones para ir a jugar en un 'grande' de Argentina Telediario",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "3b48a7c145f2b94f"
+ },
+ {
+  "titulo": "Telediario Express CdMx, 29 de diciembre 2026",
+  "liga": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbHYtMm4wUUNLYXhPcnN6QktKNE9PMkRZYmYxWENRTGpVdUhkT09RUmU3QVZaUGtXRmpJckhrQzJ1cE1qZi1IcGZ0a25DMjNHSE5xRExiT2EyanliYlBTblYwV1BqTjdqWkk1TkdSVlFpd1dGQVA2T3l4Qy1jcFBXcDg2Wk5MWURhZDhKNXdhazRUYzBlMVcwajh0eWZvbmtfaXZxU2pGZzA2QmRHcGlHNzFyTzh6Z0JRSF9yX3I5dHliUU5DNG9IQlAtS3ByM1RzWldmRTNBNHljU0lacE9salRRWmo1X2Y5U1hGVDR6NzdzcXRhVUY0dUxBS1NWdklwcktMR1BB0gGGAkFVX3lxTFBWOEVBTk83RkIzdEhoR0lWNWNHQ2R3eGx6OVVJTmQ3Tlc2UnBxSUE1YUxueEoySGphSUtReFR1MVN2UTl3eHZ5ejZVbXkzNHBENU40X3RuTjNVYUpoa004YU1tQU5KSEl5aFI2RTU0RElIN3RMUFpydXh6bGtpc2ZOME93RDNiaWtjbXZuMVBTRmloYV91QkNGMnBEYlZyS3NCM19ndVpDYUZaSUJrMDFDOERyYUl4ZnRxWU1GUVpUSlRVWVZkT0pkS3hzbjVfdzJDTU5pNUtySmllNlZMM3pyVVduTDRFbGxJNlZRUVlEcnJOVzRQeVhpakVjYXlWTWlLdl92Vnc?oc=5",
+  "medio": "Telediario",
+  "publicada": "2027-01-01T20:04:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Telediario Express CdMx, 29 de diciembre 2026 Telediario",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "4a452edec7a7c11d"
+ },
+ {
+  "titulo": "‘Descansar en las manos de Dios’: Los 12 propósitos de Sandra Cuevas para este 2027",
+  "liga": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdHhPbDRfcno3WG1UeG84eEZqS2VMdDJoWHYtMTAtamw0VFZteTVQUmJzTVFYVFdiTXl3dW1YRWE5dzF0QmdJS0tIYlMzc2E4WnRQT1k2bFNqV1dvaVlmUXhEUHROeDYydVRMZTc1V2VKQ0pfLWczYjlvV3Y3ZEtmZDhBdVczV3ZJQlAtUG9ObEtTN01LWGNVaXJrZlFlS3JCNU1Wd0F6dDZRamQ1N1oxbEhuY3pfdUFSalh0U3pNUWVqSFpOTUZGNw?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2027-01-01T20:03:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "‘Descansar en las manos de Dios’: Los 12 propósitos de Sandra Cuevas para este 2027 El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "28575bcfbee64566"
+ },
+ {
+  "titulo": "Nuevo León enfrenta déficit de 200 mil viviendas económicas, advierte Canadevi",
+  "liga": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTmh0Z3F1b0dVeVVldkxvZkEzVmFzQ1NodlZ5dXphdVdPY0V4Y3IzMHJlMkdIUXRLWG9pZ1Q2ejFScG43VXhKTGZoek9pSnJta2U3Skx4TWZUcW41NnZLQTBSRlJMVlp4ZkVvc2xkQ2VWRlYwQUlkaERCMGFteUhWWl9ONUV0bEZzWjRuYUtwdWdQRnZXcVZkSlBraUNMZ2NhSlhiZXQzSTQ5SXN1Z1c2dndkcE9yVXRJU1dYN1BRRnB0VlBQTEZDNDZhOUhtdw?oc=5",
+  "medio": "MVS Noticias",
+  "publicada": "2027-01-01T20:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Nuevo León enfrenta déficit de 200 mil viviendas económicas, advierte Canadevi MVS Noticias",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "876d0fef664eca3b"
+ },
+ {
+  "titulo": "Dice Edomex haber recuperado auto de Fray Tormenta; sacerdote asegura que no le han confirmado",
+  "liga": "https://abcnoticias.mx/nacional/2027/1/1/dice-edomex-haber-recuperado-auto-de-fray-tormenta-sacerdote-asegura-que-no-le-han-confirmado-300079.html",
+  "medio": "ABC Noticias",
+  "publicada": "2027-01-01T19:55:39-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "8e4c9f78df8a4f4d"
+ },
+ {
+  "titulo": "Provoca pirotecnia incendio de maleza seca en Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNekV1TmJDdl8zSDYzTl9jRVp1VnBjdmpYZU5vbExXTXk3dkpIbklyVUZtNkNIWUJjZjFjeXZGRjYxRkJIZFpJbmdPV2FBTERpQzQ4S0N5NGFxTUJmNTAwYzBYY05PbXJHeG9QY3BzdnVlaDR4ejVRdVoxRW9GalRZbWJBVXJGYkxNSlpySG1KMjFQUlAzTDRUVUwwRnEtYlE3TkZ2d3luQQ?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T19:53:15-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Provoca pirotecnia incendio de maleza seca en Monterrey El Horizonte",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "677278215deb7964"
+ },
+ {
+  "titulo": "¿Plan para iniciar el año en Guadalupe? Descubre estos lugares imperdibles",
+  "liga": "https://www.posta.com.mx/nuevo-leon/plan-para-iniciar-el-ano-en-guadalupe-descubre-estos-lugares-imperdibles/vl2298042",
+  "medio": "Posta",
+  "publicada": "2027-01-01T19:49:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "cdea613416e100a1"
+ },
+ {
+  "titulo": "[VIDEO] Panga vuelca con personas a bordo en Puerto Vallarta, no hay lesionados",
+  "liga": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZkFsaVBvZ2NJajRxdVo0MGFVdmdESmdva2NVZUlmSkF5TWtNM3dldm5nSkJueHRiSFNoYUZ6dFRjenMxQjFWZmhrWVd6QzdMQW1FRWZXVkpuMm5TaW5OTVdYU3pMTGtLaG95QnppdXFua3NzeEV4QnFQQ2VOLTVITDNyUdIBgwFBVV95cUxOZkFsaVBvZ2NJajRxdVo0MGFVdmdESmdva2NVZUlmSkF5TWtNM3dldm5nSkJueHRiSFNoYUZ6dFRjenMxQjFWZmhrWVd6QzdMQW1FRWZXVkpuMm5TaW5OTVdYU3pMTGtLaG95QnppdXFua3NzeEV4QnFQQ2VOLTVITDNyUQ?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2027-01-01T19:46:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "[VIDEO] Panga vuelca con personas a bordo en Puerto Vallarta, no hay lesionados Milenio",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": false,
+  "id": "9992bdb9ac0bda29"
+ },
+ {
+  "titulo": "Oficializa Club América salida de Raphael Veiga tras préstamo",
+  "liga": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2NMVWtyNDExSmFmU2ZDMWU1UDhzMlE2eUc0ZEIxRVFIb0ZFUF9SY3h6Q3VyUGp3c1dIQXM2dkdUMlFDbWlCc0lEaFk3a094aUtWR3J5YlV0aTl1WGFlMzUtTnNJVk55NGhzSEttQkFyOW1KTjN3SmVHS0s1bkZic1I4ckxKbkZ2alA0Y3pCc0xzTUYzVWhISU9ZX3lwTVl0eGIwRlJObFlFQTd0?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T19:42:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Oficializa Club América salida de Raphael Veiga tras préstamo El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c685902d2951e232"
+ },
+ {
+  "titulo": "Vuelcan Dos Autos en Av. Fidel Velázquez en Monterrey, Nuevo León",
+  "liga": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeVNsOWFIcnFxdkxBcTFBS3pMQmdFWjJoTWVjS2FpNVVLUjJ3S3lmUzRLUlByNnF0dUd1WVNiVHhRUTlsWEtYWG0wcG1ZNnJwd1dFckNwbWJHNnQ0cmtoT29oTExrby1hWFJhVWREM1dFX0xCRkhyMi1hRVRNUWQwcjQ1UXBDMDhhNC11cFJ5Z0xDNERoN3B0eC11NHVrZEZPT18tenI5SXFYekhPdVNPVi1Sdno5VUlaZ1BaS2dNRzQ3eVFw?oc=5",
+  "medio": "N+",
+  "publicada": "2027-01-01T19:36:34-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Vuelcan Dos Autos en Av. Fidel Velázquez en Monterrey, Nuevo León N+",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "a3e906c44ccbe6ca"
+ },
+ {
+  "titulo": "Deja Raphael Veiga al Club América y vuelve a Palmeiras",
+  "liga": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM0NSNXYzTUdwRVEySVc4RzZ0Z3hnSFUzQi1nLWRVaXJ6VUlEYzV6UjZnbmV4MzhITEx0YnFZaTlmZHh0eW5ISmtES2pTYmRrdG5VQVY3bXkzWXc5WmZSWXNPUFBJRTFQX0NyNUNvQXdKUE5aeXN5aUFZVWwzQkFjQUcxZEhidndLeEo5TFNkSlJaNHcxdEtV?oc=5",
+  "medio": "Info7",
+  "publicada": "2027-01-01T19:34:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Deja Raphael Veiga al Club América y vuelve a Palmeiras INFO7",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "58eac050fffcfc5d"
+ },
+ {
+  "titulo": "Dictan condenas de hasta 19 años por armas en Zacatecas",
+  "liga": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTZhN2VYcEVNQk5uNmVIWFFCd3R2NDRSbXRMZVBORDJ1eWpNYnV0dEU4LVBmNzRsTXM2djgxSVFzclhRUWRJc0gtUUhnRUttc0hYYjBLOWxQUXNLbTRRZkdXMVU0Q2piOEh2Z0RnWGhZd1g0RjNmSFhjcFpuUHNXN0JBNy1ERVgzSzlhZ2hldmRobXoxMUU5NmhoUWZkdzNubTB5Rw?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T19:29:27-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Dictan condenas de hasta 19 años por armas en Zacatecas El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "8efa697625596e1d"
+ },
+ {
+  "titulo": "Matamoros, compromiso cumplido: crean 1er Centro de Bienestar Animal",
+  "liga": "https://horacero.com.mx/tamaulipas/matamoros-centro-bienestar-animal",
+  "medio": "Hora Cero",
+  "publicada": "2027-01-01T19:27:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "En Matamoros José Alberto Granados inauguró el primer Centro de Bienestar Animal, con más de 3 mil servicios gratuitos. The post Matamoros, compromiso cumplido: crean 1er Centro de Bienestar Animal appeared first on Hora Cero Web .",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "22d53fe7cfbcb60f"
+ },
+ {
+  "titulo": "Anuncia Irán respuesta 'contundente' a ataques de EU e Israel",
+  "liga": "https://abcnoticias.mx/global/2027/1/1/anuncia-iran-respuesta-contundente-a-ataques-de-eu-e-israel-300078.html",
+  "medio": "ABC Noticias",
+  "publicada": "2027-01-01T19:23:13-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "4d53f7fac8c91080"
+ },
+ {
+  "titulo": "Viajaban de EU a México: Decomisan 170 cartuchos para armas de fuego; detienen a conductor",
+  "liga": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPclFOalFZVHJZcWU3eXJKcmRVLXUxTnY5MV82UlFjOWVXekZtSGlZLVBxZXhqbFhsOFFtb2FNMnc2VmFUdjBvd0UxMzROMDFlVm5XSDk4Mm9zaU8zZU9QeFJhaHZyQW12Sy1KdFpGaF9RRFBFVnNTV0xUeGNlY1l6NW9BeUdaLThqVTJXY1Z1NU9fN2F4SUpxUFU0NFRuVXp1LUNRUXhhNGdsUHAxTnlhYkRGdHhEX0FCeUtSYk5UQ1lSeUNwRlN6ZzlWbks1T2ZtanR2djdLSjk?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2027-01-01T19:21:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Viajaban de EU a México: Decomisan 170 cartuchos para armas de fuego; detienen a conductor El Financiero",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "2bc0a71e79c7c268"
+ },
+ {
+  "titulo": "Sentencian a cuatro sujetos por explosivos en Zacatecas",
+  "liga": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWh3SlB6enN1aUZReTA2XzJpN0VhWHlmUUM2SGpVbjRQYzdSSWtYT3RYRnZEdzB1dTVCS3FHVFhhdWpyeU9vX0l0dEljbXltV3VOVGdpRGY2Q2VzaDZ3aDFPbXNqbnMyZ1p4eTlZcDNKWDhMM2ZjQS1ZRkZ4XzZLN2U3aTJSX3lJMkRQdlgtR25sX0R4cmxJ?oc=5",
+  "medio": "Info7",
+  "publicada": "2027-01-01T19:19:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Sentencian a cuatro sujetos por explosivos en Zacatecas INFO7",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "411d2142b76d9d89"
+ },
+ {
+  "titulo": "AS Roma revela jersey conmemorativo por sus 100 años de historia",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1U3SzhYeXB1WUdpZGItc1ZYcXp2d1hXTzJ3MFFpYWYtUHpzLXZaQmI0cUdMaGZPbjJjdTktN24yVlNlZ1ZoUFVTWFg4R1R0QmRNMlM1YlFxSlRpdHNPMzZrakZwOXF3MHE0VEVqbF9WQWlIN2pwVHNSODE3X3lzYTQzdEFMWFB1eUZQd0ZRcFk4Y1BFNGpuR0lLMldfbDFNLUstaDZNRTNMUjA4NE9LMg?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T19:17:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "AS Roma revela jersey conmemorativo por sus 100 años de historia El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b74f775fafc7a50a"
+ },
+ {
+  "titulo": "Actos de corrupción afectan a niños en Nuevo León: MORENA",
+  "liga": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXJyYW5aRjV0eVpkenRCVjQzdkhoZGJoWnFPVlM1c1paa0JHQVFxbmZkNU1memlwdGtTUkZDcWFscTF6bjB2SGJoOHk5anVTbXhMZkRNa1EyZGlRa3BHYUttcFBxWDJldC1kdldHQXlRUFJSU0pzVkctWWx5Wk96Uw?oc=5",
+  "medio": "CDMX Magacín",
+  "publicada": "2027-01-01T19:13:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Actos de corrupción afectan a niños en Nuevo León: MORENA CDMX Magacín",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "68fdb88ef637076e"
+ },
+ {
+  "titulo": "Contingencia ambiental en Nuevo León por pirotecnia: qué medidas aplican y zonas más afectadas",
+  "liga": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQ3ZvajRQSTRLOUNkYXJjNWxuRDJyU2EtUUluQTJvUUNWTGVUS1BaLXlDcndhdW1NNzNvVm01amc5V0U2NlBGZXhBUHRPSEZkeU5JY01WdGlMVmp3QVZOc3dFWUlhX3VteTFZOGw2c2dwNHBLaDluWXhSaWJDM0JjZDBLUDNiT0o5cFhtQjZrRlp2ZWY2SFlGR0cyT2VfcEd5Z0RfVVpUUGlROUJ2SnVfbTEtMFN3VTNuZGNOTHRxVlVqbUM5bk9HellLcm5FMExvT3FuTC1HcWJTYUU5TXJVRzlB?oc=5",
+  "medio": "Debate",
+  "publicada": "2027-01-01T19:12:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Contingencia ambiental en Nuevo León por pirotecnia: qué medidas aplican y zonas más afectadas Debate",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "e599cb24b78d162b"
+ },
+ {
+  "titulo": "Arrancan regiomontanos el año cumpliendo con el pago del predial en Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcDd3ZFdadW9hMGV0ZW5fSXZzeTFfNFNfRmJKbEJ4OWt0MVdKVDAyUmRKSG04cEpacnVVMHBfQnc5U3JCaS1XRjJ6enBzUVlTSEJYOVk5RW5SekR3REVRenBxYjc4Nm94SmV1V0pSZTUxM2hOb1IzMk91NWJmeDQ3N2FETDBHRmdETlhQNWNqY2dzVGgwcWgyZ2o1THF5czY3UnlwUWpTUHhiQTBSZ2JPNA?oc=5",
+  "medio": "noticiasnuevoleon.com.mx",
+  "publicada": "2027-01-01T19:07:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Arrancan regiomontanos el año cumpliendo con el pago del predial en Monterrey noticiasnuevoleon.com.mx",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "bf220f82602b2e84"
+ },
+ {
+  "titulo": "Golpea tormenta invernal cauces y carreteras de California",
+  "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUVUdXRBak5LNWdmaFB6SGpWVjRBSW5MUTQ2UW9FbDBSQlJnWkE3aHVlbUw1bGcwM1RKb1ZuVmJDWUlmQmRiRFhNeVBram9janI3SWFPMzRuZnBtc2VyV21uY0w0VGllU203eE55UmsybS0yQ2VNZnNSRDhMeENoTFF4eDcwWHI5bTJtM21ZdW9fVWd6Wkw5S2pqd0pZVzdmU0FDU0txMmFZOE9xUmxR?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T19:07:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Golpea tormenta invernal cauces y carreteras de California El Horizonte",
+  "temas": [
+   "Movilidad",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "0b455be4dbd95c67"
+ },
+ {
+  "titulo": "Rescatan a senderista lesionado tras sufrir caída en el Cerro de las Mitras, en San Pedro",
+  "liga": "https://www.posta.com.mx/nuevo-leon/rescatan-a-senderista-lesionado-tras-sufrir-caida-en-el-cerro-de-las-mitras-en-san-pedro/vl2298045",
+  "medio": "Posta",
+  "publicada": "2027-01-01T19:06:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a189856f15601c14"
+ },
+ {
+  "titulo": "Irán amenaza con represalias sin límites contra EUA e Israel",
+  "liga": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNODBseFRXOENVNk1HTFF4WFFmREVEekd1eGFMcEYza1BYVXFPUUlqWlZBTWtTOWdMUzc5eldKaGkyU054NkZCVmtvVmwtUDJpa1N4RUxBZGZDZ0h0TWJnWjhoQmFsVVd1aHZKdzhtYzJPODhkc1UySTJKb2YzVEpTZFlXR21PLXFPWk54ZllpS0JWY1g4ZHowUWZobVJrRFJFM2VHQUhGWExuRG41XzM1YVVB?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T19:03:35-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Irán amenaza con represalias sin límites contra EUA e Israel El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "c8620e282c6c709d"
+ },
+ {
+  "titulo": "Fuertes explosiones sacuden Irán tras ataques de EUA e Israel",
+  "liga": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2xfZk5JdDFwOVZxYXZxRDhEelEyWmpVajh1MXJ1VU1SenhIZGNCeFVQNmJJRWptRTJDSmozS2dRQkZnWjJVTUpsRHlELTl6UFcxVnVmWmRCOUY0Yi14bzJ1T0UxV2xWLXJIb0xJQUFrZExRNnRzaGh3d1R4TGhBWHlFVEZFeVVDRHAwTlFaZjVWOE9mNHpuSkVzYTRSOGF0WW45T1pIU3NReFdfR3pJUzlaOA?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T19:03:35-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Fuertes explosiones sacuden Irán tras ataques de EUA e Israel El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "bdeb201a57bd7080"
+ },
+ {
+  "titulo": "San Nicolás termina el 2026 con menor incidencia delictiva",
+  "liga": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbEY2TjlrLXE1Q3B0Nzg3NmFBUENuMFJuUTdwNUpnRkhvZUVGWUNZNFNUMWZyUFBCQUpNeXZQLVZaamtKdjBtTDF2blZnSU5GS2dEdFVPWGlFWnRFZzdSN1J0U2RMVXNybWtISUJPdzh2NWdZZVlYc1QzQlc3NkFDZ2tQenNFeGs5SWh1WlB4cTk4RkVXbFRuaGx4ZncyU1owdDZaaHZIcDl2aUViM1ZnSEd3MEU?oc=5",
+  "medio": "MVS Noticias",
+  "publicada": "2027-01-01T19:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "San Nicolás termina el 2026 con menor incidencia delictiva MVS Noticias",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "8cf5805187a61950"
+ },
+ {
+  "titulo": "Rescatan a hombre y sus dos perritos de incendio en casa en Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWXZPRkRyWjRWcjJGTHJPT3c2X25IUFFhNlh4ZHVvSlRrOE1nR1ZEME9va21CMjNxZExpUmNLdFRyV2RWek91OThqWHk0T21jMEZhbEFLNmFBcjBWMUd5dGZMaXNfVFhpd0JhaUZyUURMSC0zaFd0dmM4OWMzXzQ1bzU2cWJkZk5Ddjh5UEtsUnMyX0XSAZMBQVVfeXFMUEVqS3IzT2loSFVGX3JCUGhMdGRFLWlNMVFNSVVJNk5JakxSYkFhZTVISHBqd1RyQW0wN2o5VlBDd1BNQW1zX0Y1bWxwRlB5d2d0Zi1ZX0tBQklVNlJscGszU2VfaTlWb0txLU1PU0N0ZTFvN1J4OVFBYTdlVkYxNWtEZ3o3LWlNMEpSTFZtLWZkTGhJ?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2027-01-01T18:59:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Rescatan a hombre y sus dos perritos de incendio en casa en Monterrey MILENIO",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "aff701387efe83bf"
+ },
+ {
+  "titulo": "Activan desfogue en presas ante lluvias intensas en California",
+  "liga": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRFZoMjlMTzg1ZG82dnJJckRjajFXTjR4UUtJVVFXcmdlVnNRTEo1TDd0UWdPLWVadVdQNVptMkZrZHZoMU0xSVJfVlVrMXM3VDQxbEs3ZGZGNEpCTExvRWFCb0Rkckl2Zl9NUVNvdFFrNnU2cFMzcTlqSkRaRmdZaXRxSmJiTVVLUVpHdG9uSXdVS1Rub0tJVkZUZ1QyZE4xTGdYQ055RQ?oc=5",
+  "medio": "Info7",
+  "publicada": "2027-01-01T18:58:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Activan desfogue en presas ante lluvias intensas en California INFO7",
+  "temas": [
+   "Agua",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "6e5f563b1d100422"
+ },
+ {
+  "titulo": "Vecinos rescatan a dos perritos y a un hombre intoxicado tras incendio en Monterrey",
+  "liga": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXN1em85NGlKLURSTm1jSWNYLTEtQTFHQ3Y4TXlCV3ltMGxpbjJNakRfYzVVajF4Vmk4dHljcWhHUzJjSFVIRUMzWlRnRDZVXzk5dFJfb3BaeGZLRHdGTHQyblVUc1R2NG9kelFaWmU3TnBiUzRFa29VU2xsVzBGMF9nOXVyUG1YUjQ4ZW1KTUE2bFVGYkxaN9IBmAFBVV95cUxNNU4zdGxsVXhvdzJCazhITUNiWm5zREdNYnpoVXozelZycVM5TG1Vdk5NUTNROGwxOFZWM2tLODd3dkNQVF8wX3ZrNGNveHN4R1F2ODFfbWtFYTdISXpxdC1oVld1Mm9yNjNXTXhSNi1hOGw2S1hsOG9QVEZtQl9icGhrZklqaWpYeEcyU2s2Nk8zUm9YSG4wTA?oc=5",
+  "medio": "Telediario",
+  "publicada": "2027-01-01T18:57:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Vecinos rescatan a dos perritos y a un hombre intoxicado tras incendio en Monterrey Telediario",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "0fd8ad10a1c13341"
+ },
+ {
+  "titulo": "Carmen Lilia invita a aprovechar descuentos por predial 2027",
+  "liga": "https://horacero.com.mx/tamaulipas/carmen-lilia-predial-2027",
+  "medio": "Hora Cero",
+  "publicada": "2027-01-01T18:56:10-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Carmen Lilia Canturosas anunció descuentos del 15 por ciento en el predial 2027 de Nuevo Laredo y bonificaciones especiales. The post Carmen Lilia invita a aprovechar descuentos por predial 2027 appeared first on Hora Cero Web .",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "c9bc56d4888ba64a"
+ },
+ {
+  "titulo": "Consuma Estado \"rechazo\" a Presupuesto 2027; aplicarán nuevamente reconducción",
+  "liga": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbnBWWGV2bHV6dVJuQlYyN0ZnVFEwNnI0Q0Y1cDduNmtCOU9VM0RtdHF5d3c5R2h5OU5VUlNkbnB6WEVJU29ZX1NmYTRrNDZhakRFTGtuNTB4UllyLXZFa21PNUlFZFR3WkJYZ2tjOWltZDJYUURObmJKZl80R1J4dTBvRkVnSDhSUjgwWU8wR3U5dlhXOXhHcTQ5TXNJWm5CU25HSzk2TVUtbjNDNkM3TGtISFh4RTIyY0hSNVdWd1FHNHdoUTlsLWs0RzdFZnM?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2027-01-01T18:54:49-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Consuma Estado \"rechazo\" a Presupuesto 2027; aplicarán nuevamente reconducción Reporte Indigo",
+  "temas": [
+   "Gobierno del estado"
+  ],
+  "local": false,
+  "id": "21a242978153a8a4"
+ },
+ {
+  "titulo": "Monterrey comienza 2027 con contingencia ambiental: Pirotecnia de Año Nuevo dispara contaminación",
+  "liga": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM19vUk5FZEVvb3R0emliNTl4MEU2UlVxUkRMN0FJaVpKQ1I1ZnBMZDNHTnBkeWN4dmRaQ0M2azVOT3ZfNmNXTVh6ekJGV2dKZW15dUlLVnhVeWoxMHVXZHFVU0EwUDJ2LUsxMWNDaFQ3UW9UcnoybUpsUHRLdDVLM194MHNTU3NpRFVjSGZwWERqaDNIUllRb2xYNEIweTg3Nm9qMTNiVUExZkYyczJLN0tTbkRnYkd2cDFaSTBYQ2xoS1VkbVEtUGgyRkZhOUE0MUNJQ1BjSFZ6cFBITEF0ZURn?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2027-01-01T18:53:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Monterrey comienza 2027 con contingencia ambiental: Pirotecnia de Año Nuevo dispara contaminación El Financiero",
+  "temas": [
+   "Medio ambiente"
+  ],
+  "local": true,
+  "id": "aeb278d1be49e44c"
+ },
+ {
+  "titulo": "Supera villa navideña 225 mil visitas en cinco semanas",
+  "liga": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUUxc1FFcUR6Yl9CaHZVVU5BV1ZfQ01TZjlNMWJwRnpSZzBaTFZIRTdGZGpaaUhkWlItMzVkTkZsRkV1RmF0SEpMUWE4Wk5IakNPckdzZGJ0dlFKeXpENHpmWUxYTkp2YnAzRXBmNXpDb2d5aUZCTHFFUThtNnhmcVZhM2l1Z3paNjJRSzJWSlpzTnVZaFFGRDZkODB3b2pCeXdF?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T18:47:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Supera villa navideña 225 mil visitas en cinco semanas El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "bd70ab037373418a"
+ },
+ {
+  "titulo": "Israel anuncia nueva operación militar con EUA contra Irán",
+  "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDk3MGlCZHpmVVl3ai1nTHVkVU8tUUFUXzAxWWdUc1M1NlNsTGg5TnhYNnZPd2pFakxIZVBLOU1KRnpUUXFjcmRfTmpabmUxTjd2Tkk3emN2MTQ5c1c4X2N4NmdRdEhYQU5GOFNXVkphQ1ppQ08tUHFHY3JNeHpHNHF2aXFDcGs0TnlOeGZBRVVmMlVNVzNsYWIydXo3ZXZ3aUV6ZjVoalhoR0RicDBR?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T18:43:35-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Israel anuncia nueva operación militar con EUA contra Irán El Horizonte",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "89798b0f8f4a12b4"
+ },
+ {
+  "titulo": "Balas perdidas y pirotecnia dejan cuatro lesionados e incendios en Durango durante Año Nuevo",
+  "liga": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS3h0ZFZNY2NtMGFYcTdjNTFLd3d0YkFSbXFadTE0S3oxaVpxMmJDM2ZGWnJtczJzNzlIWE9QUXlQamRuY1FMTlhldy1wZ1JTbzZYTW1IMDY1YWRvbUpBdHdQVzZQNDk1bWRSM3A3UjFuVnJ4TG9vM190NEFUaGlpVlJmUnNwczMwUjNxaHVJMjZ6NzF0d1BNb0FDZHROTGszRVptMl9GTE1Ua0lnT3VJQVpTbzdjbGtKTEJUOWhjWXlsQjlVeENFOHNPVHJYeUhQWloxQ2ZZcTVIM0lB?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2027-01-01T18:42:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Balas perdidas y pirotecnia dejan cuatro lesionados e incendios en Durango durante Año Nuevo El Financiero",
+  "temas": [
+   "Accidentes",
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "8d86951e0d83f3c5"
+ },
+ {
+  "titulo": "Zoé Zarahí, la primera bebé de 2027; nació en Cuautitlán, Edomex",
+  "liga": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZGM5NXVmT1ZLOWRkM01aazRyY3gwMWp3T0Rmb1ViX0R0WjRMN1ZYcy1QWHpEME56bFFWRnQtYUlYczEtc1JDZzZpYnlWT3dTUHRvbXdTdkFXVDBTaVo1bXFON2NiMVpxcmFpRVpMOGtCQUdLM1JXRWV1bVVRNHVIRmg4a0xWbVVDc1k4MEVR0gGOAUFVX3lxTE9kYzk1dWZPVks5ZGQzTVprNHJjeDAxandPRGZvVWJfRHRaNEw3VlhzLVBYekQwTnpsUVZGdC1hSVhzMS1zUkNnNmlieVZPd1NQdG9td1N2QVdUMFNpWjVtcU43Y2IxWnFyYWlFWkw4a0JBR0szUldFZXVtVVE0dUhGaDhrTFZtVUNzWTgwRVE?oc=5",
+  "medio": "Milenio Monterrey",
+  "publicada": "2027-01-01T18:41:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Zoé Zarahí, la primera bebé de 2027; nació en Cuautitlán, Edomex Milenio",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "21fe4f6cf7ea3d32"
+ },
+ {
+  "titulo": "Muere hombre atropellado por camioneta que huyó en Villas de San Francisco, Escobedo, Nuevo León",
+  "liga": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV25mYUc3R1libUJkNVY3dk03NGJEbWF3cHQ3Y3J6WXRTd3FidVJDcUZPVmY4YzhVMDBLa0tjejNYUnZqWG54TWdDYkJvM2RmVkxfNWt0TFE5UzVzQ2tZdlgxclFyNzlEbzJaUDV0RUtfZm9vLTFtTFk2OXBndlZHR2lLN0FKci1wblNXSU1ack5WR1lzVDhhWFlIUFZKd9IBngFBVV95cUxPcVJObnZ0NG5MTDNiUWg3Q0dDUVYxMzZkWXRWeEZXQzl6UTZUQnBhNnFONjBwbFBrQ2NzZ1NMamp4a1BUc2JUcnhIRmUtRDlUZ3BIQjJZV0xzcWt3SFRDRnhMU1FfZ1BJUktqeHpaQ0UxbDNnNkRRbFZIczBzVEpLbG9hNGo1NDRFbkdoRU5DTTB1bVVxRW5DMVZVVFZLdw?oc=5",
+  "medio": "Telediario",
+  "publicada": "2027-01-01T18:41:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Muere hombre atropellado por camioneta que huyó en Villas de San Francisco, Escobedo, Nuevo León Telediario",
+  "temas": [
+   "Accidentes"
+  ],
+  "local": true,
+  "id": "36d21f6fe7c21147"
+ },
+ {
+  "titulo": "Blanca Díaz propone blindar a personas con discapacidad contra la violencia y el abandono",
+  "liga": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNlM0MThTUE9hNFhXX2Y1ZWlpaE94aXpPWF9vR0hVTHN3d3FzT3dWenRzdzNBdHNWRnR0UUhTc24xemRmVXRhaFR1ajN1TkpuZjAtOXNycnM5STEta0lMSjZkMUdkMGZtOHNVSUFtMjhPZjQtYktCLWw1QkZJTFYzQ1ljMF9XSGo5R2h5MnNYWWE0Q3pMenE4MzVvOGxSTVNXTFpkZGdJbndDLWZHcHdqbElJYy1YNW43cFRjU2ZaZUY0SWdwUmJTVV9VanpnZDgzR2N0RUlPYTRTRm8?oc=5",
+  "medio": "Reporte Índigo",
+  "publicada": "2027-01-01T18:39:17-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Blanca Díaz propone blindar a personas con discapacidad contra la violencia y el abandono Reporte Indigo",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "8aae3d09aea1caf9"
+ },
+ {
+  "titulo": "La historia de Rollo, el perrito que ‘trabaja’ en Palacio Nacional",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVnRTakFYRDU0WC1VbVdxRmMwS1hlZjRGSWs1a0xSRHNzWndhQlR4UzhCbUpNS1RacXdaY0ZSU3NBUEJZVk9GbnRIOEhDdjY3ZWhFTHdLZnZJeHVjdmlld0dCRVhpaGRuaHg5WkxHbFlyVmFQZDBrMXdTWUdod1RSRk5TS0xEb200VnF6U01LaTNYaHg1c1ZNRENGX3l3YlVKaTJQY2hMS0lKSzRwa0N4WlJqc0hGYXByR2N2WFZ5ZUo?oc=5",
+  "medio": "El Financiero Monterrey",
+  "publicada": "2027-01-01T18:39:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "La historia de Rollo, el perrito que ‘trabaja’ en Palacio Nacional El Financiero",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "0f2aa0bb825dd836"
+ },
+ {
+  "titulo": "Se Incendia Terreno Baldío en Col. Paso del Águila en Monterrey, NL",
+  "liga": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ0tMWVEwdnF5eDNCbk9faS1zNndZN1JFLU9IQnRrQWNfbVRWam9xMlo3bE5TdXZBcWN3TDh2ZEZNbFotLU9YMXYwUzFDNW1obVBXNlhJcFZ0VFlYV3Q3U1pJQjlicnBxblRVeG9XdEE2UE43Wm1mTFktcU1jY09VWHJEZ2RZVUd6YzBrdHFvYjYweHIzUDNlSTlZeDA5dlJ0LVZxZkc4MGl2WGkwS05WQ1NfWC1qQi15TFdoMjhmTG1WOWVQaGkw?oc=5",
+  "medio": "N+",
+  "publicada": "2027-01-01T18:38:33-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Se Incendia Terreno Baldío en Col. Paso del Águila en Monterrey, NL N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a4818ce278aa4088"
+ },
+ {
+  "titulo": "Acusa Trump a gobierno iraní de conspirar para asesinarlo",
+  "liga": "https://www.elnorte.com/acusa-trump-a-gobierno-irani-de-conspirar-para-asesinarlo/ar3341727",
+  "medio": "El Norte",
+  "publicada": "2027-01-01T18:36:24-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "El Presidente Trump afirma que Teherán conspira para asesinarlo y atacar a funcionarios de EU, además de desarrollar armas químicas.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "de23065248f99129"
+ },
+ {
+  "titulo": "Donald Trump inicia 2027 con ataque armado masivo contra Irán",
+  "liga": "https://horacero.com.mx/internacional/donald-trump-ataque-iran",
+  "medio": "Hora Cero",
+  "publicada": "2027-01-01T18:33:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Donald Trump informó que Estados Unidos lanzó un ataque masivo con misiles, aviones y drones contra Irán y advirtió sobre represalias. The post Donald Trump inicia 2027 con ataque armado masivo contra Irán appeared first on Hora Cero Web .",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": false,
+  "id": "8d9c254b45a8eefb"
+ },
+ {
+  "titulo": "Cuba pide garantías para la aviación civil ante veto de EUA",
+  "liga": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcklUTmlMVDZjdEYtYXFYUV9jM2V3MWlIamtSQjlNdFV6MDZYekQ1NW1JSEhPMWVGaG9GOGJINDNIcjE5NlQ1SHVNMVVzNU1DeFFIWF9FMUVRZ0d1M0FsYW1XbU5uYTZFRUpjdzZsLWoxMGxpbG5oa2FleVNLM2RIQjVfUUFiZDRDdWdSNElPSjNMRVhYTHd3dEZNLTNlb2VRUkdlZThUX0hSVnBzNWthTQ?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T18:32:16-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Cuba pide garantías para la aviación civil ante veto de EUA El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "b165815ebf3f38a0"
+ },
+ {
+  "titulo": "Cuesta de enero podría incrementar hasta 7.5% los empeños en 2027",
+  "liga": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYTB2b2tsRlN3SVBySVllQTBfV0tlaGEtQlpqTjVtcDY1M3dKNUZ5ZVNpN05lNUlhNFEtSVRRTjdSQ0dZcThDVTlEeFRjb0VJa19zbkJXNkRmcDVrMkowMDNDSFg2UExJSVNmOTZtYkxQZkRyaDI4bzlRbVBTV2k3Y29RUHc4aWVmd2N5U3ZKd0JTUDZoZ3hjakE0SGhqTHBnMm1NY05hb1hNazdEdjFqYlRIT2FhbGlTdXpz?oc=5",
+  "medio": "MVS Noticias",
+  "publicada": "2027-01-01T18:30:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Cuesta de enero podría incrementar hasta 7.5% los empeños en 2027 MVS Noticias",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "15ad6ca56e8f5eeb"
+ },
+ {
+  "titulo": "Rinden protesta diputaciones locales para el periodo 2027-2029",
+  "liga": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWRjSFBQWHRGb2ZzNW9Jc3FjZnYtU2ctdWFQNXA0ZDVQNjZlakhOU0xEV0dJR0htdVBxWVVJZllaekNHUWg2amZmeFVua05ldlVYcm1yTk9sSjZwbmh5MGg0YTRkNzFmcndQaWZncmE0S1FkMFN5VVlzdjFxUHAybEdtYkkwb2hadUtsMk0xRjAtMHZBMWpIdXBWcUtzZ184RVFXN044NGlrMnY1cGc?oc=5",
+  "medio": "El Horizonte",
+  "publicada": "2027-01-01T18:29:05-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Rinden protesta diputaciones locales para el periodo 2027-2029 El Horizonte",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "9698edbc03040668"
+ },
+ {
+  "titulo": "Agua y Drenaje extiende programa Líquida Ahorra durante todo enero de 2027; ofrece hasta 90% de descuento",
+  "liga": "https://www.posta.com.mx/nuevo-leon/agua-y-drenaje-extiende-programa-liquida-ahorra-durante-todo-enero-de-2027-ofrece-hasta-90-de-descuento/vl2298055",
+  "medio": "Posta",
+  "publicada": "2027-01-01T18:22:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "",
+  "temas": [
+   "Agua"
+  ],
+  "local": true,
+  "id": "53f91a18a4feb907"
+ },
+ {
+  "titulo": "Atiende Protección Civil 319 incendios durante Año Nuevo",
+  "liga": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObFEzX3ROOUJQVjBJVmF1VVVWLTBVYkNyUEp1c2JjTzlSYUlYRDNBeDR1RTlsVGlReFVNakh0UGVNT2NZSE04UEZ6TWFXaGF0eFUwR2lXLTh1bnkyWVY0WjRybHFhTWFWSXlKR1NYUW5XWUxNanVuX043OGhoZ2hGOVRPczMybWJnYk1BRGdvbDlRMUNyYW9FRlhqQUd5NUtleFdaVkZWX0I0Wk1IUzFN?oc=5",
+  "medio": "ABC Noticias",
+  "publicada": "2027-01-01T18:21:23-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Atiende Protección Civil 319 incendios durante Año Nuevo ABC Noticias",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": false,
+  "id": "5e4cceadc28e8504"
+ },
+ {
+  "titulo": "Peso Pluma lamenta fallecimiento del cantante Abraham Vázquez de 27 años",
+  "liga": "https://horacero.com.mx/espectaculos/peso-pluma-abraham-vazquez",
+  "medio": "Hora Cero",
+  "publicada": "2027-01-01T18:20:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Peso Pluma y Double P Records despidieron al cantante Abraham Vázquez, fallecido a los 27 años en Nuevo Laredo. The post Peso Pluma lamenta fallecimiento del cantante Abraham Vázquez de 27 años appeared first on Hora Cero Web .",
+  "temas": [
+   "Deportes y espectáculos"
+  ],
+  "local": true,
+  "id": "766a7da10d50e73f"
+ },
+ {
+  "titulo": "Rescatan a excursionista tras caer rumbo a las Minas de las Mitras en San Pedro, Nuevo León",
+  "liga": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRi1zMEFhaVlrWFhSQ3F5aHFlX1hLSnZ3RmJDcmFXUmJwY09MNFlzeVNxUm1yeG1CUkdwbG9CbWh4VlBudG1oTjlHbjlNbWNtUGQ2SExVR2huWFNVQ3dTU2tBeXlfcGN2cFdlLXIwOWNJdmZwb01sRTE3V0VqeWZybWxBcE50QmtyTTVNSENOTlI4RzJy?oc=5",
+  "medio": "Vox Populi",
+  "publicada": "2027-01-01T18:19:13-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Rescatan a excursionista tras caer rumbo a las Minas de las Mitras en San Pedro, Nuevo León Vox Populi",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "f736cb9c911aa1de"
+ },
+ {
+  "titulo": "Inicia nueva legislatura en Coahuila con sesión solemne",
+  "liga": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMFNTUk0tY0g2UzZTWUFFM0M3dkZkWEFFSnpYOGJ3MDdramN3d1VrZ09pV0VrLUQzX0hNNjZrMERDNllZZHp2c2JDSGFwbThnb0sydElfRTNmUkhWVG5QdWFnTlpXQjVMTmg1VjRkMDQ2RUxKMGFfWEN4RnNlSzhENy1DLTE5Z3BOR0U1eTlxSnllZEN0cWk4?oc=5",
+  "medio": "Info7",
+  "publicada": "2027-01-01T18:19:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T20:54:11-06:00",
+  "resumen": "Inicia nueva legislatura en Coahuila con sesión solemne INFO7",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "2cbe3a33274ba9e7"
+ },
+ {
   "titulo": "Comienza regreso escalonado de viajeros hacia puentes norte",
   "liga": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWVNWEVlcWkzbTBaVlNCUXBtRkR1QkpyU3I5ZExuS3dQMzlaRXVFQUNWSXVuVTZlcGNEQXNSLWZxSTB1cm1WTFk4Z1hGazNROEVrVG9kWGRRU0x2YlIxQ2FCb1RRWkhUXzd5ZHVuYU5KdlozV1JPRmJuSXhJV3BRN2NTdG92UG9UZFV1MGhibm9tVWN1ejlaUEowOE9rZnlqbHh0N0V5M3gtdw?oc=5",
   "medio": "El Horizonte",
