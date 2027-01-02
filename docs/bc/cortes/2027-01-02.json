@@ -1,5 +1,406 @@
 [
  {
+  "titulo": "Fresnillo concentra 165.12 millones de dólares en remesas",
+  "liga": "https://elcongresista.mx/politica/zacatecas/fresnillo-remesas-septiembre-2026",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T23:28:50-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Fresnillo se convierte en el principal receptor de remesas en Zacatecas, acumulando 165.12 millones de dólares en 2026.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "3da2a578a2b27124"
+ },
+ {
+  "titulo": "Ensenada: lluvias causan caída de postes y cierres de vialidades",
+  "liga": "https://elcongresista.mx/politica/baja-california/ensenada-afectaciones-lluvias",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T23:26:28-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Las lluvias en Ensenada han causado caídas de postes y cierres viales. Protección Civil evalúa los daños y ofrece refugio temporal.",
+  "temas": [
+   "Movilidad",
+   "Emergencias",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "498ebaa518dee18d"
+ },
+ {
+  "titulo": "Aprueban 27 proyectos comunitarios en Zacatecas por 26 mdp.",
+  "liga": "https://elcongresista.mx/politica/zacatecas/gobierno-de-zacatecas-27-proyectos-26-millones",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T23:22:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "El Gobierno de Zacatecas aprueba 27 proyectos comunitarios por más de 26 millones de pesos en beneficio de trece municipios.",
+  "temas": [
+   "Gobierno municipal",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "aa4e298c5b5391c6"
+ },
+ {
+  "titulo": "Socavón en Costa Coronado es responsabilidad del fraccionamiento: CESPT",
+  "liga": "https://puntonorte.info/2027/01/01/socavon-en-costa-coronado-es-responsabilidad-del-fraccionamiento-cespt/",
+  "medio": "Punto Norte",
+  "publicada": "2027-01-01T23:20:12-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Tijuana.- La atención del socavón registrado en el fraccionamiento Costa Coronado, en Playas de Tijuana, corresponde a la empresa desarrolladora y no a la Comisión Estatal de Servicios Públicos de Tijuana (CESPT), debido a que el conjunto habitacional aún no ha sido entregado for",
+  "temas": [
+   "Economía y empleo"
+  ],
+  "local": true,
+  "id": "ffd5d4a19339961d"
+ },
+ {
+  "titulo": "Siete muertos y ocho heridos en Michoacán el primer día del año",
+  "liga": "https://elcongresista.mx/politica/michoacan/siete-muertos-ocho-heridos-michoacan-1-enero",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T23:17:41-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Siete personas fallecieron y ocho más resultaron heridas en Michoacán el 1 de enero de 2027 por diversos incidentes.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "0f0ca6ac3855f974"
+ },
+ {
+  "titulo": "Pronóstico del clima en Ensenada, Baja California para este sábado 2 de enero",
+  "liga": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTVp3czlvSDNSYlZVXzNKVGowUUJ5UTB5RUlxbHFwSmZIZmNfbmdGSVpXUExCc1ZndWhSV216bUgzZ0J4cnVBOWw2ZlJGOEJCTlF4OUtFMExsVllRN3VFWkY5YlBWMEZYeHRld0RWTlJ0N1dBNk4yaHZod2lIS3hWbjEzMDlCX25JamFMQkY5bDdoN1Bmb1BWSkJITlVTR2VHMjAwYzExOXhRb25GX2JXbXNvMFN3OGI2OEJjT2ZsNl81MThEWkYzamZJTlc0N2xOLVNZUXdtRUhyNHJZTThaTGZmRDlVbkppcmhTd2hlaUZCSTFPVVVtOUc0V3JTOEE3RU5TOGpZWmxhMUlDd0F4ZjJKYVB2RW5DdDVIWQ?oc=5",
+  "medio": "El Heraldo de México",
+  "publicada": "2027-01-01T23:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Pronóstico del clima en Ensenada, Baja California para este sábado 2 de enero El Heraldo de México",
+  "temas": [
+   "Clima"
+  ],
+  "local": true,
+  "id": "3ed75e7b68d69113"
+ },
+ {
+  "titulo": "Fuertes Lluvias Azotan Tijuana: Se Reportan Inundaciones y Encharcamientos | En Punto | Video",
+  "liga": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa1hjRDlqTVdOYmFpVlB5OWZYMWxvNGotekpBR1IxWktKSnlEUEE3dXhqWmFXWjVoSDJ4R2szSFNWT01scmk4Y2FkU0hiZTZWdXdLeDRCcUdRM2dLMjdIVVpHMTYwTHVSdEk4OW5aakhNR1p2Tjc5Y0dUa2NDWEw1TU1QUVloaVJsYVpUTjdLclZXVXVOTDdjQlV0Q3JmNWI4NFBteWRoLS1FUmJPMlJpblkybUhZYllWSkFhWncxVWJremRxZ3FLU3BTTV82Wi0y?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2027-01-01T22:59:16-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Fuertes Lluvias Azotan Tijuana: Se Reportan Inundaciones y Encharcamientos | En Punto | Video N+",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "442651289bc53a8a"
+ },
+ {
+  "titulo": "Despliegan más de dos mil elementos de las Fuerzas Armadas el Plan DN-III-E en BC",
+  "liga": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU0xsTDdwd0xDRUtvcUNCeHlqVi1NcndCZUpvTFg3UW8yaTJBYzRHOFVhUlJ5WVViX25XSmttdnFIaE45Smx5emFLLVNwSmV0bGJoVkZheGI5Mk9tRUZyLWpaNzYxcmo0YkR4S3ZDdER2UXZjcGpFTDkzMmNNdU1KaVB6OG41Y1RRYzNvakgyT1U2cGtsdEpDZVpSaHhmM3pUaEVJTFBkLURpLUJsVjVHeGZJcl8yVDh4WWlxb29zaC1tajBHbHVjYzU1Yks?oc=5",
+  "medio": "AFN",
+  "publicada": "2027-01-01T22:56:07-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Despliegan más de dos mil elementos de las Fuerzas Armadas el Plan DN-III-E en BC AFN",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "be6d02f90a28a833"
+ },
+ {
+  "titulo": "CFE ha atendido el 59.7% de los reportes por fallas eléctricas en Baja California",
+  "liga": "https://zetatijuana.com/2027/01/cfe-ha-atendido-el-59-7-de-los-reportes-por-fallas-electricas-en-baja-california/?utm_source=rss&utm_medium=rss&utm_campaign=cfe-ha-atendido-el-59-7-de-los-reportes-por-fallas-electricas-en-baja-california",
+  "medio": "Zeta Tijuana",
+  "publicada": "2027-01-01T22:55:08-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "La Comisión Federal de Electricidad informó que ha atendido el 59.7% de los reportes ciudadanos por fallas en el suministro eléctrico, derivadas de las lluvias registradas en Baja California.",
+  "temas": [
+   "Servicios públicos",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "f09b2bddecfea2e6"
+ },
+ {
+  "titulo": "Mahatma Gandhi: \"La tierra ofrece lo suficiente para cada hombre\"",
+  "liga": "https://elcongresista.mx/politica/nacional/mahatma-gandhi-reflexion-necesidades",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T22:54:58-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "La reflexión de Mahatma Gandhi sobre la necesidad de vivir con menos y valorar lo esencial sigue siendo relevante en la actualidad.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "111e48dd160559f6"
+ },
+ {
+  "titulo": "Lluvias y lodo afectan tres carriles de la caseta de Playas de Tijuana en la autopista Tijuana-Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVVA4aDlVa0kxdVBoemNqZHZ1RjNFZ1V0OWp6RFo1SkkxT1VUbnZWTm5FclJzN040bGpEOGlrSW1seVBYa0RmZDJfS2RsODItMEVXNjVNMG5TZ0QwbDB6VWx0SXk1MXFhLXhxdEdBNTFNa25WWXhHTmFKaWNjUTI5WnFlekZKNmhPMl9hZlZWY0J1c2dJaHhIYi1MUHllZGhYQlNWYXJDcXhCTVEyRmR6UHI3MGxQMVRKVzgwWTV6djlfamY4MGhMaUdRR0RDdmFkOGZyNGVVZWNMdjBCY1U5U1hrclA4bHc2SXBz0gGGAkFVX3lxTE1RVFI0bDFhbHpYNTR3WFhmN0J0WjB6NmRETjljV3pwTVBHb1ZHa0YweDFFN2c4WU00aEd5bDE0X1p5SHgyTk9rMzduZDhZU2RINlMzaVh6bEJBQk5ldGhJRDExYXdXOFFjekdadU5JVW4wYmtqd1VLVHpvZHE0ZVFzR1hDM2RuMGM0WFBqQ181dUE1SmppR3htRVY0V3ZBVW1xRzliWkcxM3FYZ2s4b1A4dDZxMEJsTFZVaHpvV29GeTM5V2xBWHVOX0FvUmFCRk0tY2ZaSURfTVRjQW9IaFcyaHF3RVllSlU0VUlBX3dtWEZkdHhXMTRYM1d0eWVkZElHN1ozRlE?oc=5",
+  "medio": "El Imparcial",
+  "publicada": "2027-01-01T22:51:53-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Lluvias y lodo afectan tres carriles de la caseta de Playas de Tijuana en la autopista Tijuana-Ensenada El Imparcial",
+  "temas": [
+   "Movilidad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "7601f931c4df735b"
+ },
+ {
+  "titulo": "Hombres tienden a ocultar síntomas de depresión, afirma psicoterapeuta",
+  "liga": "https://elcongresista.mx/politica/michoacan/hombres-ocultan-sintomas-depresion-morelia",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T22:51:21-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "La psicoterapeuta Julissa Reynoso destaca la tendencia de los hombres a ocultar su depresión por falta de redes de apoyo en Morelia.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "3b6f49b27f3862eb"
+ },
+ {
+  "titulo": "Hombre muere arrastrado por corriente de arroyo en Maneadero",
+  "liga": "https://elcongresista.mx/politica/baja-california/hombre-muere-arroyo-maneadero",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T22:49:46-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Un hombre de 32 años falleció en Maneadero tras ser arrastrado por un arroyo durante las intensas lluvias del 1 de enero.",
+  "temas": [
+   "Emergencias",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "c42f8c7986070a48"
+ },
+ {
+  "titulo": "Lluvias en Tijuana generan cierre de 27 vialidades; extreme precauciones",
+  "liga": "https://zetatijuana.com/2027/01/lluvias-en-tijuana-generan-cierre-de-27-vialidades-extreme-precauciones/?utm_source=rss&utm_medium=rss&utm_campaign=lluvias-en-tijuana-generan-cierre-de-27-vialidades-extreme-precauciones",
+  "medio": "Zeta Tijuana",
+  "publicada": "2027-01-01T22:29:19-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Autoridades llevaron a cabo 14 bloqueos en vialidades ya previstos y otros 13 que, debido a la contingencia, debieron realizarse; advierten que continuarán chubascos dispersos durante la madrugada del sábado",
+  "temas": [
+   "Movilidad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "d3f8358b79c1cd15"
+ },
+ {
+  "titulo": "Muere hombre arrastrado por corriente al intentar cruzar arroyo en Maneadero",
+  "liga": "https://zetatijuana.com/2027/01/muere-hombre-arrastrado-por-corriente-al-intentar-cruzar-arroyo-en-maneadero/?utm_source=rss&utm_medium=rss&utm_campaign=muere-hombre-arrastrado-por-corriente-al-intentar-cruzar-arroyo-en-maneadero",
+  "medio": "Zeta Tijuana",
+  "publicada": "2027-01-01T22:21:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Bomberos localizaron sin vida a un hombre de 32 años en el arroyo Oaxaca, cerca de un kilómetro aguas abajo del punto donde fue arrastrado por la corriente. Un joven que lo acompañaba logró salir del cauce.",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "3fbe27b34757e586"
+ },
+ {
+  "titulo": "Murió un hombre arrastrado por el agua, en Maneadero",
+  "liga": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYWM3aE9LaFRJTlVFMy1senZUTmpBYktuSmZ3bGZsbDdYbENNdXZJRkhPdjhiWUo5QlZUOEM0eHBEWlFsT09EWUM2TXdSVTgtMTk0MURhaGRQY1RuYzlxOW5EZlVqMVdyN1JfTFFwbDNaT2Y3Q3J5cnhpcGtDWlU2dU5meHJFaUZXQWt1X3RpZHFSaXg0SWY2SFVlb0xIWDgzYllxWg?oc=5",
+  "medio": "AFN",
+  "publicada": "2027-01-01T22:20:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Murió un hombre arrastrado por el agua, en Maneadero AFN",
+  "temas": [
+   "Agua"
+  ],
+  "local": true,
+  "id": "d942aff863028342"
+ },
+ {
+  "titulo": "Hombre muere arrastrado por la corriente en arroyo Oaxaca de Maneadero, en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObWt0MzU2RlhmdTdUOXRVekJSX2JUNmxVX01LTjRONk4yVTZZM0owSHFMTHhNYkpSd1pzTDhDajJ3SVhfcG9RZFJUWDBBR1dEdng5RjlkM0NjbEpGRVdKNXdSSkRTaHgwaFFUVzhNMk10Z1dKSldwSVE2aUxEZlZCZlZPT3ZOb3FyU1Fwa1gxWEQ1RVlYNzU5bU1yS1ZGZDFyQy1oeVoyREZ5OXU3aC05SXhOYmh2eW1ZNDVIbw?oc=5",
+  "medio": "La Jornada Baja California",
+  "publicada": "2027-01-01T22:20:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Hombre muere arrastrado por la corriente en arroyo Oaxaca de Maneadero, en Ensenada La Jornada Baja California",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "72ab71122c9166f2"
+ },
+ {
+  "titulo": "Localizan sin vida a hombre arrastrado por corriente en Maneadero, Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkdPeEVwbF9mSHVkbmJIdndHTURaS2pUWDB1QUt2V3hEcXpYZU9ZNjNsQVR4dmJmWTQxXzNkczZlQUxyYXlHVlg0bUZXT0Y3dl9ZbU0yUFdtT3l6UzdieHNnUUc5UHVlN1RkUGlLQWRiTUZuYkU2V0ZkaGJNNC1VVzJLbWlxN1VMemhhZkhpSnRRdkFnajRYTGJGWUxfdEh1UFpaSHBHa3ZXdFRrLVFfOW9Ed1V3cW5pWUI5S3J2SzM?oc=5",
+  "medio": "El Sol de México",
+  "publicada": "2027-01-01T22:18:45-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Localizan sin vida a hombre arrastrado por corriente en Maneadero, Ensenada El Sol de México",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "cdd5b41c96f26ca9"
+ },
+ {
+  "titulo": "Víctor Hugo de la Cruz cambia recorridos tras amenazas",
+  "liga": "https://elcongresista.mx/politica/michoacan/victor-hugo-de-la-cruz-cambia-recorridos-ante-amenazas",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T22:16:43-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Víctor Hugo de la Cruz modifica su campaña en Michoacán tras recibir amenazas a su seguridad y llama al apoyo ciudadano.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "2a47ab3776b356d8"
+ },
+ {
+  "titulo": "Lluvias en Baja California dejan un muerto en Ensenada y obligan al cierre de 14 vialidades en Tijuana",
+  "liga": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT3BFQS1GZXdLRkhwMmhRSXZjT1F3QWZNQUJ1YjdwX25RQ2lmZVBJcEVjNGx2RHpYb1k5TFhxbzR3QXZMYkNpbF93cGg3Q2NIVGNBUjkyUmVZZklxUk42eUVzcEV5SmZkNmtVT050T2FJelZLVzUtenNlbWFpQ01GeWJnTXo0d1U4Z1E2cFloSUhoNjAxSlhzRHp1OUUxc0pmUUlJSV92M2NYMFp3bEItVFhBclNnVkhGYmE2S2ZTRlU0VXNZS1pnbGFWbHVNc3ZESkoyQWhnNDZIeldoRHBqVUZiOWhkRXhIR05IRg?oc=5",
+  "medio": "La Jornada",
+  "publicada": "2027-01-01T22:11:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Lluvias en Baja California dejan un muerto en Ensenada y obligan al cierre de 14 vialidades en Tijuana La Jornada",
+  "temas": [
+   "Movilidad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "51a147864c5e949f"
+ },
+ {
+  "titulo": "Durante lluvias, Cespt realiza 30 intervenciones en Tijuana y Rosarito",
+  "liga": "https://jornadabc.com.mx/principales/durante-lluvias-cespt-realiza-30-intervenciones-en-tijuana-y-rosarito/",
+  "medio": "La Jornada Baja California",
+  "publicada": "2027-01-01T22:09:03-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Durante este viernes, las cuadrillas atendieron derrames en las colonias Murúa Martínez, Lomas Taurinas y Anexa del Río La entrada Durante lluvias, Cespt realiza 30 intervenciones en Tijuana y Rosarito se publicó primero en La Jornada Baja California .",
+  "temas": [
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "bd4afbb7271ccaf5"
+ },
+ {
+  "titulo": "Se ahogó al intentar cruzar el arroyo Oaxaca de Maneadero",
+  "liga": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81U0lrb0lUZjJ1SE12WDhDMlROWHR6bk9xUnBGZXpDb19MZTI2dGtuUk05UkdLajRqOUg5OUNkbVlwZ2E4NG9qZXhoSGJQdkE0Y3p4dkpuSGNPeG8?oc=5",
+  "medio": "Ensenada.net",
+  "publicada": "2027-01-01T22:08:20-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Se ahogó al intentar cruzar el arroyo Oaxaca de Maneadero Ensenada.Net",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "a52cac0a50ee1347"
+ },
+ {
+  "titulo": "Hallan sin vida a Juan Carlos López tras ser arrastrado por arroyo en Ensenada",
+  "liga": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZlFPTnZSY0RfVWJFTWFrckJBWFY0YWZBRUtpS2I3eDRvZ2ZqSWNuRHdXcHMyWk5aVlNCTnF3NU5JWGE2R0plSDhwV1AzX3l0T1JxbHNUa2RwbV93R3E0TGZDbXVWYWFub3h6Z3dLNVJpRk9MZ3ozMWxGVUdtS2tkTGk0dnFkZnBab2ZaaEs0d25LQlg4bkJnbWh1V2FSNDRqNnV1eg?oc=5",
+  "medio": "Grupo Animal",
+  "publicada": "2027-01-01T22:05:52-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Hallan sin vida a Juan Carlos López tras ser arrastrado por arroyo en Ensenada Grupo Animal",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "c07b66e6d11a6faf"
+ },
+ {
+  "titulo": "Morelianos consideran la Copa del Mundo 2026 el mejor evento del año",
+  "liga": "https://elcongresista.mx/politica/michoacan/morelia-copa-mundo-2026",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T22:03:56-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "La afición moreliana celebra la Copa del Mundo 2026 como el mejor evento deportivo del año y espera un futuro prometedor para sus equipos.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "d5d5b290561bcfe4"
+ },
+ {
+  "titulo": "Morelia alerta sobre señales sutiles de depresión en personas",
+  "liga": "https://elcongresista.mx/politica/michoacan/señales-depresion-morelia",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T22:02:16-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "En Morelia, una especialista advierte sobre señales de depresión que pueden ser ignoradas, instando a la atención tanto médica como psicológica.",
+  "temas": [
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "b861c74ec3ee5fa3"
+ },
+ {
+  "titulo": "Lluvias dejan una persona sin vida en Ensenada; realizan 26 rescates y 105 personas en refugios de BC",
+  "liga": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLTZZc2ZXTlo5eXJvYjctaF9ZcXd6TGljazN1Z1hSSXBOV2VsN20xVzdYZmhwTzdvb2F1bjlKelFCQU4xWFVYQlZzOHl1QVg4UDd4QTlDOGdHZU00eGwxV1FGSVRvS2VhQl9fbWdfcDFITlNvLXRPcVdna21wQTFGSDE0eHdNYzRtS0lsOEJuWTc1a3NkRFJvdndWUHNDX0VKM3dKUkoxVzU5VTVIX0luTmJHYURmVFgzSnZEWWxKLWZlOUdtWVpUYUFjZ3A2Q0E2TEF3WS1iUlRKWVhVWjYwX3hnNA?oc=5",
+  "medio": "El Sol de México",
+  "publicada": "2027-01-01T22:01:22-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Lluvias dejan una persona sin vida en Ensenada; realizan 26 rescates y 105 personas en refugios de BC El Sol de México",
+  "temas": [
+   "Seguridad",
+   "Emergencias"
+  ],
+  "local": true,
+  "id": "3c91539c6e33a17f"
+ },
+ {
+  "titulo": "Hallan sin vida a hombre arrastrado por arroyo en Maneadero",
+  "liga": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGd5eHVodnlhcjdFYkZGNFhlZHlLOXFNbXlvLW5QLWFkYVBVS1BuQmNlU2owMW4xdEpzNE44T3JOMDFLVVdMbzJ2TVQtdGx2SThVd1UxVFU5cEZWdEJ1a2E2OU90Ui1RcFlfN20xd3BodGZFOHRLYl9faWN5TkE3V1Qxa0o3YWxGY0UwWm55NUoyQ25BVUZHeHJNUQ?oc=5",
+  "medio": "Cadena Noticias",
+  "publicada": "2027-01-01T21:55:42-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Hallan sin vida a hombre arrastrado por arroyo en Maneadero Cadena Noticias",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "b45884f17d8449db"
+ },
+ {
+  "titulo": "Resultados Tris Clásico hoy 1 de enero: números ganadores",
+  "liga": "https://elcongresista.mx/sorteos/resultados-tris-clasico-sorteo-37182",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T21:50:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "El sorteo Tris Clásico número 37182 se celebró este 1 de enero de 2027; consulta la combinación ganadora y el multiplicador.",
+  "temas": [
+   "Otros"
+  ],
+  "local": false,
+  "id": "ab9a3541b5352b6e"
+ },
+ {
   "titulo": "Hallan sin vida a hombre de 32 años arrastrado por corriente en arroyo de Maneadero",
   "liga": "https://www.elimparcial.com/tij/ensenada/2027/01/01/hallan-sin-vida-a-hombre-de-32-anos-arrastrado-por-corriente-en-arroyo-de-maneadero/",
   "medio": "El Imparcial",
@@ -12,6 +413,22 @@
   ],
   "local": true,
   "id": "ce032705432e0fa3"
+ },
+ {
+  "titulo": "Más de 7 mil personas recibieron el Año Nuevo en Guadalajara",
+  "liga": "https://elcongresista.mx/politica/jalisco/mas-de-7-mil-personas-recibieron-ano-nuevo-guadalajara",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T21:41:55-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Más de 7 mil personas celebraron el Año Nuevo en Guadalajara, disfrutando de música y actividades en Paseo Alcalde durante el festival Ilusionante 2026.",
+  "temas": [
+   "Gobierno municipal",
+   "Deportes y espectáculos",
+   "Política y partidos"
+  ],
+  "local": false,
+  "id": "ff7b568bed439390"
  },
  {
   "titulo": "Gobierno de BC da seguimiento con CFE para restablecer la luz por lluvias",
@@ -28,6 +445,36 @@
   ],
   "local": true,
   "id": "27dbf2687f436ae2"
+ },
+ {
+  "titulo": "Evacúan pizzería en Tijuana tras inundación por lluvias",
+  "liga": "https://elcongresista.mx/politica/baja-california/evacuacion-empleados-pizzeria-tijuana",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T21:38:02-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Empleados de una pizzería en Tijuana fueron evacuados el 1 de enero debido a inundaciones por lluvias intensas.",
+  "temas": [
+   "Emergencias",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "1d93ebd26ef06f26"
+ },
+ {
+  "titulo": "Joven de 27 años muere tras chocar contra poste en Mexicali",
+  "liga": "https://elcongresista.mx/politica/baja-california/joven-muere-accidente-mexicali",
+  "medio": "El Congresista",
+  "publicada": "2027-01-01T21:36:29-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Un joven de 27 años fallece tras estrellarse contra un poste en el bulevar Lázaro Cárdenas, en Mexicali.",
+  "temas": [
+   "Accidentes",
+   "Política y partidos"
+  ],
+  "local": true,
+  "id": "32011a3f5df95bae"
  },
  {
   "titulo": "Localizan sin vida a hombre arrastrado por corriente en Maneadero",
@@ -131,6 +578,20 @@
   "id": "63b15890a338d187"
  },
  {
+  "titulo": "Baja California",
+  "liga": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SN1k1SlJvWW1FYVRLWTJoQTh3SUg5elB1R08yQWZucVExVGRKQXRMeEtxRFdmSGpiM1YzdHNPZXRBYVd2SmRMMjJ0ajNmNEx2Z2w4X2NOVE91S25JZ3pwb2tqc09EWUd4U0dv?oc=5",
+  "medio": "N+ Baja California",
+  "publicada": "2027-01-01T21:10:30-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Baja California N+",
+  "temas": [
+   "Otros"
+  ],
+  "local": true,
+  "id": "e832a165f8955635"
+ },
+ {
   "titulo": "ENSENADA: Buscan a hombre arrastrado por la corriente al intentar cruzar un arroyo en Ensenada",
   "liga": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSXVlaXhoRGRyMEw3VWdMZmhPVFNYVVZnUVY3ZjBCby16ZENyQVR1bGQ4X3VjazJVUmlnZnF6UXZabVJLMzh0aU1GbjhIVUVpQ21NLXVOZkd0bkxKbnF2b21NcVE0RE1BVUFtS2FZbWk2LS1DcjhJZEFtWmlZWEhrX3RUYnhGamF4bWlfb1pBZVA3bGdINGN0Nk04N043U2RUeE54aEhmcTVyT1c2QVN4WFRzSkZpMjJoV3VPWTN3c3N4SnlhN1UxTA?oc=5",
   "medio": "Baja News",
@@ -157,6 +618,21 @@
   ],
   "local": true,
   "id": "25655b8ce48c1ac3"
+ },
+ {
+  "titulo": "Inversión histórica en infraestructura carretera consolida conectividad en el Valle de Mexicali y la Zona Costa: Sidurt BC",
+  "liga": "https://www.uniradioinforma.com/sociedad/inversion-historica-infraestructura-carretera-consolida-conectividad-valle-mexicali-zona-costa-sidurt-bc-n921819",
+  "medio": "Uniradio Informa",
+  "publicada": "2027-01-01T21:00:00-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "Se destinarán 298.7 millones de pesos a carreteras estatales, alcanzando una inversión acumulada de 1,363 millones de pesos en la presente administración.",
+  "temas": [
+   "Economía y empleo",
+   "Movilidad"
+  ],
+  "local": true,
+  "id": "25c0de5a8faa02fd"
  },
  {
   "titulo": "Hombre es Arrastrado por la Corriente en Arroyo de Colonia Oaxaca en Ensenada, BC",
@@ -1227,6 +1703,20 @@
   ],
   "local": false,
   "id": "d1d041e32af0d6b8"
+ },
+ {
+  "titulo": "Localizan sin vida y con huellas de violencia a un hombre en Huertas de la Progreso",
+  "liga": "https://oem.com.mx/lavozdelafrontera/policiaca/localizan-sin-vida-y-con-huellas-de-violencia-a-un-hombre-en-huertas-de-la-progreso-33797003",
+  "medio": "La Voz de la Frontera",
+  "publicada": "2027-01-01T18:04:54-06:00",
+  "hora_aproximada": false,
+  "visto": "2027-01-01T23:42:07-06:00",
+  "resumen": "El lugar fue resguardado y se solicitó la presencia de la Fiscalía General del Estado para comenzar con las investigaciones correspondientes",
+  "temas": [
+   "Seguridad"
+  ],
+  "local": true,
+  "id": "c38e1854ac6576ec"
  },
  {
   "titulo": "Empieza cierre de vados y dan reporte de incidencias por lluvias",
