@@ -1,12 +1,12 @@
 {
  "panel": "Sinaloa",
- "actualizado": "2027-01-01T16:12-06:00",
- "corte": "2027-01-01",
+ "actualizado": "2027-01-01T18:03-06:00",
+ "corte": "2027-01-02",
  "ventana": [
-  "2026-12-31T18:00-06:00",
-  "2027-01-01T18:00-06:00"
+  "2027-01-01T18:00-06:00",
+  "2027-01-02T18:00-06:00"
  ],
- "total": 370,
+ "total": 1,
  "fuentes": [
   {
    "fuente": "Noroeste",
@@ -31,7 +31,7 @@
   {
    "fuente": "Luz Noticias",
    "ok": true,
-   "notas": 551
+   "notas": 552
   },
   {
    "fuente": "Los Noticieristas",
@@ -96,7 +96,7 @@
   {
    "fuente": "Lado.mx",
    "ok": true,
-   "notas": 7
+   "notas": 6
   },
   {
    "fuente": "Noticiero Altavoz",
